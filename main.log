@@ -1,40 +1,40 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026/Arch Linux) (preloaded format=pdflatex 2026.11.16)  21 NOV 2026 12:54
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.12.1)  1 DEC 2026 08:33
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
  %&-line parsing enabled.
-**/home/toihoang/Downloads/Bao_cao_do_an_tot_nghiep/main.tex
-(/home/toihoang/Downloads/Bao_cao_do_an_tot_nghiep/main.tex
-LaTeX2e <2025-11-01>
-L3 programming layer <2026-01-19>
-(/usr/share/texmf-dist/tex/latex/base/report.cls
-Document Class: report 2025/01/22 v1.4n Standard LaTeX document class
-(/usr/share/texmf-dist/tex/latex/base/size10.clo
-File: size10.clo 2025/01/22 v1.4n Standard LaTeX file (size option)
+**/home/songnd/Desktop/Bao_cao_do_an_tot_nghiep/main.tex
+(/home/songnd/Desktop/Bao_cao_do_an_tot_nghiep/main.tex
+LaTeX2e <2023-11-01> patch level 1
+L3 programming layer <2024-01-22>
+(/usr/share/texlive/texmf-dist/tex/latex/base/report.cls
+Document Class: report 2023/05/17 v1.4n Standard LaTeX document class
+(/usr/share/texlive/texmf-dist/tex/latex/base/size10.clo
+File: size10.clo 2023/05/17 v1.4n Standard LaTeX file (size option)
 )
-\c@part=\count275
-\c@chapter=\count276
-\c@section=\count277
-\c@subsection=\count278
-\c@subsubsection=\count279
-\c@paragraph=\count280
-\c@subparagraph=\count281
-\c@figure=\count282
-\c@table=\count283
-\abovecaptionskip=\skip49
-\belowcaptionskip=\skip50
-\bibindent=\dimen148
-) (/usr/share/texmf-dist/tex/latex/base/inputenc.sty
-Package: inputenc 2024/02/08 v1.3d Input encoding file
+\c@part=\count187
+\c@chapter=\count188
+\c@section=\count189
+\c@subsection=\count190
+\c@subsubsection=\count191
+\c@paragraph=\count192
+\c@subparagraph=\count193
+\c@figure=\count194
+\c@table=\count195
+\abovecaptionskip=\skip48
+\belowcaptionskip=\skip49
+\bibindent=\dimen140
+) (/usr/share/texlive/texmf-dist/tex/latex/base/inputenc.sty
+Package: inputenc 2021/02/14 v1.3d Input encoding file
 \inpenc@prehook=\toks17
 \inpenc@posthook=\toks18
-) (/usr/share/texmf-dist/tex/latex/base/fontenc.sty
-Package: fontenc 2025/07/18 v2.1d Standard LaTeX package
- (/home/toihoang/texmf/tex/latex/vntex/t5enc.def
+) (/usr/share/texlive/texmf-dist/tex/latex/base/fontenc.sty
+Package: fontenc 2021/04/29 v2.0v Standard LaTeX package
+ (/usr/share/texlive/texmf-dist/tex/latex/vntex/t5enc.def
 File: t5enc.def 2006/11/21 v1.4 Vietnamese T5 encoding
 Now handling font encoding T5 ...
 ... processing UTF-8 mapping file for font encoding T5
- (/home/toihoang/texmf/tex/latex/vntex/t5enc.dfu
+ (/usr/share/texlive/texmf-dist/tex/latex/vntex/t5enc.dfu
 File: t5enc.dfu 2006/08/19 v1.1 UTF8 support for Vietnamese
    defining Unicode char U+00AB (decimal 171)
    defining Unicode char U+00BB (decimal 187)
@@ -188,690 +188,632 @@ File: t5enc.dfu 2006/08/19 v1.1 UTF8 support for Vietnamese
    defining Unicode char U+203A (decimal 8250)
    defining Unicode char U+2423 (decimal 9251)
 ))
-LaTeX Font Info:    Trying to load font information for T5+cmr on input line 116.
- (/home/toihoang/texmf/tex/latex/vntex/t5cmr.fd
+LaTeX Font Info:    Trying to load font information for T5+cmr on input line 112.
+ (/usr/share/texlive/texmf-dist/tex/latex/vntex/t5cmr.fd
 File: t5cmr.fd 1999/05/25 v2.5h Standard LaTeX font definitions
-)) (/usr/share/texmf-dist/tex/latex/koma-script/scrextend.sty
-Package: scrextend 2026/02/02 v3.49.2 KOMA-Script package (extend other classes with features of KOMA-Script classes)
- (/usr/share/texmf-dist/tex/latex/koma-script/scrkbase.sty
-Package: scrkbase 2026/02/02 v3.49.2 KOMA-Script package (KOMA-Script-dependent basics and keyval usage)
- (/usr/share/texmf-dist/tex/latex/koma-script/scrbase.sty
-Package: scrbase 2026/02/02 v3.49.2 KOMA-Script package (KOMA-Script-independent basics and keyval usage)
- (/usr/share/texmf-dist/tex/latex/koma-script/scrlfile.sty
-Package: scrlfile 2026/02/02 v3.49.2 KOMA-Script package (file load hooks)
- (/usr/share/texmf-dist/tex/latex/koma-script/scrlfile-hook.sty
-Package: scrlfile-hook 2026/02/02 v3.49.2 KOMA-Script package (using LaTeX hooks)
- (/usr/share/texmf-dist/tex/latex/koma-script/scrlogo.sty
-Package: scrlogo 2026/02/02 v3.49.2 KOMA-Script package (logo)
-))) (/usr/share/texmf-dist/tex/latex/graphics/keyval.sty
+)) (/usr/share/texlive/texmf-dist/tex/latex/koma-script/scrextend.sty
+Package: scrextend 2023/07/07 v3.41 KOMA-Script package (extend other classes with features of KOMA-Script classes)
+ (/usr/share/texlive/texmf-dist/tex/latex/koma-script/scrkbase.sty
+Package: scrkbase 2023/07/07 v3.41 KOMA-Script package (KOMA-Script-dependent basics and keyval usage)
+ (/usr/share/texlive/texmf-dist/tex/latex/koma-script/scrbase.sty
+Package: scrbase 2023/07/07 v3.41 KOMA-Script package (KOMA-Script-independent basics and keyval usage)
+ (/usr/share/texlive/texmf-dist/tex/latex/koma-script/scrlfile.sty
+Package: scrlfile 2023/07/07 v3.41 KOMA-Script package (file load hooks)
+ (/usr/share/texlive/texmf-dist/tex/latex/koma-script/scrlfile-hook.sty
+Package: scrlfile-hook 2023/07/07 v3.41 KOMA-Script package (using LaTeX hooks)
+ (/usr/share/texlive/texmf-dist/tex/latex/koma-script/scrlogo.sty
+Package: scrlogo 2023/07/07 v3.41 KOMA-Script package (logo)
+))) (/usr/share/texlive/texmf-dist/tex/latex/graphics/keyval.sty
 Package: keyval 2022/05/29 v1.15 key=value parser (DPC)
 \KV@toks@=\toks19
 )
-Applying: [2021/05/01] Usage of raw or classic option list on input line 254.
-Already applied: [0000/00/00] Usage of raw or classic option list on input line 370.
-))) (/usr/share/texmf-dist/tex/latex/hyperref/hyperref.sty
-Package: hyperref 2026-01-29 v7.01p Hypertext links for LaTeX
- (/usr/share/texmf-dist/tex/generic/iftex/iftex.sty
-Package: iftex 2024/12/12 v1.0g TeX engine tests
-) (/usr/share/texmf-dist/tex/latex/kvsetkeys/kvsetkeys.sty
+Applying: [2021/05/01] Usage of raw or classic option list on input line 252.
+Already applied: [0000/00/00] Usage of raw or classic option list on input line 368.
+))) (/usr/share/texlive/texmf-dist/tex/latex/hyperref/hyperref.sty
+Package: hyperref 2024-01-20 v7.01h Hypertext links for LaTeX
+ (/usr/share/texlive/texmf-dist/tex/generic/iftex/iftex.sty
+Package: iftex 2022/02/03 v1.0f TeX engine tests
+) (/usr/share/texlive/texmf-dist/tex/latex/kvsetkeys/kvsetkeys.sty
 Package: kvsetkeys 2022-10-05 v1.19 Key value parser (HO)
-) (/usr/share/texmf-dist/tex/generic/kvdefinekeys/kvdefinekeys.sty
+) (/usr/share/texlive/texmf-dist/tex/generic/kvdefinekeys/kvdefinekeys.sty
 Package: kvdefinekeys 2019-12-19 v1.6 Define keys (HO)
-) (/usr/share/texmf-dist/tex/generic/pdfescape/pdfescape.sty
+) (/usr/share/texlive/texmf-dist/tex/generic/pdfescape/pdfescape.sty
 Package: pdfescape 2019/12/09 v1.15 Implements pdfTeX's escape features (HO)
- (/usr/share/texmf-dist/tex/generic/ltxcmds/ltxcmds.sty
+ (/usr/share/texlive/texmf-dist/tex/generic/ltxcmds/ltxcmds.sty
 Package: ltxcmds 2023-12-04 v1.26 LaTeX kernel commands for general use (HO)
-) (/usr/share/texmf-dist/tex/generic/pdftexcmds/pdftexcmds.sty
+) (/usr/share/texlive/texmf-dist/tex/generic/pdftexcmds/pdftexcmds.sty
 Package: pdftexcmds 2020-06-27 v0.33 Utility functions of pdfTeX for LuaTeX (HO)
- (/usr/share/texmf-dist/tex/generic/infwarerr/infwarerr.sty
+ (/usr/share/texlive/texmf-dist/tex/generic/infwarerr/infwarerr.sty
 Package: infwarerr 2019/12/03 v1.5 Providing info/warning/error messages (HO)
 )
 Package pdftexcmds Info: \pdf@primitive is available.
 Package pdftexcmds Info: \pdf@ifprimitive is available.
 Package pdftexcmds Info: \pdfdraftmode found.
-)) (/usr/share/texmf-dist/tex/latex/hycolor/hycolor.sty
+)) (/usr/share/texlive/texmf-dist/tex/latex/hycolor/hycolor.sty
 Package: hycolor 2020-01-27 v1.10 Color options for hyperref/bookmark (HO)
-) (/usr/share/texmf-dist/tex/latex/hyperref/nameref.sty
-Package: nameref 2026-01-29 v2.58 Cross-referencing by name of section
- (/usr/share/texmf-dist/tex/latex/refcount/refcount.sty
+) (/usr/share/texlive/texmf-dist/tex/latex/auxhook/auxhook.sty
+Package: auxhook 2019-12-17 v1.6 Hooks for auxiliary files (HO)
+) (/usr/share/texlive/texmf-dist/tex/latex/hyperref/nameref.sty
+Package: nameref 2023-11-26 v2.56 Cross-referencing by name of section
+ (/usr/share/texlive/texmf-dist/tex/latex/refcount/refcount.sty
 Package: refcount 2019/12/15 v3.6 Data extraction from label references (HO)
-) (/usr/share/texmf-dist/tex/generic/gettitlestring/gettitlestring.sty
+) (/usr/share/texlive/texmf-dist/tex/generic/gettitlestring/gettitlestring.sty
 Package: gettitlestring 2019/12/15 v1.6 Cleanup title references (HO)
- (/usr/share/texmf-dist/tex/latex/kvoptions/kvoptions.sty
+ (/usr/share/texlive/texmf-dist/tex/latex/kvoptions/kvoptions.sty
 Package: kvoptions 2022-06-15 v3.15 Key value format for package options (HO)
 ))
-\c@section@level=\count284
-) (/usr/share/texmf-dist/tex/latex/etoolbox/etoolbox.sty
-Package: etoolbox 2025/10/02 v2.5m e-TeX tools for LaTeX (JAW)
-\etb@tempcnta=\count285
-) (/usr/share/texmf-dist/tex/generic/stringenc/stringenc.sty
-Package: stringenc 2019/11/29 v1.12 Convert strings between diff. encodings (HO)
+\c@section@level=\count196
+) (/usr/share/texlive/texmf-dist/tex/latex/etoolbox/etoolbox.sty
+Package: etoolbox 2020/10/05 v2.5k e-TeX tools for LaTeX (JAW)
+\etb@tempcnta=\count197
 )
-\@linkdim=\dimen149
-\Hy@linkcounter=\count286
-\Hy@pagecounter=\count287
- (/usr/share/texmf-dist/tex/latex/hyperref/pd1enc.def
-File: pd1enc.def 2026-01-29 v7.01p Hyperref: PDFDocEncoding definition (HO)
+\@linkdim=\dimen141
+\Hy@linkcounter=\count198
+\Hy@pagecounter=\count199
+ (/usr/share/texlive/texmf-dist/tex/latex/hyperref/pd1enc.def
+File: pd1enc.def 2024-01-20 v7.01h Hyperref: PDFDocEncoding definition (HO)
 Now handling font encoding PD1 ...
 ... no UTF-8 mapping file for font encoding PD1
-) (/usr/share/texmf-dist/tex/generic/intcalc/intcalc.sty
+) (/usr/share/texlive/texmf-dist/tex/generic/intcalc/intcalc.sty
 Package: intcalc 2019/12/15 v1.3 Expandable calculations with integers (HO)
 )
-\Hy@SavedSpaceFactor=\count288
- (/usr/share/texmf-dist/tex/latex/hyperref/puenc.def
-File: puenc.def 2026-01-29 v7.01p Hyperref: PDF Unicode definition (HO)
+\Hy@SavedSpaceFactor=\count266
+ (/usr/share/texlive/texmf-dist/tex/latex/hyperref/puenc.def
+File: puenc.def 2024-01-20 v7.01h Hyperref: PDF Unicode definition (HO)
 Now handling font encoding PU ...
 ... no UTF-8 mapping file for font encoding PU
 )
-Package hyperref Info: Hyper figures OFF on input line 4201.
-Package hyperref Info: Link nesting OFF on input line 4206.
-Package hyperref Info: Hyper index ON on input line 4209.
-Package hyperref Info: Plain pages OFF on input line 4216.
-Package hyperref Info: Backreferencing OFF on input line 4221.
+Package hyperref Info: Hyper figures OFF on input line 4179.
+Package hyperref Info: Link nesting OFF on input line 4184.
+Package hyperref Info: Hyper index ON on input line 4187.
+Package hyperref Info: Plain pages OFF on input line 4194.
+Package hyperref Info: Backreferencing OFF on input line 4199.
 Package hyperref Info: Implicit mode ON; LaTeX internals redefined.
-Package hyperref Info: Bookmarks ON on input line 4468.
-\c@Hy@tempcnt=\count289
- (/usr/share/texmf-dist/tex/latex/url/url.sty
-\Urlmuskip=\muskip17
+Package hyperref Info: Bookmarks ON on input line 4446.
+\c@Hy@tempcnt=\count267
+ (/usr/share/texlive/texmf-dist/tex/latex/url/url.sty
+\Urlmuskip=\muskip16
 Package: url 2013/09/16  ver 3.4  Verb mode for urls, etc.
 )
-LaTeX Info: Redefining \url on input line 4807.
-\XeTeXLinkMargin=\dimen150
- (/usr/share/texmf-dist/tex/generic/bitset/bitset.sty
+LaTeX Info: Redefining \url on input line 4784.
+\XeTeXLinkMargin=\dimen142
+ (/usr/share/texlive/texmf-dist/tex/generic/bitset/bitset.sty
 Package: bitset 2019/12/09 v1.3 Handle bit-vector datatype (HO)
- (/usr/share/texmf-dist/tex/generic/bigintcalc/bigintcalc.sty
+ (/usr/share/texlive/texmf-dist/tex/generic/bigintcalc/bigintcalc.sty
 Package: bigintcalc 2019/12/15 v1.5 Expandable calculations on big integers (HO)
 ))
-\Fld@menulength=\count290
-\Field@Width=\dimen151
-\Fld@charsize=\dimen152
-Package hyperref Info: Hyper figures OFF on input line 6084.
-Package hyperref Info: Link nesting OFF on input line 6089.
-Package hyperref Info: Hyper index ON on input line 6092.
-Package hyperref Info: backreferencing OFF on input line 6099.
-Package hyperref Info: Link coloring OFF on input line 6104.
-Package hyperref Info: Link coloring with OCG OFF on input line 6109.
-Package hyperref Info: PDF/A mode OFF on input line 6114.
-\Hy@abspage=\count291
-\c@Item=\count292
-\c@Hfootnote=\count293
+\Fld@menulength=\count268
+\Field@Width=\dimen143
+\Fld@charsize=\dimen144
+Package hyperref Info: Hyper figures OFF on input line 6063.
+Package hyperref Info: Link nesting OFF on input line 6068.
+Package hyperref Info: Hyper index ON on input line 6071.
+Package hyperref Info: backreferencing OFF on input line 6078.
+Package hyperref Info: Link coloring OFF on input line 6083.
+Package hyperref Info: Link coloring with OCG OFF on input line 6088.
+Package hyperref Info: PDF/A mode OFF on input line 6093.
+ (/usr/share/texlive/texmf-dist/tex/latex/base/atbegshi-ltx.sty
+Package: atbegshi-ltx 2021/01/10 v1.0c Emulation of the original atbegshi
+package with kernel methods
+)
+\Hy@abspage=\count269
+\c@Item=\count270
+\c@Hfootnote=\count271
 )
 Package hyperref Info: Driver (autodetected): hpdftex.
- (/usr/share/texmf-dist/tex/latex/hyperref/hpdftex.def
-File: hpdftex.def 2026-01-29 v7.01p Hyperref driver for pdfTeX
-\Fld@listcount=\count294
-\c@bookmark@seq@number=\count295
- (/usr/share/texmf-dist/tex/latex/rerunfilecheck/rerunfilecheck.sty
-Package: rerunfilecheck 2025-06-21 v1.11 Rerun checks for auxiliary files (HO)
- (/usr/share/texmf-dist/tex/generic/uniquecounter/uniquecounter.sty
+ (/usr/share/texlive/texmf-dist/tex/latex/hyperref/hpdftex.def
+File: hpdftex.def 2024-01-20 v7.01h Hyperref driver for pdfTeX
+ (/usr/share/texlive/texmf-dist/tex/latex/base/atveryend-ltx.sty
+Package: atveryend-ltx 2020/08/19 v1.0a Emulation of the original atveryend package
+with kernel methods
+)
+\Fld@listcount=\count272
+\c@bookmark@seq@number=\count273
+ (/usr/share/texlive/texmf-dist/tex/latex/rerunfilecheck/rerunfilecheck.sty
+Package: rerunfilecheck 2022-07-10 v1.10 Rerun checks for auxiliary files (HO)
+ (/usr/share/texlive/texmf-dist/tex/generic/uniquecounter/uniquecounter.sty
 Package: uniquecounter 2019/12/15 v1.4 Provide unlimited unique counter (HO)
 )
-Package uniquecounter Info: New unique counter `rerunfilecheck' on input line 284.
+Package uniquecounter Info: New unique counter `rerunfilecheck' on input line 285.
 )
-\Hy@SectionHShift=\skip51
-) (/usr/share/texmf-dist/tex/latex/amsmath/amsmath.sty
-Package: amsmath 2025/07/09 v2.17z AMS math features
-\@mathmargin=\skip52
+\Hy@SectionHShift=\skip50
+) (/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsmath.sty
+Package: amsmath 2023/05/13 v2.17o AMS math features
+\@mathmargin=\skip51
 
 For additional information on amsmath, use the `?' option.
-(/usr/share/texmf-dist/tex/latex/amsmath/amstext.sty
-Package: amstext 2024/11/17 v2.01 AMS text
- (/usr/share/texmf-dist/tex/latex/amsmath/amsgen.sty
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amstext.sty
+Package: amstext 2021/08/26 v2.01 AMS text
+ (/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsgen.sty
 File: amsgen.sty 1999/11/30 v2.0 generic functions
 \@emptytoks=\toks20
-\ex@=\dimen153
-)) (/usr/share/texmf-dist/tex/latex/amsmath/amsbsy.sty
+\ex@=\dimen145
+)) (/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsbsy.sty
 Package: amsbsy 1999/11/29 v1.2d Bold Symbols
-\pmbraise@=\dimen154
-) (/usr/share/texmf-dist/tex/latex/amsmath/amsopn.sty
+\pmbraise@=\dimen146
+) (/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsopn.sty
 Package: amsopn 2022/04/08 v2.04 operator names
 )
-\inf@bad=\count296
-LaTeX Info: Redefining \frac on input line 233.
-\uproot@=\count297
-\leftroot@=\count298
-LaTeX Info: Redefining \overline on input line 398.
-LaTeX Info: Redefining \colon on input line 409.
-\classnum@=\count299
-\DOTSCASE@=\count300
-LaTeX Info: Redefining \ldots on input line 495.
-LaTeX Info: Redefining \dots on input line 498.
-LaTeX Info: Redefining \cdots on input line 619.
-\Mathstrutbox@=\box53
-\strutbox@=\box54
-LaTeX Info: Redefining \big on input line 721.
-LaTeX Info: Redefining \Big on input line 722.
-LaTeX Info: Redefining \bigg on input line 723.
-LaTeX Info: Redefining \Bigg on input line 724.
-\big@size=\dimen155
-LaTeX Font Info:    Redeclaring font encoding OML on input line 742.
-LaTeX Font Info:    Redeclaring font encoding OMS on input line 743.
-\macc@depth=\count301
-LaTeX Info: Redefining \bmod on input line 904.
-LaTeX Info: Redefining \pmod on input line 909.
-LaTeX Info: Redefining \smash on input line 939.
-LaTeX Info: Redefining \relbar on input line 969.
-LaTeX Info: Redefining \Relbar on input line 970.
-\c@MaxMatrixCols=\count302
-\dotsspace@=\muskip18
-\c@parentequation=\count303
-\dspbrk@lvl=\count304
+\inf@bad=\count274
+LaTeX Info: Redefining \frac on input line 234.
+\uproot@=\count275
+\leftroot@=\count276
+LaTeX Info: Redefining \overline on input line 399.
+LaTeX Info: Redefining \colon on input line 410.
+\classnum@=\count277
+\DOTSCASE@=\count278
+LaTeX Info: Redefining \ldots on input line 496.
+LaTeX Info: Redefining \dots on input line 499.
+LaTeX Info: Redefining \cdots on input line 620.
+\Mathstrutbox@=\box51
+\strutbox@=\box52
+LaTeX Info: Redefining \big on input line 722.
+LaTeX Info: Redefining \Big on input line 723.
+LaTeX Info: Redefining \bigg on input line 724.
+LaTeX Info: Redefining \Bigg on input line 725.
+\big@size=\dimen147
+LaTeX Font Info:    Redeclaring font encoding OML on input line 743.
+LaTeX Font Info:    Redeclaring font encoding OMS on input line 744.
+\macc@depth=\count279
+LaTeX Info: Redefining \bmod on input line 905.
+LaTeX Info: Redefining \pmod on input line 910.
+LaTeX Info: Redefining \smash on input line 940.
+LaTeX Info: Redefining \relbar on input line 970.
+LaTeX Info: Redefining \Relbar on input line 971.
+\c@MaxMatrixCols=\count280
+\dotsspace@=\muskip17
+\c@parentequation=\count281
+\dspbrk@lvl=\count282
 \tag@help=\toks21
-\row@=\count305
-\column@=\count306
-\maxfields@=\count307
+\row@=\count283
+\column@=\count284
+\maxfields@=\count285
 \andhelp@=\toks22
-\eqnshift@=\dimen156
-\alignsep@=\dimen157
-\tagshift@=\dimen158
-\tagwidth@=\dimen159
-\totwidth@=\dimen160
-\lineht@=\dimen161
+\eqnshift@=\dimen148
+\alignsep@=\dimen149
+\tagshift@=\dimen150
+\tagwidth@=\dimen151
+\totwidth@=\dimen152
+\lineht@=\dimen153
 \@envbody=\toks23
-\multlinegap=\skip53
-\multlinetaggap=\skip54
+\multlinegap=\skip52
+\multlinetaggap=\skip53
 \mathdisplay@stack=\toks24
-LaTeX Info: Redefining \[ on input line 2950.
-LaTeX Info: Redefining \] on input line 2951.
-) (/usr/share/texmf-dist/tex/generic/babel/babel.sty
-Package: babel 2026/02/14 v26.3 The multilingual framework for LuaLaTeX, pdfLaTeX and XeLaTeX
-\babel@savecnt=\count308
-LaTeX Encoding Info:    Redeclaring text command \ij (encoding OT1) on input line 2078.
-LaTeX Encoding Info:    Redeclaring text command \IJ (encoding OT1) on input line 2080.
-LaTeX Encoding Info:    Redeclaring text command \ij (encoding T1) on input line 2082.
-LaTeX Encoding Info:    Redeclaring text command \IJ (encoding T1) on input line 2083.
-LaTeX Encoding Info:    Ignoring declaration for text command \ij (encoding ?) on input line 2084.
-LaTeX Encoding Info:    Ignoring declaration for text command \IJ (encoding ?) on input line 2086.
-LaTeX Encoding Info:    Ignoring declaration for text command \SS (encoding ?) on input line 2111.
-\U@D=\dimen162
-\l@unhyphenated=\language3
- (/usr/share/texmf-dist/tex/generic/babel/txtbabel.def)
+LaTeX Info: Redefining \[ on input line 2953.
+LaTeX Info: Redefining \] on input line 2954.
+) (/usr/share/texlive/texmf-dist/tex/latex/amsfonts/amssymb.sty
+Package: amssymb 2013/01/14 v3.01 AMS font symbols
+ (/usr/share/texlive/texmf-dist/tex/latex/amsfonts/amsfonts.sty
+Package: amsfonts 2013/01/14 v3.01 Basic AMSFonts support
+\symAMSa=\mathgroup4
+\symAMSb=\mathgroup5
+LaTeX Font Info:    Redeclaring math symbol \hbar on input line 98.
+LaTeX Font Info:    Overwriting math alphabet `\mathfrak' in version `bold'
+(Font)                  U/euf/m/n --> U/euf/b/n on input line 106.
+)) (/usr/share/texlive/texmf-dist/tex/generic/babel/babel.sty
+Package: babel 2024/01/07 v24.1 The Babel package
+\babel@savecnt=\count286
+\U@D=\dimen154
+\l@unhyphenated=\language89
+ (/usr/share/texlive/texmf-dist/tex/generic/babel/txtbabel.def)
 \bbl@readstream=\read2
-\bbl@dirlevel=\count309
- (/usr/share/texmf-dist/tex/generic/babel/locale/vi/babel-vietnamese.tex)
-Package babel Info: Importing font and identification data for vietnamese
-(babel)             from babel-vi.ini. Reported on input line 4330.
- (/home/toihoang/texmf/tex/generic/babel-vietnamese/vietnamese.ldf
+\bbl@dirlevel=\count287
+ (/usr/share/texlive/texmf-dist/tex/generic/babel-vietnamese/vietnamese.ldf
 Language: vietnamese 
-
-
-Package babel Warning: No hyphenation patterns were preloaded for
-(babel)                the language 'Vietnamese' into the format.
-(babel)                Please, configure your TeX system to add them and
-(babel)                rebuild the format. Now I will use the patterns
-(babel)                preloaded for \language=0 instead on input line 36.
-
-Package babel Info: Hyphen rules for 'vietnamese' set to \l@english
-(babel)             (\language0). Reported on input line 37.
-Package babel Info: Hyphen rules for 'vietnam' set to \l@english
-(babel)             (\language0). Reported on input line 38.
-Loading definitions for the Vietnamese font encoding (/home/toihoang/texmf/tex/latex/vntex/t5enc.def
+ Loading definitions for the Vietnamese font encoding (/usr/share/texlive/texmf-dist/tex/latex/vntex/t5enc.def
 File: t5enc.def 2006/11/21 v1.4 Vietnamese T5 encoding
 LaTeX Font Info:    Redeclaring font encoding T5 on input line 75.
-LaTeX Encoding Info:    Redeclaring text command \` (encoding T5) on input line 79.
-LaTeX Encoding Info:    Redeclaring text command \' (encoding T5) on input line 80.
-LaTeX Encoding Info:    Redeclaring text command \^ (encoding T5) on input line 81.
-LaTeX Encoding Info:    Redeclaring text command \~ (encoding T5) on input line 82.
-LaTeX Encoding Info:    Redeclaring text command \" (encoding T5) on input line 83.
-LaTeX Encoding Info:    Redeclaring text command \r (encoding T5) on input line 84.
-LaTeX Encoding Info:    Redeclaring text command \v (encoding T5) on input line 85.
-LaTeX Encoding Info:    Redeclaring text command \u (encoding T5) on input line 86.
-LaTeX Encoding Info:    Redeclaring text command \= (encoding T5) on input line 87.
-LaTeX Encoding Info:    Redeclaring text command \. (encoding T5) on input line 88.
-LaTeX Encoding Info:    Redeclaring text command \b (encoding T5) on input line 90.
-LaTeX Encoding Info:    Redeclaring text command \c (encoding T5) on input line 94.
-LaTeX Encoding Info:    Redeclaring text command \d (encoding T5) on input line 98.
-LaTeX Encoding Info:    Redeclaring text command \h (encoding T5) on input line 103.
-LaTeX Encoding Info:    Redeclaring text symbol \quotesinglbase (encoding T5) on input line 105.
-LaTeX Encoding Info:    Redeclaring text symbol \guilsinglleft (encoding T5) on input line 106.
-LaTeX Encoding Info:    Redeclaring text symbol \guilsinglright (encoding T5) on input line 107.
-LaTeX Encoding Info:    Redeclaring text symbol \textquotedblleft (encoding T5) on input line 108.
-LaTeX Encoding Info:    Redeclaring text symbol \textquotedblright (encoding T5) on input line 109.
-LaTeX Encoding Info:    Redeclaring text symbol \quotedblbase (encoding T5) on input line 110.
-LaTeX Encoding Info:    Redeclaring text symbol \guillemotleft (encoding T5) on input line 111.
-LaTeX Encoding Info:    Redeclaring text symbol \guillemotright (encoding T5) on input line 112.
-LaTeX Encoding Info:    Redeclaring text symbol \textendash (encoding T5) on input line 113.
-LaTeX Encoding Info:    Redeclaring text symbol \textemdash (encoding T5) on input line 114.
-LaTeX Encoding Info:    Redeclaring text symbol \textcompwordmark (encoding T5) on input line 115.
-LaTeX Encoding Info:    Redeclaring text command \textperthousand (encoding T5) on input line 117.
-LaTeX Encoding Info:    Redeclaring text command \textpertenthousand (encoding T5) on input line 118.
-LaTeX Encoding Info:    Redeclaring text symbol \i (encoding T5) on input line 119.
-LaTeX Encoding Info:    Redeclaring text symbol \textvisiblespace (encoding T5) on input line 121.
-LaTeX Encoding Info:    Redeclaring text symbol \textquotedbl (encoding T5) on input line 122.
-LaTeX Encoding Info:    Redeclaring text symbol \textdollar (encoding T5) on input line 123.
-LaTeX Encoding Info:    Redeclaring text symbol \textquoteright (encoding T5) on input line 124.
-LaTeX Encoding Info:    Redeclaring text symbol \textless (encoding T5) on input line 125.
-LaTeX Encoding Info:    Redeclaring text symbol \textgreater (encoding T5) on input line 126.
-LaTeX Encoding Info:    Redeclaring text symbol \textbackslash (encoding T5) on input line 127.
-LaTeX Encoding Info:    Redeclaring text symbol \textasciicircum (encoding T5) on input line 128.
-LaTeX Encoding Info:    Redeclaring text symbol \textunderscore (encoding T5) on input line 129.
-LaTeX Encoding Info:    Redeclaring text symbol \textquoteleft (encoding T5) on input line 130.
-LaTeX Encoding Info:    Redeclaring text symbol \textbraceleft (encoding T5) on input line 131.
-LaTeX Encoding Info:    Redeclaring text symbol \textbar (encoding T5) on input line 132.
-LaTeX Encoding Info:    Redeclaring text symbol \textbraceright (encoding T5) on input line 133.
-LaTeX Encoding Info:    Redeclaring text symbol \textasciitilde (encoding T5) on input line 134.
-LaTeX Encoding Info:    Redeclaring text command \horn (encoding T5) on input line 137.
-LaTeX Encoding Info:    Redeclaring text symbol \DJ (encoding T5) on input line 306.
-LaTeX Encoding Info:    Redeclaring text symbol \dj (encoding T5) on input line 307.
-LaTeX Encoding Info:    Redeclaring text symbol \Acircumflex (encoding T5) on input line 312.
-LaTeX Encoding Info:    Redeclaring text symbol \Abreve (encoding T5) on input line 319.
-LaTeX Encoding Info:    Redeclaring text symbol \Ecircumflex (encoding T5) on input line 326.
-LaTeX Encoding Info:    Redeclaring text symbol \Ocircumflex (encoding T5) on input line 333.
-LaTeX Encoding Info:    Redeclaring text symbol \Ohorn (encoding T5) on input line 340.
-LaTeX Encoding Info:    Redeclaring text symbol \Uhorn (encoding T5) on input line 347.
-LaTeX Encoding Info:    Redeclaring text symbol \acircumflex (encoding T5) on input line 354.
-LaTeX Encoding Info:    Redeclaring text symbol \abreve (encoding T5) on input line 361.
-LaTeX Encoding Info:    Redeclaring text symbol \ecircumflex (encoding T5) on input line 368.
-LaTeX Encoding Info:    Redeclaring text symbol \ocircumflex (encoding T5) on input line 375.
-LaTeX Encoding Info:    Redeclaring text symbol \ohorn (encoding T5) on input line 382.
-LaTeX Encoding Info:    Redeclaring text symbol \uhorn (encoding T5) on input line 389.
-LaTeX Encoding Info:    Redeclaring text symbol \ACIRCUMFLEX (encoding T5) on input line 397.
-LaTeX Encoding Info:    Redeclaring text symbol \ABREVE (encoding T5) on input line 404.
-LaTeX Encoding Info:    Redeclaring text symbol \ECIRCUMFLEX (encoding T5) on input line 411.
-LaTeX Encoding Info:    Redeclaring text symbol \OCIRCUMFLEX (encoding T5) on input line 418.
-LaTeX Encoding Info:    Redeclaring text symbol \OHORN (encoding T5) on input line 425.
-LaTeX Encoding Info:    Redeclaring text symbol \UHORN (encoding T5) on input line 432.
 )
 Package babel Info: Making " an active character on input line 147.
-)) (/usr/share/texmf-dist/tex/latex/geometry/geometry.sty
+)) (/usr/share/texlive/texmf-dist/tex/generic/babel/locale/vi/babel-vietnamese.tex
+Package babel Info: Importing font and identification data for vietnamese
+(babel)             from babel-vi.ini. Reported on input line 11.
+) (/usr/share/texlive/texmf-dist/tex/latex/geometry/geometry.sty
 Package: geometry 2020/01/02 v5.9 Page Geometry
- (/usr/share/texmf-dist/tex/generic/iftex/ifvtex.sty
+ (/usr/share/texlive/texmf-dist/tex/generic/iftex/ifvtex.sty
 Package: ifvtex 2019/10/25 v1.7 ifvtex legacy package. Use iftex instead.
 )
-\Gm@cnth=\count310
-\Gm@cntv=\count311
-\c@Gm@tempcnt=\count312
-\Gm@bindingoffset=\dimen163
-\Gm@wd@mp=\dimen164
-\Gm@odd@mp=\dimen165
-\Gm@even@mp=\dimen166
-\Gm@layoutwidth=\dimen167
-\Gm@layoutheight=\dimen168
-\Gm@layouthoffset=\dimen169
-\Gm@layoutvoffset=\dimen170
+\Gm@cnth=\count288
+\Gm@cntv=\count289
+\c@Gm@tempcnt=\count290
+\Gm@bindingoffset=\dimen155
+\Gm@wd@mp=\dimen156
+\Gm@odd@mp=\dimen157
+\Gm@even@mp=\dimen158
+\Gm@layoutwidth=\dimen159
+\Gm@layoutheight=\dimen160
+\Gm@layouthoffset=\dimen161
+\Gm@layoutvoffset=\dimen162
 \Gm@dimlist=\toks25
-) (/usr/share/texmf-dist/tex/latex/psnfss/times.sty
+) (/usr/share/texlive/texmf-dist/tex/latex/psnfss/times.sty
 Package: times 2020/03/25 PSNFSS-v9.3 (SPQR) 
-) (/usr/share/texmf-dist/tex/latex/graphics/graphicx.sty
-Package: graphicx 2024/12/31 v1.2e Enhanced LaTeX Graphics (DPC,SPQR)
- (/usr/share/texmf-dist/tex/latex/graphics/graphics.sty
-Package: graphics 2024/08/06 v1.4g Standard LaTeX Graphics (DPC,SPQR)
- (/usr/share/texmf-dist/tex/latex/graphics/trig.sty
-Package: trig 2023/12/02 v1.11 sin cos tan (DPC)
-) (/usr/share/texmf-dist/tex/latex/graphics-cfg/graphics.cfg
+) (/usr/share/texlive/texmf-dist/tex/latex/graphics/graphicx.sty
+Package: graphicx 2021/09/16 v1.2d Enhanced LaTeX Graphics (DPC,SPQR)
+ (/usr/share/texlive/texmf-dist/tex/latex/graphics/graphics.sty
+Package: graphics 2022/03/10 v1.4e Standard LaTeX Graphics (DPC,SPQR)
+ (/usr/share/texlive/texmf-dist/tex/latex/graphics/trig.sty
+Package: trig 2021/08/11 v1.11 sin cos tan (DPC)
+) (/usr/share/texlive/texmf-dist/tex/latex/graphics-cfg/graphics.cfg
 File: graphics.cfg 2016/06/04 v1.11 sample graphics configuration
 )
-Package graphics Info: Driver file: pdftex.def on input line 106.
- (/usr/share/texmf-dist/tex/latex/graphics-def/pdftex.def
-File: pdftex.def 2025/09/29 v1.2d Graphics/color driver for pdftex
+Package graphics Info: Driver file: pdftex.def on input line 107.
+ (/usr/share/texlive/texmf-dist/tex/latex/graphics-def/pdftex.def
+File: pdftex.def 2022/09/22 v1.2b Graphics/color driver for pdftex
 ))
-\Gin@req@height=\dimen171
-\Gin@req@width=\dimen172
-) (/usr/share/texmf-dist/tex/latex/float/float.sty
+\Gin@req@height=\dimen163
+\Gin@req@width=\dimen164
+) (/usr/share/texlive/texmf-dist/tex/latex/float/float.sty
 Package: float 2001/11/08 v1.3d Float enhancements (AL)
-\c@float@type=\count313
+\c@float@type=\count291
 \float@exts=\toks26
-\float@box=\box55
+\float@box=\box53
 \@float@everytoks=\toks27
-\@floatcapt=\box56
-) (/usr/share/texmf-dist/tex/latex/pgf/frontendlayer/tikz.sty (/usr/share/texmf-dist/tex/latex/pgf/basiclayer/pgf.sty (/usr/share/texmf-dist/tex/latex/pgf/utilities/pgfrcs.sty (/usr/share/texmf-dist/tex/generic/pgf/utilities/pgfutil-common.tex
+\@floatcapt=\box54
+) (/usr/share/texlive/texmf-dist/tex/latex/pgf/frontendlayer/tikz.sty (/usr/share/texlive/texmf-dist/tex/latex/pgf/basiclayer/pgf.sty (/usr/share/texlive/texmf-dist/tex/latex/pgf/utilities/pgfrcs.sty (/usr/share/texlive/texmf-dist/tex/generic/pgf/utilities/pgfutil-common.tex
 \pgfutil@everybye=\toks28
-\pgfutil@tempdima=\dimen173
-\pgfutil@tempdimb=\dimen174
-) (/usr/share/texmf-dist/tex/generic/pgf/utilities/pgfutil-latex.def
-\pgfutil@abb=\box57
-) (/usr/share/texmf-dist/tex/generic/pgf/utilities/pgfrcs.code.tex (/usr/share/texmf-dist/tex/generic/pgf/pgf.revision.tex)
-Package: pgfrcs 2025-08-29 v3.1.11a (3.1.11a)
+\pgfutil@tempdima=\dimen165
+\pgfutil@tempdimb=\dimen166
+) (/usr/share/texlive/texmf-dist/tex/generic/pgf/utilities/pgfutil-latex.def
+\pgfutil@abb=\box55
+) (/usr/share/texlive/texmf-dist/tex/generic/pgf/utilities/pgfrcs.code.tex (/usr/share/texlive/texmf-dist/tex/generic/pgf/pgf.revision.tex)
+Package: pgfrcs 2023-01-15 v3.1.10 (3.1.10)
 ))
-Package: pgf 2025-08-29 v3.1.11a (3.1.11a)
- (/usr/share/texmf-dist/tex/latex/pgf/basiclayer/pgfcore.sty (/usr/share/texmf-dist/tex/latex/pgf/systemlayer/pgfsys.sty (/usr/share/texmf-dist/tex/generic/pgf/systemlayer/pgfsys.code.tex
-Package: pgfsys 2025-08-29 v3.1.11a (3.1.11a)
- (/usr/share/texmf-dist/tex/generic/pgf/utilities/pgfkeys.code.tex
+Package: pgf 2023-01-15 v3.1.10 (3.1.10)
+ (/usr/share/texlive/texmf-dist/tex/latex/pgf/basiclayer/pgfcore.sty (/usr/share/texlive/texmf-dist/tex/latex/pgf/systemlayer/pgfsys.sty (/usr/share/texlive/texmf-dist/tex/generic/pgf/systemlayer/pgfsys.code.tex
+Package: pgfsys 2023-01-15 v3.1.10 (3.1.10)
+ (/usr/share/texlive/texmf-dist/tex/generic/pgf/utilities/pgfkeys.code.tex
 \pgfkeys@pathtoks=\toks29
 \pgfkeys@temptoks=\toks30
- (/usr/share/texmf-dist/tex/generic/pgf/utilities/pgfkeyslibraryfiltered.code.tex
+ (/usr/share/texlive/texmf-dist/tex/generic/pgf/utilities/pgfkeyslibraryfiltered.code.tex
 \pgfkeys@tmptoks=\toks31
 ))
-\pgf@x=\dimen175
-\pgf@y=\dimen176
-\pgf@xa=\dimen177
-\pgf@ya=\dimen178
-\pgf@xb=\dimen179
-\pgf@yb=\dimen180
-\pgf@xc=\dimen181
-\pgf@yc=\dimen182
-\pgf@xd=\dimen183
-\pgf@yd=\dimen184
+\pgf@x=\dimen167
+\pgf@y=\dimen168
+\pgf@xa=\dimen169
+\pgf@ya=\dimen170
+\pgf@xb=\dimen171
+\pgf@yb=\dimen172
+\pgf@xc=\dimen173
+\pgf@yc=\dimen174
+\pgf@xd=\dimen175
+\pgf@yd=\dimen176
 \w@pgf@writea=\write3
 \r@pgf@reada=\read3
-\c@pgf@counta=\count314
-\c@pgf@countb=\count315
-\c@pgf@countc=\count316
-\c@pgf@countd=\count317
+\c@pgf@counta=\count292
+\c@pgf@countb=\count293
+\c@pgf@countc=\count294
+\c@pgf@countd=\count295
 \t@pgf@toka=\toks32
 \t@pgf@tokb=\toks33
 \t@pgf@tokc=\toks34
-\pgf@sys@id@count=\count318
- (/usr/share/texmf-dist/tex/generic/pgf/systemlayer/pgf.cfg
-File: pgf.cfg 2025-08-29 v3.1.11a (3.1.11a)
+\pgf@sys@id@count=\count296
+ (/usr/share/texlive/texmf-dist/tex/generic/pgf/systemlayer/pgf.cfg
+File: pgf.cfg 2023-01-15 v3.1.10 (3.1.10)
 )
 Driver file for pgf: pgfsys-pdftex.def
- (/usr/share/texmf-dist/tex/generic/pgf/systemlayer/pgfsys-pdftex.def
-File: pgfsys-pdftex.def 2025-08-29 v3.1.11a (3.1.11a)
- (/usr/share/texmf-dist/tex/generic/pgf/systemlayer/pgfsys-common-pdf.def
-File: pgfsys-common-pdf.def 2025-08-29 v3.1.11a (3.1.11a)
-))) (/usr/share/texmf-dist/tex/generic/pgf/systemlayer/pgfsyssoftpath.code.tex
-File: pgfsyssoftpath.code.tex 2025-08-29 v3.1.11a (3.1.11a)
-\pgfsyssoftpath@smallbuffer@items=\count319
-\pgfsyssoftpath@bigbuffer@items=\count320
-) (/usr/share/texmf-dist/tex/generic/pgf/systemlayer/pgfsysprotocol.code.tex
-File: pgfsysprotocol.code.tex 2025-08-29 v3.1.11a (3.1.11a)
-)) (/usr/share/texmf-dist/tex/latex/xcolor/xcolor.sty
-Package: xcolor 2024/09/29 v3.02 LaTeX color extensions (UK)
- (/usr/share/texmf-dist/tex/latex/graphics-cfg/color.cfg
+ (/usr/share/texlive/texmf-dist/tex/generic/pgf/systemlayer/pgfsys-pdftex.def
+File: pgfsys-pdftex.def 2023-01-15 v3.1.10 (3.1.10)
+ (/usr/share/texlive/texmf-dist/tex/generic/pgf/systemlayer/pgfsys-common-pdf.def
+File: pgfsys-common-pdf.def 2023-01-15 v3.1.10 (3.1.10)
+))) (/usr/share/texlive/texmf-dist/tex/generic/pgf/systemlayer/pgfsyssoftpath.code.tex
+File: pgfsyssoftpath.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgfsyssoftpath@smallbuffer@items=\count297
+\pgfsyssoftpath@bigbuffer@items=\count298
+) (/usr/share/texlive/texmf-dist/tex/generic/pgf/systemlayer/pgfsysprotocol.code.tex
+File: pgfsysprotocol.code.tex 2023-01-15 v3.1.10 (3.1.10)
+)) (/usr/share/texlive/texmf-dist/tex/latex/xcolor/xcolor.sty
+Package: xcolor 2023/11/15 v3.01 LaTeX color extensions (UK)
+ (/usr/share/texlive/texmf-dist/tex/latex/graphics-cfg/color.cfg
 File: color.cfg 2016/01/02 v1.6 sample color configuration
 )
 Package xcolor Info: Driver file: pdftex.def on input line 274.
- (/usr/share/texmf-dist/tex/latex/graphics/mathcolor.ltx)
-Package xcolor Info: Model `cmy' substituted by `cmy0' on input line 1349.
-Package xcolor Info: Model `hsb' substituted by `rgb' on input line 1353.
-Package xcolor Info: Model `RGB' extended on input line 1365.
-Package xcolor Info: Model `HTML' substituted by `rgb' on input line 1367.
-Package xcolor Info: Model `Hsb' substituted by `hsb' on input line 1368.
-Package xcolor Info: Model `tHsb' substituted by `hsb' on input line 1369.
-Package xcolor Info: Model `HSB' substituted by `hsb' on input line 1370.
-Package xcolor Info: Model `Gray' substituted by `gray' on input line 1371.
-Package xcolor Info: Model `wave' substituted by `hsb' on input line 1372.
-) (/usr/share/texmf-dist/tex/generic/pgf/basiclayer/pgfcore.code.tex
-Package: pgfcore 2025-08-29 v3.1.11a (3.1.11a)
- (/usr/share/texmf-dist/tex/generic/pgf/math/pgfmath.code.tex (/usr/share/texmf-dist/tex/generic/pgf/math/pgfmathutil.code.tex) (/usr/share/texmf-dist/tex/generic/pgf/math/pgfmathparser.code.tex
-\pgfmath@dimen=\dimen185
-\pgfmath@count=\count321
-\pgfmath@box=\box58
+ (/usr/share/texlive/texmf-dist/tex/latex/graphics/mathcolor.ltx)
+Package xcolor Info: Model `cmy' substituted by `cmy0' on input line 1350.
+Package xcolor Info: Model `hsb' substituted by `rgb' on input line 1354.
+Package xcolor Info: Model `RGB' extended on input line 1366.
+Package xcolor Info: Model `HTML' substituted by `rgb' on input line 1368.
+Package xcolor Info: Model `Hsb' substituted by `hsb' on input line 1369.
+Package xcolor Info: Model `tHsb' substituted by `hsb' on input line 1370.
+Package xcolor Info: Model `HSB' substituted by `hsb' on input line 1371.
+Package xcolor Info: Model `Gray' substituted by `gray' on input line 1372.
+Package xcolor Info: Model `wave' substituted by `hsb' on input line 1373.
+) (/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcore.code.tex
+Package: pgfcore 2023-01-15 v3.1.10 (3.1.10)
+ (/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmath.code.tex (/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathutil.code.tex) (/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathparser.code.tex
+\pgfmath@dimen=\dimen177
+\pgfmath@count=\count299
+\pgfmath@box=\box56
 \pgfmath@toks=\toks35
 \pgfmath@stack@operand=\toks36
 \pgfmath@stack@operation=\toks37
-) (/usr/share/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.code.tex) (/usr/share/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.basic.code.tex) (/usr/share/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.trigonometric.code.tex) (/usr/share/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.random.code.tex) (/usr/share/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.comparison.code.tex) (/usr/share/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.base.code.tex) (/usr/share/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.round.code.tex) (/usr/share/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.misc.code.tex) (/usr/share/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.integerarithmetics.code.tex) (/usr/share/texmf-dist/tex/generic/pgf/math/pgfmathcalc.code.tex) (/usr/share/texmf-dist/tex/generic/pgf/math/pgfmathfloat.code.tex
-\c@pgfmathroundto@lastzeros=\count322
-)) (/usr/share/texmf-dist/tex/generic/pgf/math/pgfint.code.tex) (/usr/share/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepoints.code.tex
-File: pgfcorepoints.code.tex 2025-08-29 v3.1.11a (3.1.11a)
-\pgf@picminx=\dimen186
-\pgf@picmaxx=\dimen187
-\pgf@picminy=\dimen188
-\pgf@picmaxy=\dimen189
-\pgf@pathminx=\dimen190
-\pgf@pathmaxx=\dimen191
-\pgf@pathminy=\dimen192
-\pgf@pathmaxy=\dimen193
-\pgf@xx=\dimen194
-\pgf@xy=\dimen195
-\pgf@yx=\dimen196
-\pgf@yy=\dimen197
-\pgf@zx=\dimen198
-\pgf@zy=\dimen199
-) (/usr/share/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepathconstruct.code.tex
-File: pgfcorepathconstruct.code.tex 2025-08-29 v3.1.11a (3.1.11a)
-\pgf@path@lastx=\dimen256
-\pgf@path@lasty=\dimen257
-) (/usr/share/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepathusage.code.tex
-File: pgfcorepathusage.code.tex 2025-08-29 v3.1.11a (3.1.11a)
-\pgf@shorten@end@additional=\dimen258
-\pgf@shorten@start@additional=\dimen259
-) (/usr/share/texmf-dist/tex/generic/pgf/basiclayer/pgfcorescopes.code.tex
-File: pgfcorescopes.code.tex 2025-08-29 v3.1.11a (3.1.11a)
-\pgfpic=\box59
-\pgf@hbox=\box60
-\pgf@layerbox@main=\box61
-\pgf@picture@serial@count=\count323
-) (/usr/share/texmf-dist/tex/generic/pgf/basiclayer/pgfcoregraphicstate.code.tex
-File: pgfcoregraphicstate.code.tex 2025-08-29 v3.1.11a (3.1.11a)
-\pgflinewidth=\dimen260
-) (/usr/share/texmf-dist/tex/generic/pgf/basiclayer/pgfcoretransformations.code.tex
-File: pgfcoretransformations.code.tex 2025-08-29 v3.1.11a (3.1.11a)
-\pgf@pt@x=\dimen261
-\pgf@pt@y=\dimen262
-\pgf@pt@temp=\dimen263
-) (/usr/share/texmf-dist/tex/generic/pgf/basiclayer/pgfcorequick.code.tex
-File: pgfcorequick.code.tex 2025-08-29 v3.1.11a (3.1.11a)
-) (/usr/share/texmf-dist/tex/generic/pgf/basiclayer/pgfcoreobjects.code.tex
-File: pgfcoreobjects.code.tex 2025-08-29 v3.1.11a (3.1.11a)
-) (/usr/share/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepathprocessing.code.tex
-File: pgfcorepathprocessing.code.tex 2025-08-29 v3.1.11a (3.1.11a)
-) (/usr/share/texmf-dist/tex/generic/pgf/basiclayer/pgfcorearrows.code.tex
-File: pgfcorearrows.code.tex 2025-08-29 v3.1.11a (3.1.11a)
-\pgfarrowsep=\dimen264
-) (/usr/share/texmf-dist/tex/generic/pgf/basiclayer/pgfcoreshade.code.tex
-File: pgfcoreshade.code.tex 2025-08-29 v3.1.11a (3.1.11a)
-\pgf@max=\dimen265
-\pgf@sys@shading@range@num=\count324
-\pgf@shadingcount=\count325
-) (/usr/share/texmf-dist/tex/generic/pgf/basiclayer/pgfcoreimage.code.tex
-File: pgfcoreimage.code.tex 2025-08-29 v3.1.11a (3.1.11a)
-) (/usr/share/texmf-dist/tex/generic/pgf/basiclayer/pgfcoreexternal.code.tex
-File: pgfcoreexternal.code.tex 2025-08-29 v3.1.11a (3.1.11a)
-\pgfexternal@startupbox=\box62
-) (/usr/share/texmf-dist/tex/generic/pgf/basiclayer/pgfcorelayers.code.tex
-File: pgfcorelayers.code.tex 2025-08-29 v3.1.11a (3.1.11a)
-) (/usr/share/texmf-dist/tex/generic/pgf/basiclayer/pgfcoretransparency.code.tex
-File: pgfcoretransparency.code.tex 2025-08-29 v3.1.11a (3.1.11a)
-) (/usr/share/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepatterns.code.tex
-File: pgfcorepatterns.code.tex 2025-08-29 v3.1.11a (3.1.11a)
-) (/usr/share/texmf-dist/tex/generic/pgf/basiclayer/pgfcorerdf.code.tex
-File: pgfcorerdf.code.tex 2025-08-29 v3.1.11a (3.1.11a)
-))) (/usr/share/texmf-dist/tex/generic/pgf/modules/pgfmoduleshapes.code.tex
-File: pgfmoduleshapes.code.tex 2025-08-29 v3.1.11a (3.1.11a)
-\pgfnodeparttextbox=\box63
-) (/usr/share/texmf-dist/tex/generic/pgf/modules/pgfmoduleplot.code.tex
-File: pgfmoduleplot.code.tex 2025-08-29 v3.1.11a (3.1.11a)
-) (/usr/share/texmf-dist/tex/latex/pgf/compatibility/pgfcomp-version-0-65.sty
-Package: pgfcomp-version-0-65 2025-08-29 v3.1.11a (3.1.11a)
-\pgf@nodesepstart=\dimen266
-\pgf@nodesepend=\dimen267
-) (/usr/share/texmf-dist/tex/latex/pgf/compatibility/pgfcomp-version-1-18.sty
-Package: pgfcomp-version-1-18 2025-08-29 v3.1.11a (3.1.11a)
-)) (/usr/share/texmf-dist/tex/latex/pgf/utilities/pgffor.sty (/usr/share/texmf-dist/tex/latex/pgf/utilities/pgfkeys.sty (/usr/share/texmf-dist/tex/generic/pgf/utilities/pgfkeys.code.tex)) (/usr/share/texmf-dist/tex/latex/pgf/math/pgfmath.sty (/usr/share/texmf-dist/tex/generic/pgf/math/pgfmath.code.tex)) (/usr/share/texmf-dist/tex/generic/pgf/utilities/pgffor.code.tex
-Package: pgffor 2025-08-29 v3.1.11a (3.1.11a)
-\pgffor@iter=\dimen268
-\pgffor@skip=\dimen269
+) (/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.code.tex) (/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.basic.code.tex) (/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.trigonometric.code.tex) (/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.random.code.tex) (/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.comparison.code.tex) (/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.base.code.tex) (/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.round.code.tex) (/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.misc.code.tex) (/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.integerarithmetics.code.tex) (/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathcalc.code.tex) (/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathfloat.code.tex
+\c@pgfmathroundto@lastzeros=\count300
+)) (/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfint.code.tex) (/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepoints.code.tex
+File: pgfcorepoints.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgf@picminx=\dimen178
+\pgf@picmaxx=\dimen179
+\pgf@picminy=\dimen180
+\pgf@picmaxy=\dimen181
+\pgf@pathminx=\dimen182
+\pgf@pathmaxx=\dimen183
+\pgf@pathminy=\dimen184
+\pgf@pathmaxy=\dimen185
+\pgf@xx=\dimen186
+\pgf@xy=\dimen187
+\pgf@yx=\dimen188
+\pgf@yy=\dimen189
+\pgf@zx=\dimen190
+\pgf@zy=\dimen191
+) (/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepathconstruct.code.tex
+File: pgfcorepathconstruct.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgf@path@lastx=\dimen192
+\pgf@path@lasty=\dimen193
+) (/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepathusage.code.tex
+File: pgfcorepathusage.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgf@shorten@end@additional=\dimen194
+\pgf@shorten@start@additional=\dimen195
+) (/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcorescopes.code.tex
+File: pgfcorescopes.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgfpic=\box57
+\pgf@hbox=\box58
+\pgf@layerbox@main=\box59
+\pgf@picture@serial@count=\count301
+) (/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcoregraphicstate.code.tex
+File: pgfcoregraphicstate.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgflinewidth=\dimen196
+) (/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcoretransformations.code.tex
+File: pgfcoretransformations.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgf@pt@x=\dimen197
+\pgf@pt@y=\dimen198
+\pgf@pt@temp=\dimen199
+) (/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcorequick.code.tex
+File: pgfcorequick.code.tex 2023-01-15 v3.1.10 (3.1.10)
+) (/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcoreobjects.code.tex
+File: pgfcoreobjects.code.tex 2023-01-15 v3.1.10 (3.1.10)
+) (/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepathprocessing.code.tex
+File: pgfcorepathprocessing.code.tex 2023-01-15 v3.1.10 (3.1.10)
+) (/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcorearrows.code.tex
+File: pgfcorearrows.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgfarrowsep=\dimen256
+) (/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcoreshade.code.tex
+File: pgfcoreshade.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgf@max=\dimen257
+\pgf@sys@shading@range@num=\count302
+\pgf@shadingcount=\count303
+) (/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcoreimage.code.tex
+File: pgfcoreimage.code.tex 2023-01-15 v3.1.10 (3.1.10)
+) (/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcoreexternal.code.tex
+File: pgfcoreexternal.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgfexternal@startupbox=\box60
+) (/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcorelayers.code.tex
+File: pgfcorelayers.code.tex 2023-01-15 v3.1.10 (3.1.10)
+) (/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcoretransparency.code.tex
+File: pgfcoretransparency.code.tex 2023-01-15 v3.1.10 (3.1.10)
+) (/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepatterns.code.tex
+File: pgfcorepatterns.code.tex 2023-01-15 v3.1.10 (3.1.10)
+) (/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcorerdf.code.tex
+File: pgfcorerdf.code.tex 2023-01-15 v3.1.10 (3.1.10)
+))) (/usr/share/texlive/texmf-dist/tex/generic/pgf/modules/pgfmoduleshapes.code.tex
+File: pgfmoduleshapes.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgfnodeparttextbox=\box61
+) (/usr/share/texlive/texmf-dist/tex/generic/pgf/modules/pgfmoduleplot.code.tex
+File: pgfmoduleplot.code.tex 2023-01-15 v3.1.10 (3.1.10)
+) (/usr/share/texlive/texmf-dist/tex/latex/pgf/compatibility/pgfcomp-version-0-65.sty
+Package: pgfcomp-version-0-65 2023-01-15 v3.1.10 (3.1.10)
+\pgf@nodesepstart=\dimen258
+\pgf@nodesepend=\dimen259
+) (/usr/share/texlive/texmf-dist/tex/latex/pgf/compatibility/pgfcomp-version-1-18.sty
+Package: pgfcomp-version-1-18 2023-01-15 v3.1.10 (3.1.10)
+)) (/usr/share/texlive/texmf-dist/tex/latex/pgf/utilities/pgffor.sty (/usr/share/texlive/texmf-dist/tex/latex/pgf/utilities/pgfkeys.sty (/usr/share/texlive/texmf-dist/tex/generic/pgf/utilities/pgfkeys.code.tex)) (/usr/share/texlive/texmf-dist/tex/latex/pgf/math/pgfmath.sty (/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmath.code.tex)) (/usr/share/texlive/texmf-dist/tex/generic/pgf/utilities/pgffor.code.tex
+Package: pgffor 2023-01-15 v3.1.10 (3.1.10)
+\pgffor@iter=\dimen260
+\pgffor@skip=\dimen261
 \pgffor@stack=\toks38
 \pgffor@toks=\toks39
-)) (/usr/share/texmf-dist/tex/generic/pgf/frontendlayer/tikz/tikz.code.tex
-Package: tikz 2025-08-29 v3.1.11a (3.1.11a)
- (/usr/share/texmf-dist/tex/generic/pgf/libraries/pgflibraryplothandlers.code.tex
-File: pgflibraryplothandlers.code.tex 2025-08-29 v3.1.11a (3.1.11a)
-\pgf@plot@mark@count=\count326
-\pgfplotmarksize=\dimen270
+)) (/usr/share/texlive/texmf-dist/tex/generic/pgf/frontendlayer/tikz/tikz.code.tex
+Package: tikz 2023-01-15 v3.1.10 (3.1.10)
+ (/usr/share/texlive/texmf-dist/tex/generic/pgf/libraries/pgflibraryplothandlers.code.tex
+File: pgflibraryplothandlers.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgf@plot@mark@count=\count304
+\pgfplotmarksize=\dimen262
 )
-\tikz@lastx=\dimen271
-\tikz@lasty=\dimen272
-\tikz@lastxsaved=\dimen273
-\tikz@lastysaved=\dimen274
-\tikz@lastmovetox=\dimen275
-\tikz@lastmovetoy=\dimen276
-\tikzleveldistance=\dimen277
-\tikzsiblingdistance=\dimen278
-\tikz@figbox=\box64
-\tikz@figbox@bg=\box65
-\tikz@tempbox=\box66
-\tikz@tempbox@bg=\box67
-\tikztreelevel=\count327
-\tikznumberofchildren=\count328
-\tikznumberofcurrentchild=\count329
-\tikz@fig@count=\count330
- (/usr/share/texmf-dist/tex/generic/pgf/modules/pgfmodulematrix.code.tex
-File: pgfmodulematrix.code.tex 2025-08-29 v3.1.11a (3.1.11a)
-\pgfmatrixcurrentrow=\count331
-\pgfmatrixcurrentcolumn=\count332
-\pgf@matrix@numberofcolumns=\count333
+\tikz@lastx=\dimen263
+\tikz@lasty=\dimen264
+\tikz@lastxsaved=\dimen265
+\tikz@lastysaved=\dimen266
+\tikz@lastmovetox=\dimen267
+\tikz@lastmovetoy=\dimen268
+\tikzleveldistance=\dimen269
+\tikzsiblingdistance=\dimen270
+\tikz@figbox=\box62
+\tikz@figbox@bg=\box63
+\tikz@tempbox=\box64
+\tikz@tempbox@bg=\box65
+\tikztreelevel=\count305
+\tikznumberofchildren=\count306
+\tikznumberofcurrentchild=\count307
+\tikz@fig@count=\count308
+ (/usr/share/texlive/texmf-dist/tex/generic/pgf/modules/pgfmodulematrix.code.tex
+File: pgfmodulematrix.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgfmatrixcurrentrow=\count309
+\pgfmatrixcurrentcolumn=\count310
+\pgf@matrix@numberofcolumns=\count311
 )
-\tikz@expandcount=\count334
- (/usr/share/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tikzlibrarytopaths.code.tex
-File: tikzlibrarytopaths.code.tex 2025-08-29 v3.1.11a (3.1.11a)
-))) (/usr/share/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tikzlibrarycalc.code.tex
-File: tikzlibrarycalc.code.tex 2025-08-29 v3.1.11a (3.1.11a)
-) (/usr/share/texmf-dist/tex/latex/listings/listings.sty
-\lst@mode=\count335
-\lst@gtempboxa=\box68
+\tikz@expandcount=\count312
+ (/usr/share/texlive/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tikzlibrarytopaths.code.tex
+File: tikzlibrarytopaths.code.tex 2023-01-15 v3.1.10 (3.1.10)
+))) (/usr/share/texlive/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tikzlibrarycalc.code.tex
+File: tikzlibrarycalc.code.tex 2023-01-15 v3.1.10 (3.1.10)
+) (/usr/share/texlive/texmf-dist/tex/latex/listings/listings.sty
+\lst@mode=\count313
+\lst@gtempboxa=\box66
 \lst@token=\toks40
-\lst@length=\count336
-\lst@currlwidth=\dimen279
-\lst@column=\count337
-\lst@pos=\count338
-\lst@lostspace=\dimen280
-\lst@width=\dimen281
-\lst@newlines=\count339
-\lst@lineno=\count340
-\lst@maxwidth=\dimen282
- (/usr/share/texmf-dist/tex/latex/listings/lstpatch.sty
-File: lstpatch.sty 2025/11/14 1.11b (Carsten Heinz)
-) (/usr/share/texmf-dist/tex/latex/listings/lstmisc.sty
-File: lstmisc.sty 2025/11/14 1.11b (Carsten Heinz)
-\c@lstnumber=\count341
-\lst@skipnumbers=\count342
-\lst@framebox=\box69
-) (/usr/share/texmf-dist/tex/latex/listings/listings.cfg
-File: listings.cfg 2025/11/14 1.11b listings configuration
+\lst@length=\count314
+\lst@currlwidth=\dimen271
+\lst@column=\count315
+\lst@pos=\count316
+\lst@lostspace=\dimen272
+\lst@width=\dimen273
+\lst@newlines=\count317
+\lst@lineno=\count318
+\lst@maxwidth=\dimen274
+ (/usr/share/texlive/texmf-dist/tex/latex/listings/lstmisc.sty
+File: lstmisc.sty 2023/02/27 1.9 (Carsten Heinz)
+\c@lstnumber=\count319
+\lst@skipnumbers=\count320
+\lst@framebox=\box67
+) (/usr/share/texlive/texmf-dist/tex/latex/listings/listings.cfg
+File: listings.cfg 2023/02/27 1.9 listings configuration
 ))
-Package: listings 2025/11/14 1.11b (Carsten Heinz)
-
-==> First Aid for listings.sty no longer applied!
-    Expected:
-        2024/09/23 1.10c (Carsten Heinz)
-    but found:
-        2025/11/14 1.11b (Carsten Heinz)
-    so I'm assuming it got fixed.
-(/usr/share/texmf-dist/tex/latex/tcolorbox/tcolorbox.sty
-Package: tcolorbox 2025/11/28 version 6.9.0 text color boxes
- (/usr/share/texmf-dist/tex/latex/tools/verbatim.sty
-Package: verbatim 2024-01-22 v1.5x LaTeX2e package for verbatim enhancements
+Package: listings 2023/02/27 1.9 (Carsten Heinz)
+ (/usr/share/texlive/texmf-dist/tex/latex/pdflscape/pdflscape.sty
+Package: pdflscape 2022-10-27 v0.13 Display of landscape pages in PDF
+ (/usr/share/texlive/texmf-dist/tex/latex/pdflscape/pdflscape-nometadata.sty
+Package: pdflscape-nometadata 2022-10-28 v0.13 Display of landscape pages in PDF (HO)
+ (/usr/share/texlive/texmf-dist/tex/latex/graphics/lscape.sty
+Package: lscape 2020/05/28 v3.02 Landscape Pages (DPC)
+)
+Package pdflscape Info: Auto-detected driver: pdftex on input line 81.
+)) (/usr/share/texlive/texmf-dist/tex/latex/tcolorbox/tcolorbox.sty
+Package: tcolorbox 2024/01/10 version 6.2.0 text color boxes
+ (/usr/share/texlive/texmf-dist/tex/latex/tools/verbatim.sty
+Package: verbatim 2023-11-06 v1.5v LaTeX2e package for verbatim enhancements
 \every@verbatim=\toks41
 \verbatim@line=\toks42
 \verbatim@in@stream=\read4
-) (/usr/share/texmf-dist/tex/latex/environ/environ.sty
+) (/usr/share/texlive/texmf-dist/tex/latex/environ/environ.sty
 Package: environ 2014/05/04 v0.3 A new way to define environments
- (/usr/share/texmf-dist/tex/latex/trimspaces/trimspaces.sty
+ (/usr/share/texlive/texmf-dist/tex/latex/trimspaces/trimspaces.sty
 Package: trimspaces 2009/09/17 v1.1 Trim spaces around a token list
 ))
-\tcb@titlebox=\box70
-\tcb@upperbox=\box71
-\tcb@lowerbox=\box72
-\tcb@phantombox=\box73
-\c@tcbbreakpart=\count343
-\c@tcblayer=\count344
-\c@tcolorbox@number=\count345
-\l__tcobox_tmpa_box=\box74
-\l__tcobox_tmpa_dim=\dimen283
+\tcb@titlebox=\box68
+\tcb@upperbox=\box69
+\tcb@lowerbox=\box70
+\tcb@phantombox=\box71
+\c@tcbbreakpart=\count321
+\c@tcblayer=\count322
+\c@tcolorbox@number=\count323
+\l__tcobox_tmpa_box=\box72
+\l__tcobox_tmpa_dim=\dimen275
+\tcb@temp=\box73
+\tcb@temp=\box74
 \tcb@temp=\box75
 \tcb@temp=\box76
-\tcb@temp=\box77
-\tcb@temp=\box78
- (/usr/share/texmf-dist/tex/latex/tcolorbox/tcbraster.code.tex
-Library (tcolorbox): 'tcbraster.code.tex' version '6.9.0'
-\c@tcbrastercolumn=\count346
-\c@tcbrasterrow=\count347
-\c@tcbrasternum=\count348
-\c@tcbraster=\count349
-) (/usr/share/texmf-dist/tex/latex/tcolorbox/tcbskins.code.tex
-Library (tcolorbox): 'tcbskins.code.tex' version '6.9.0'
-(/usr/share/texmf-dist/tex/latex/tikzfill/tikzfill.image.sty
+ (/usr/share/texlive/texmf-dist/tex/latex/tcolorbox/tcbraster.code.tex
+Library (tcolorbox): 'tcbraster.code.tex' version '6.2.0'
+\c@tcbrastercolumn=\count324
+\c@tcbrasterrow=\count325
+\c@tcbrasternum=\count326
+\c@tcbraster=\count327
+) (/usr/share/texlive/texmf-dist/tex/latex/tcolorbox/tcbskins.code.tex
+Library (tcolorbox): 'tcbskins.code.tex' version '6.2.0'
+(/usr/share/texlive/texmf-dist/tex/latex/tikzfill/tikzfill.image.sty
 Package: tikzfill.image 2023/08/08 v1.0.1 Image filling library for TikZ
- (/usr/share/texmf-dist/tex/latex/tikzfill/tikzfill-common.sty
+ (/usr/share/texlive/texmf-dist/tex/latex/tikzfill/tikzfill-common.sty
 Package: tikzfill-common 2023/08/08 v1.0.1 Auxiliary code for tikzfill
-) (/usr/share/texmf-dist/tex/latex/tikzfill/tikzlibraryfill.image.code.tex
+) (/usr/share/texlive/texmf-dist/tex/latex/tikzfill/tikzlibraryfill.image.code.tex
 File: tikzlibraryfill.image.code.tex 2023/08/08 v1.0.1 Image filling library
-\l__tikzfill_img_box=\box79
-)) (/usr/share/texmf-dist/tex/latex/tcolorbox/tcbskinsjigsaw.code.tex
-Library (tcolorbox): 'tcbskinsjigsaw.code.tex' version '6.9.0'
-)) (/usr/share/texmf-dist/tex/latex/tcolorbox/tcbbreakable.code.tex
-Library (tcolorbox): 'tcbbreakable.code.tex' version '6.9.0'
-(/usr/share/texmf-dist/tex/latex/pdfcol/pdfcol.sty
+\l__tikzfill_img_box=\box77
+)) (/usr/share/texlive/texmf-dist/tex/latex/tcolorbox/tcbskinsjigsaw.code.tex
+Library (tcolorbox): 'tcbskinsjigsaw.code.tex' version '6.2.0'
+)) (/usr/share/texlive/texmf-dist/tex/latex/tcolorbox/tcbbreakable.code.tex
+Library (tcolorbox): 'tcbbreakable.code.tex' version '6.2.0'
+(/usr/share/texlive/texmf-dist/tex/latex/pdfcol/pdfcol.sty
 Package: pdfcol 2022-09-21 v1.7 Handle new color stacks for pdfTeX (HO)
 )
 Package pdfcol Info: New color stack `tcb@breakable' = 1 on input line 23.
-\tcb@testbox=\box80
-\tcb@totalupperbox=\box81
-\tcb@totallowerbox=\box82
-) (/usr/share/texmf-dist/tex/latex/tcolorbox/tcbhooks.code.tex
-Library (tcolorbox): 'tcbhooks.code.tex' version '6.9.0'
-) (/usr/share/texmf-dist/tex/latex/tcolorbox/tcbtheorems.code.tex
-Library (tcolorbox): 'tcbtheorems.code.tex' version '6.9.0'
-) (/usr/share/texmf-dist/tex/latex/tcolorbox/tcbfitting.code.tex
-Library (tcolorbox): 'tcbfitting.code.tex' version '6.9.0'
-\tcbfitdim=\dimen284
-\tcb@lowerfitdim=\dimen285
-\tcb@upperfitdim=\dimen286
-\tcb@cur@hbadness=\count350
-) (/usr/share/texmf-dist/tex/latex/tcolorbox/tcblistingsutf8.code.tex
-Library (tcolorbox): 'tcblistingsutf8.code.tex' version '6.9.0'
-(/usr/share/texmf-dist/tex/latex/tcolorbox/tcblistings.code.tex
-Library (tcolorbox): 'tcblistings.code.tex' version '6.9.0'
-(/usr/share/texmf-dist/tex/latex/tcolorbox/tcblistingscore.code.tex
-Library (tcolorbox): 'tcblistingscore.code.tex' version '6.9.0'
-(/usr/share/texmf-dist/tex/latex/tcolorbox/tcbprocessing.code.tex
-Library (tcolorbox): 'tcbprocessing.code.tex' version '6.9.0'
+\tcb@testbox=\box78
+\tcb@totalupperbox=\box79
+\tcb@totallowerbox=\box80
+) (/usr/share/texlive/texmf-dist/tex/latex/tcolorbox/tcbhooks.code.tex
+Library (tcolorbox): 'tcbhooks.code.tex' version '6.2.0'
+) (/usr/share/texlive/texmf-dist/tex/latex/tcolorbox/tcbtheorems.code.tex
+Library (tcolorbox): 'tcbtheorems.code.tex' version '6.2.0'
+) (/usr/share/texlive/texmf-dist/tex/latex/tcolorbox/tcbfitting.code.tex
+Library (tcolorbox): 'tcbfitting.code.tex' version '6.2.0'
+\tcbfitdim=\dimen276
+\tcb@lowerfitdim=\dimen277
+\tcb@upperfitdim=\dimen278
+\tcb@cur@hbadness=\count328
+) (/usr/share/texlive/texmf-dist/tex/latex/tcolorbox/tcblistingsutf8.code.tex
+Library (tcolorbox): 'tcblistingsutf8.code.tex' version '6.2.0'
+(/usr/share/texlive/texmf-dist/tex/latex/tcolorbox/tcblistings.code.tex
+Library (tcolorbox): 'tcblistings.code.tex' version '6.2.0'
+(/usr/share/texlive/texmf-dist/tex/latex/tcolorbox/tcblistingscore.code.tex
+Library (tcolorbox): 'tcblistingscore.code.tex' version '6.2.0'
+(/usr/share/texlive/texmf-dist/tex/latex/tcolorbox/tcbprocessing.code.tex
+Library (tcolorbox): 'tcbprocessing.code.tex' version '6.2.0'
 )
-\c@tcblisting=\count351
-)) (/usr/share/texmf-dist/tex/latex/listingsutf8/listingsutf8.sty
+\c@tcblisting=\count329
+)) (/usr/share/texlive/texmf-dist/tex/latex/listingsutf8/listingsutf8.sty
 Package: listingsutf8 2019-12-10 v1.5 Allow UTF-8 in listings input (HO)
-)) (/usr/share/texmf-dist/tex/latex/tcolorbox/tcbexternal.code.tex
-Library (tcolorbox): 'tcbexternal.code.tex' version '6.9.0'
-) (/usr/share/texmf-dist/tex/latex/tcolorbox/tcbmagazine.code.tex
-Library (tcolorbox): 'tcbmagazine.code.tex' version '6.9.0'
-) (/usr/share/texmf-dist/tex/latex/tcolorbox/tcbvignette.code.tex
-Library (tcolorbox): 'tcbvignette.code.tex' version '6.9.0'
-(/usr/share/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tikzlibraryfadings.code.tex
-File: tikzlibraryfadings.code.tex 2025-08-29 v3.1.11a (3.1.11a)
- (/usr/share/texmf-dist/tex/generic/pgf/libraries/pgflibraryfadings.code.tex
-File: pgflibraryfadings.code.tex 2025-08-29 v3.1.11a (3.1.11a)
-))) (/usr/share/texmf-dist/tex/latex/tcolorbox/tcbposter.code.tex
-Library (tcolorbox): 'tcbposter.code.tex' version '6.9.0'
-)) (/usr/share/texmf-dist/tex/latex/booktabs/booktabs.sty
+ (/usr/share/texlive/texmf-dist/tex/generic/stringenc/stringenc.sty
+Package: stringenc 2019/11/29 v1.12 Convert strings between diff. encodings (HO)
+))) (/usr/share/texlive/texmf-dist/tex/latex/tcolorbox/tcbexternal.code.tex
+Library (tcolorbox): 'tcbexternal.code.tex' version '6.2.0'
+) (/usr/share/texlive/texmf-dist/tex/latex/tcolorbox/tcbmagazine.code.tex
+Library (tcolorbox): 'tcbmagazine.code.tex' version '6.2.0'
+) (/usr/share/texlive/texmf-dist/tex/latex/tcolorbox/tcbvignette.code.tex
+Library (tcolorbox): 'tcbvignette.code.tex' version '6.2.0'
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tikzlibraryfadings.code.tex
+File: tikzlibraryfadings.code.tex 2023-01-15 v3.1.10 (3.1.10)
+ (/usr/share/texlive/texmf-dist/tex/generic/pgf/libraries/pgflibraryfadings.code.tex
+File: pgflibraryfadings.code.tex 2023-01-15 v3.1.10 (3.1.10)
+))) (/usr/share/texlive/texmf-dist/tex/latex/tcolorbox/tcbposter.code.tex
+Library (tcolorbox): 'tcbposter.code.tex' version '6.2.0'
+)) (/usr/share/texlive/texmf-dist/tex/latex/booktabs/booktabs.sty
 Package: booktabs 2020/01/12 v1.61803398 Publication quality tables
-\heavyrulewidth=\dimen287
-\lightrulewidth=\dimen288
-\cmidrulewidth=\dimen289
-\belowrulesep=\dimen290
-\belowbottomsep=\dimen291
-\aboverulesep=\dimen292
-\abovetopsep=\dimen293
-\cmidrulesep=\dimen294
-\cmidrulekern=\dimen295
-\defaultaddspace=\dimen296
-\@cmidla=\count352
-\@cmidlb=\count353
-\@aboverulesep=\dimen297
-\@belowrulesep=\dimen298
-\@thisruleclass=\count354
-\@lastruleclass=\count355
-\@thisrulewidth=\dimen299
-) (/usr/share/texmf-dist/tex/latex/colortbl/colortbl.sty
-Package: colortbl 2024/10/29 v1.0k Color table columns (DPC)
- (/usr/share/texmf-dist/tex/latex/tools/array.sty
-Package: array 2025/09/25 v2.6n Tabular extension package (FMi)
-\col@sep=\dimen300
-\ar@mcellbox=\box83
-\extrarowheight=\dimen301
+\heavyrulewidth=\dimen279
+\lightrulewidth=\dimen280
+\cmidrulewidth=\dimen281
+\belowrulesep=\dimen282
+\belowbottomsep=\dimen283
+\aboverulesep=\dimen284
+\abovetopsep=\dimen285
+\cmidrulesep=\dimen286
+\cmidrulekern=\dimen287
+\defaultaddspace=\dimen288
+\@cmidla=\count330
+\@cmidlb=\count331
+\@aboverulesep=\dimen289
+\@belowrulesep=\dimen290
+\@thisruleclass=\count332
+\@lastruleclass=\count333
+\@thisrulewidth=\dimen291
+) (/usr/share/texlive/texmf-dist/tex/latex/tools/array.sty
+Package: array 2023/10/16 v2.5g Tabular extension package (FMi)
+\col@sep=\dimen292
+\ar@mcellbox=\box81
+\extrarowheight=\dimen293
 \NC@list=\toks43
-\extratabsurround=\skip55
-\backup@length=\skip56
-\ar@cellbox=\box84
+\extratabsurround=\skip54
+\backup@length=\skip55
+\ar@cellbox=\box82
+) (/usr/share/texlive/texmf-dist/tex/latex/tools/tabularx.sty
+Package: tabularx 2023/07/08 v2.11c `tabularx' package (DPC)
+\TX@col@width=\dimen294
+\TX@old@table=\dimen295
+\TX@old@col=\dimen296
+\TX@target=\dimen297
+\TX@delta=\dimen298
+\TX@cols=\count334
+\TX@ftn=\toks44
+) (/usr/share/texlive/texmf-dist/tex/latex/colortbl/colortbl.sty
+Package: colortbl 2022/06/20 v1.0f Color table columns (DPC)
+\everycr=\toks45
+\minrowclearance=\skip56
+\rownum=\count335
+) (/usr/share/texlive/texmf-dist/tex/latex/listings/lstlang1.sty
+File: lstlang1.sty 2023/02/27 1.9 listings language file
 )
-\everycr=\toks44
-\minrowclearance=\skip57
-\rownum=\count356
-) (/usr/share/texmf-dist/tex/latex/listings/lstlang1.sty
-File: lstlang1.sty 2025/11/14 1.11b listings language file
-)
-LaTeX Font Info:    Trying to load font information for T5+ptm on input line 58.
- (/home/toihoang/texmf/tex/latex/vntex/t5ptm.fd
+LaTeX Font Info:    Trying to load font information for T5+ptm on input line 62.
+ (/usr/share/texlive/texmf-dist/tex/latex/vntex/t5ptm.fd
 File: t5utm.fd 2005/08/24 Fontinst v1.929 font definitions for T5/ptm.
-) (/usr/share/texmf-dist/tex/latex/l3backend/l3backend-pdftex.def
-File: l3backend-pdftex.def 2025-10-09 L3 backend support: PDF output (pdfTeX)
-\l__color_backend_stack_int=\count357
+) (/usr/share/texlive/texmf-dist/tex/latex/l3backend/l3backend-pdftex.def
+File: l3backend-pdftex.def 2024-01-04 L3 backend support: PDF output (pdfTeX)
+\l__color_backend_stack_int=\count336
+\l__pdf_internal_box=\box83
 ) (./main.aux
-Package babel Info: 'vietnamese' activates 'vietnamese' shorthands.
-(babel)             Reported on input line 9.
-
 
 LaTeX Warning: Label `fig:products' multiply defined.
 
@@ -881,27 +823,27 @@ LaTeX Warning: Label `fig:products' multiply defined.
 )
 \openout1 = `main.aux'.
 
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 58.
-LaTeX Font Info:    ... okay on input line 58.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 58.
-LaTeX Font Info:    ... okay on input line 58.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 58.
-LaTeX Font Info:    ... okay on input line 58.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 58.
-LaTeX Font Info:    ... okay on input line 58.
-LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 58.
-LaTeX Font Info:    ... okay on input line 58.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 58.
-LaTeX Font Info:    ... okay on input line 58.
-LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 58.
-LaTeX Font Info:    ... okay on input line 58.
-LaTeX Font Info:    Checking defaults for T5/cmr/m/n on input line 58.
-LaTeX Font Info:    ... okay on input line 58.
-LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 58.
-LaTeX Font Info:    ... okay on input line 58.
-LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 58.
-LaTeX Font Info:    ... okay on input line 58.
-Package hyperref Info: Link coloring OFF on input line 58.
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 62.
+LaTeX Font Info:    ... okay on input line 62.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 62.
+LaTeX Font Info:    ... okay on input line 62.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 62.
+LaTeX Font Info:    ... okay on input line 62.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 62.
+LaTeX Font Info:    ... okay on input line 62.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 62.
+LaTeX Font Info:    ... okay on input line 62.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 62.
+LaTeX Font Info:    ... okay on input line 62.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 62.
+LaTeX Font Info:    ... okay on input line 62.
+LaTeX Font Info:    Checking defaults for T5/cmr/m/n on input line 62.
+LaTeX Font Info:    ... okay on input line 62.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 62.
+LaTeX Font Info:    ... okay on input line 62.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 62.
+LaTeX Font Info:    ... okay on input line 62.
+Package hyperref Info: Link coloring OFF on input line 62.
  (./main.out) (./main.out)
 \@outlinefile=\write4
 \openout4 = `main.out'.
@@ -941,96 +883,99 @@ Package hyperref Info: Link coloring OFF on input line 58.
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
-(/usr/share/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
+(/usr/share/texlive/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
 [Loading MPS to PDF converter (version 2006.09.02).]
-\scratchcounter=\count358
-\scratchdimen=\dimen302
-\scratchbox=\box85
-\nofMPsegments=\count359
-\nofMParguments=\count360
-\everyMPshowfont=\toks45
-\MPscratchCnt=\count361
-\MPscratchDim=\dimen303
-\MPnumerator=\count362
-\makeMPintoPDFobject=\count363
-\everyMPtoPDFconversion=\toks46
-) (/usr/share/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty
+\scratchcounter=\count337
+\scratchdimen=\dimen299
+\scratchbox=\box84
+\nofMPsegments=\count338
+\nofMParguments=\count339
+\everyMPshowfont=\toks46
+\MPscratchCnt=\count340
+\MPscratchDim=\dimen300
+\MPnumerator=\count341
+\makeMPintoPDFobject=\count342
+\everyMPtoPDFconversion=\toks47
+) (/usr/share/texlive/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty
 Package: epstopdf-base 2020-01-24 v2.11 Base part for package epstopdf
 Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 485.
- (/usr/share/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg
+ (/usr/share/texlive/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg
 File: epstopdf-sys.cfg 2010/07/13 v1.3 Configuration of (r)epstopdf for TeX Live
 ))
-\c@lstlisting=\count364
-<Image/911px-LOGO_DHXD.png, id=376, 219.4599pt x 216.5691pt>
+\c@lstlisting=\count343
+<Image/911px-LOGO_DHXD.png, id=384, 219.4599pt x 216.5691pt>
 File: Image/911px-LOGO_DHXD.png Graphic file (type png)
 <use Image/911px-LOGO_DHXD.png>
-Package pdftex.def Info: Image/911px-LOGO_DHXD.png  used on input line 81.
+Package pdftex.def Info: Image/911px-LOGO_DHXD.png  used on input line 85.
 (pdftex.def)             Requested size: 71.13274pt x 71.13095pt.
-LaTeX Font Info:    Calculating math sizes for size <13> on input line 92.
+LaTeX Font Info:    Calculating math sizes for size <13> on input line 96.
 
 
 LaTeX Font Warning: Font shape `OT1/cmr/m/n' in size <13> not available
-(Font)              size <12> substituted on input line 92.
+(Font)              size <12> substituted on input line 96.
 
 
 LaTeX Font Warning: Font shape `OT1/cmr/m/n' in size <6.5> not available
-(Font)              size <6> substituted on input line 92.
+(Font)              size <6> substituted on input line 96.
 
 
 LaTeX Font Warning: Font shape `OML/cmm/m/it' in size <13> not available
-(Font)              size <12> substituted on input line 92.
+(Font)              size <12> substituted on input line 96.
 
 
 LaTeX Font Warning: Font shape `OML/cmm/m/it' in size <6.5> not available
-(Font)              size <6> substituted on input line 92.
+(Font)              size <6> substituted on input line 96.
 
 
 LaTeX Font Warning: Font shape `OMS/cmsy/m/n' in size <13> not available
-(Font)              size <12> substituted on input line 92.
+(Font)              size <12> substituted on input line 96.
 
 
 LaTeX Font Warning: Font shape `OMS/cmsy/m/n' in size <6.5> not available
-(Font)              size <6> substituted on input line 92.
+(Font)              size <6> substituted on input line 96.
 
-
-LaTeX Font Warning: Font shape `OMX/cmex/m/n' in size <13> not available
-(Font)              size <12> substituted on input line 92.
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 96--105
+LaTeX Font Info:    Trying to load font information for U+msa on input line 96.
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsa.fd
+File: umsa.fd 2013/01/14 v3.01 AMS symbols A
+)
+LaTeX Font Info:    Trying to load font information for U+msb on input line 96.
+ (/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd
+File: umsb.fd 2013/01/14 v3.01 AMS symbols B
+)
+Underfull \hbox (badness 10000) in paragraph at lines 100--109
 
  []
 
-LaTeX Font Info:    Calculating math sizes for size <14> on input line 108.
+LaTeX Font Info:    Calculating math sizes for size <14> on input line 112.
 [1
 
-{/home/toihoang/.texlive/texmf-var/fonts/map/pdftex/updmap/pdftex.map}{/home/toihoang/texmf/fonts/enc/dvips/vntex/t5.enc} <./Image/911px-LOGO_DHXD.png>]
-Underfull \hbox (badness 10000) in paragraph at lines 123--124
+{/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map}{/usr/share/texlive/texmf-dist/fonts/enc/dvips/vntex/t5.enc} <./Image/911px-LOGO_DHXD.png>]
+Underfull \hbox (badness 10000) in paragraph at lines 127--130
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 125--126
+Underfull \hbox (badness 10000) in paragraph at lines 131--134
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 127--128
+Underfull \hbox (badness 10000) in paragraph at lines 135--137
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 129--130
+Underfull \hbox (badness 10000) in paragraph at lines 138--140
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 131--132
+Underfull \hbox (badness 10000) in paragraph at lines 141--144
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 133--134
+Underfull \hbox (badness 10000) in paragraph at lines 145--146
 
  []
 
@@ -1038,15 +983,25 @@ Underfull \hbox (badness 10000) in paragraph at lines 133--134
 pdfTeX warning (ext4): destination with the same identifier (name{page.1}) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.137 \newpage
-               [1] [2
-pdfTeX warning (ext4): destination with the same identifier (name{table.0.1}) has been already used, duplicate ignored
-<argument> ...shipout:D \box_use:N \l_shipout_box 
-                                                  \__shipout_drop_firstpage_...
-l.194 \newpage
-              ] (./main.toc
+l.149 \newpage
+               [1]
+Underfull \hbox (badness 4805) in paragraph at lines 177--185
+[]|\T5/ptm/b/n/13 Backend: \T5/ptm/m/n/13 ^^^£m nhiªm viªc x•y d¸ng
+ []
+
+
+Underfull \hbox (badness 3138) in paragraph at lines 188--195
+[]|\T5/ptm/b/n/13 Backend: \T5/ptm/m/n/13 X•y d¸ng API v† tΩch hÒp
+ []
+
+
+Underfull \hbox (badness 1184) in paragraph at lines 188--195
+\T5/ptm/m/n/13 d˙ liªu s£n ph©m. X•y d¸ng quy trºnh
+ []
+
+[2] (./main.toc
 LaTeX Font Info:    Trying to load font information for OT1+ptm on input line 1.
- (/usr/share/texmf-dist/tex/latex/psnfss/ot1ptm.fd
+ (/usr/share/texlive/texmf-dist/tex/latex/psnfss/ot1ptm.fd
 File: ot1ptm.fd 2001/06/04 font definitions for OT1/ptm.
 ) [3
 
@@ -1055,248 +1010,149 @@ File: ot1ptm.fd 2001/06/04 font definitions for OT1/ptm.
 \openout5 = `main.toc'.
 
  [5]
-Underfull \hbox (badness 10000) in paragraph at lines 201--205
+Underfull \hbox (badness 10000) in paragraph at lines 213--217
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 201--205
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 201--205
+Underfull \hbox (badness 10000) in paragraph at lines 218--221
 
  []
 
 [6
 
 ]
-LaTeX Font Info:    Trying to load font information for TS1+ptm on input line 214.
- (/usr/share/texmf-dist/tex/latex/psnfss/ts1ptm.fd
+LaTeX Font Info:    Trying to load font information for TS1+ptm on input line 242.
+ (/usr/share/texlive/texmf-dist/tex/latex/psnfss/ts1ptm.fd
 File: ts1ptm.fd 2001/06/04 font definitions for TS1/ptm.
 )
-Underfull \hbox (badness 10000) in paragraph at lines 237--240
+Underfull \hbox (badness 10000) in paragraph at lines 268--270
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 237--240
+Underfull \hbox (badness 10000) in paragraph at lines 271--274
 
  []
 
-[7{/usr/share/texmf-dist/fonts/enc/dvips/base/8r.enc}]
-Underfull \hbox (badness 10000) in paragraph at lines 252--254
+[7{/usr/share/texlive/texmf-dist/fonts/enc/dvips/base/8r.enc}]
+Underfull \hbox (badness 10000) in paragraph at lines 291--294
 
  []
 
 [8]
 Ch\uhorn \ohorn ng 1.
 
-Underfull \hbox (badness 10000) in paragraph at lines 258--260
+Underfull \hbox (badness 10000) in paragraph at lines 301--304
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 262--265
+Underfull \hbox (badness 10000) in paragraph at lines 308--309
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 262--265
+Underfull \hbox (badness 10000) in paragraph at lines 310--311
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 267--269
+Underfull \hbox (badness 10000) in paragraph at lines 315--316
 
  []
 
 [9
 
 ]
-Underfull \hbox (badness 10000) in paragraph at lines 279--281
+Underfull \hbox (badness 10000) in paragraph at lines 327--328
 
  []
 
 
 LaTeX Font Warning: Font shape `OT1/cmr/bx/n' in size <13> not available
-(Font)              size <12> substituted on input line 282.
+(Font)              size <12> substituted on input line 331.
 
 
 LaTeX Font Warning: Font shape `OT1/cmr/bx/n' in size <6.5> not available
-(Font)              size <6> substituted on input line 282.
+(Font)              size <6> substituted on input line 331.
 
-<Image/vector.png, id=510, 1541.76pt x 1027.84pt>
-File: Image/vector.png Graphic file (type png)
-<use Image/vector.png>
-Package pdftex.def Info: Image/vector.png  used on input line 287.
-(pdftex.def)             Requested size: 386.96027pt x 257.96312pt.
 
-Underfull \hbox (badness 10000) in paragraph at lines 293--295
+Underfull \hbox (badness 10000) in paragraph at lines 332--334
 
  []
 
-[10
+<Image/vector.png, id=519, 1541.76pt x 1027.84pt>
+File: Image/vector.png Graphic file (type png)
+<use Image/vector.png>
+Package pdftex.def Info: Image/vector.png  used on input line 338.
+(pdftex.def)             Requested size: 386.96027pt x 257.96312pt.
+[10]
+Underfull \hbox (badness 10000) in paragraph at lines 344--345
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 349--350
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 356--358
+
+ []
+
+[11
 pdfTeX warning (ext4): destination with the same identifier (name{figure.1.1}) has been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
                                                   \__shipout_drop_firstpage_...
-l.295 
-       <./Image/vector.png (PNG copy)>]
-Underfull \hbox (badness 10000) in paragraph at lines 302--305
+l.363 \]
+         <./Image/vector.png (PNG copy)>]
+Underfull \hbox (badness 10000) in paragraph at lines 363--365
 
  []
 
-<Image/hnsw.png, id=521, 1541.76pt x 1027.84pt>
+
+Underfull \hbox (badness 10000) in paragraph at lines 370--372
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 389--390
+
+ []
+
+<Image/hnsw.png, id=535, 1219.55624pt x 1299.85625pt>
 File: Image/hnsw.png Graphic file (type png)
 <use Image/hnsw.png>
-Package pdftex.def Info: Image/hnsw.png  used on input line 326.
-(pdftex.def)             Requested size: 432.48051pt x 288.31079pt.
+Package pdftex.def Info: Image/hnsw.png  used on input line 401.
+(pdftex.def)             Requested size: 432.48051pt x 460.94643pt.
 
-Underfull \hbox (badness 10000) in paragraph at lines 320--329
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 320--329
+Underfull \hbox (badness 10000) in paragraph at lines 396--404
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 320--329
+Underfull \hbox (badness 10000) in paragraph at lines 396--404
 
  []
 
-[11]
-Underfull \hbox (badness 10000) in paragraph at lines 330--332
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 336--338
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 336--338
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 336--338
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 340--342
-
- []
-
-[12
+[12] [13
 pdfTeX warning (ext4): destination with the same identifier (name{figure.1.2}) has been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
                                                   \__shipout_drop_firstpage_...
-l.342 \begin{itemize}
-                      <./Image/hnsw.png (PNG copy)>]
-<Image/rag.png, id=534, 2180.145pt x 726.715pt>
-File: Image/rag.png Graphic file (type png)
-<use Image/rag.png>
-Package pdftex.def Info: Image/rag.png  used on input line 355.
-(pdftex.def)             Requested size: 455.24411pt x 151.73863pt.
-
-Underfull \hbox (badness 10000) in paragraph at lines 349--358
+l.409     \item \textbf
+                       {ef\_search:} S·ªë l∆∞·ª£ng ·ª©ng vi√™n ƒë∆∞·ª£c xem ... <./Image/hnsw.png (PNG copy)>]
+LaTeX Font Info:    Trying to load font information for T5+pcr on input line 415.
+ (/usr/share/texlive/texmf-dist/tex/latex/vntex/t5pcr.fd
+File: t5ucr.fd 2005/08/24 Fontinst v1.929 font definitions for T5/pcr.
+)
+Underfull \hbox (badness 10000) in paragraph at lines 414--416
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 349--358
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 361--364
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 361--364
-
- []
-
-[13
-pdfTeX warning (ext4): destination with the same identifier (name{figure.1.3}) has been already used, duplicate ignored
-<argument> ...shipout:D \box_use:N \l_shipout_box 
-                                                  \__shipout_drop_firstpage_...
-l.366     \item \textbf
-                       {Semantic Search:} S·ª≠ d·ª•ng vector embedding ƒë·ªÉ... <./Image/rag.png (PNG copy)>]
-<Image/hybrid.png, id=540, 1780.6525pt x 890.32625pt>
-File: Image/hybrid.png Graphic file (type png)
-<use Image/hybrid.png>
-Package pdftex.def Info: Image/hybrid.png  used on input line 378.
-(pdftex.def)             Requested size: 455.24411pt x 227.62114pt.
-
-Underfull \hbox (badness 10000) in paragraph at lines 373--381
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 384--388
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 384--388
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 384--388
-
- []
-
-[14
-pdfTeX warning (ext4): destination with the same identifier (name{figure.1.4}) has been already used, duplicate ignored
-<argument> ...shipout:D \box_use:N \l_shipout_box 
-                                                  \__shipout_drop_firstpage_...
-l.388 
-       <./Image/hybrid.png (PNG copy)>]
-Underfull \hbox (badness 10000) in paragraph at lines 392--395
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 392--395
-
- []
-
-<Image/siglip.png, id=546, 1848.9075pt x 857.2025pt>
-File: Image/siglip.png Graphic file (type png)
-<use Image/siglip.png>
-Package pdftex.def Info: Image/siglip.png  used on input line 402.
-(pdftex.def)             Requested size: 432.48051pt x 200.50087pt.
-
-Underfull \hbox (badness 10000) in paragraph at lines 397--405
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 397--405
-
- []
-
-[15]
-<Image/image_search.png, id=551, 2178.1375pt x 727.71875pt>
-File: Image/image_search.png Graphic file (type png)
-<use Image/image_search.png>
-Package pdftex.def Info: Image/image_search.png  used on input line 417.
-(pdftex.def)             Requested size: 455.24411pt x 152.09258pt.
-
-Underfull \hbox (badness 10000) in paragraph at lines 411--420
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 411--420
+Underfull \hbox (badness 10000) in paragraph at lines 421--423
 
  []
 
@@ -1305,1031 +1161,1219 @@ Underfull \hbox (badness 10000) in paragraph at lines 425--427
 
  []
 
+[14]
+Underfull \hbox (badness 10000) in paragraph at lines 447--449
+
+ []
+
+
+Overfull \hbox (4.81195pt too wide) in paragraph at lines 451--453
+\T5/ptm/m/n/13 Retrieval-Augmented Generation (RAG) l† kˇ thu™t k∏t hÒp truy xußt thÊng tin (Retrieval)
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 451--453
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 457--459
+
+ []
+
+[15]
+Underfull \hbox (badness 10000) in paragraph at lines 461--464
+
+ []
+
+<Image/rag.png, id=566, 2180.145pt x 726.715pt>
+File: Image/rag.png Graphic file (type png)
+<use Image/rag.png>
+Package pdftex.def Info: Image/rag.png  used on input line 471.
+(pdftex.def)             Requested size: 455.24411pt x 151.73863pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 466--474
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 477--479
+
+ []
+
 [16
+pdfTeX warning (ext4): destination with the same identifier (name{figure.1.3}) has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.488 \]
+         <./Image/rag.png (PNG copy)>]
+Underfull \hbox (badness 10000) in paragraph at lines 488--492
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 488--492
+
+ []
+
+<Image/hybrid.png, id=572, 1780.6525pt x 890.32625pt>
+File: Image/hybrid.png Graphic file (type png)
+<use Image/hybrid.png>
+Package pdftex.def Info: Image/hybrid.png  used on input line 501.
+(pdftex.def)             Requested size: 455.24411pt x 227.62114pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 496--504
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 507--509
+
+ []
+
+[17
+pdfTeX warning (ext4): destination with the same identifier (name{figure.1.4}) has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.509 \[
+         <./Image/hybrid.png (PNG copy)>]
+Underfull \hbox (badness 10000) in paragraph at lines 511--516
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 511--516
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 511--516
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 518--522
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 518--522
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 525--528
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 525--528
+
+ []
+
+<Image/siglip.png, id=578, 1848.9075pt x 857.2025pt>
+File: Image/siglip.png Graphic file (type png)
+<use Image/siglip.png>
+Package pdftex.def Info: Image/siglip.png  used on input line 535.
+(pdftex.def)             Requested size: 432.48051pt x 200.50087pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 530--538
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 530--538
+
+ []
+
+[18]
+<Image/image_search.png, id=584, 2178.1375pt x 727.71875pt>
+File: Image/image_search.png Graphic file (type png)
+<use Image/image_search.png>
+Package pdftex.def Info: Image/image_search.png  used on input line 550.
+(pdftex.def)             Requested size: 455.24411pt x 152.09258pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 544--553
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 544--553
+
+ []
+
+[19
 pdfTeX warning (ext4): destination with the same identifier (name{figure.1.5}) has been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
                                                   \__shipout_drop_firstpage_...
-l.427 \begin{itemize}
-                     
-pdfTeX warning (ext4): destination with the same identifier (name{figure.1.6}) has been already used, duplicate ignored
-<argument> ...shipout:D \box_use:N \l_shipout_box 
-                                                  \__shipout_drop_firstpage_...
-l.427 \begin{itemize}
-                      <./Image/siglip.png (PNG copy)> <./Image/image_search.png (PNG copy)>]
-Underfull \hbox (badness 10000) in paragraph at lines 435--437
-
- []
-
-<Image/user_profile.png, id=558, 2178.1375pt x 727.71875pt>
-File: Image/user_profile.png Graphic file (type png)
-<use Image/user_profile.png>
-Package pdftex.def Info: Image/user_profile.png  used on input line 446.
-(pdftex.def)             Requested size: 455.24411pt x 152.09258pt.
-
-Underfull \hbox (badness 10000) in paragraph at lines 441--449
-
- []
-
-[17]
-Underfull \hbox (badness 10000) in paragraph at lines 452--454
-
- []
-
-<Image/rr.png, id=563, 2180.145pt x 726.715pt>
-File: Image/rr.png Graphic file (type png)
-<use Image/rr.png>
-Package pdftex.def Info: Image/rr.png  used on input line 465.
-(pdftex.def)             Requested size: 455.24411pt x 151.73863pt.
-
-Underfull \hbox (badness 10000) in paragraph at lines 460--468
+l.554 
+       <./Image/siglip.png (PNG copy)>]
+Underfull \hbox (badness 10000) in paragraph at lines 558--560
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 471--474
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 471--474
-
- []
-
-[18
-pdfTeX warning (ext4): destination with the same identifier (name{figure.1.7}) has been already used, duplicate ignored
-<argument> ...shipout:D \box_use:N \l_shipout_box 
-                                                  \__shipout_drop_firstpage_...
-l.474 
-      
-pdfTeX warning (ext4): destination with the same identifier (name{figure.1.8}) has been already used, duplicate ignored
-<argument> ...shipout:D \box_use:N \l_shipout_box 
-                                                  \__shipout_drop_firstpage_...
-l.474 
-       <./Image/user_profile.png (PNG copy)> <./Image/rr.png (PNG copy)>] [19]
-Ch\uhorn \ohorn ng 2.
-
-Underfull \hbox (badness 10000) in paragraph at lines 478--481
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 478--481
-
+Overfull \hbox (11.01462pt too wide) in paragraph at lines 565--566
+\T5/ptm/m/n/13 Hybrid linh ho§t, k∏t hÒp gi˙a bi∫u diπn ng˙ nghæa d§ng vector (Dense Vector Embeddings)
  []
 
 [20
-
-] [21]
-<Image/FDD_Tong_quan.drawio.png, id=583, 1626.075pt x 551.05875pt>
-File: Image/FDD_Tong_quan.drawio.png Graphic file (type png)
-<use Image/FDD_Tong_quan.drawio.png>
-Package pdftex.def Info: Image/FDD_Tong_quan.drawio.png  used on input line 528.
-(pdftex.def)             Requested size: 455.24411pt x 154.27016pt.
-<Image/UC-00_Use_Case_Tong_Quat_Chinh_Sua.drawio.png, id=584, 1205.50375pt x 942.52126pt>
-File: Image/UC-00_Use_Case_Tong_Quat_Chinh_Sua.drawio.png Graphic file (type png)
-<use Image/UC-00_Use_Case_Tong_Quat_Chinh_Sua.drawio.png>
-Package pdftex.def Info: Image/UC-00_Use_Case_Tong_Quat_Chinh_Sua.drawio.png  used on input line 541.
-(pdftex.def)             Requested size: 455.24411pt x 355.91826pt.
+pdfTeX warning (ext4): destination with the same identifier (name{figure.1.6}) has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.596 
+       <./Image/image_search.png (PNG copy)>] [21
+pdfTeX warning (ext4): destination with the same identifier (name{table.1.1}) has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.617 \]
+        ]
+<Image/user_profile.png, id=605, 1004.553pt x 534.798pt>
+File: Image/user_profile.png Graphic file (type png)
+<use Image/user_profile.png>
+Package pdftex.def Info: Image/user_profile.png  used on input line 625.
+(pdftex.def)             Requested size: 455.24411pt x 242.36238pt.
  [22
-pdfTeX warning (ext4): destination with the same identifier (name{figure.2.1}) has been already used, duplicate ignored
+pdfTeX warning (ext4): destination with the same identifier (name{figure.1.7}) has been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
                                                   \__shipout_drop_firstpage_...
-l.545 
-       <./Image/FDD_Tong_quan.drawio.png>]
-<Image/UC-01_Xac_thuc_Tai_khoan.drawio.png, id=591, 903.375pt x 494.84875pt>
-File: Image/UC-01_Xac_thuc_Tai_khoan.drawio.png Graphic file (type png)
-<use Image/UC-01_Xac_thuc_Tai_khoan.drawio.png>
-Package pdftex.def Info: Image/UC-01_Xac_thuc_Tai_khoan.drawio.png  used on input line 554.
-(pdftex.def)             Requested size: 455.24411pt x 249.37943pt.
- [23
-pdfTeX warning (ext4): destination with the same identifier (name{figure.2.2}) has been already used, duplicate ignored
-<argument> ...shipout:D \box_use:N \l_shipout_box 
-                                                  \__shipout_drop_firstpage_...
-l.558 
-       <./Image/UC-00_Use_Case_Tong_Quat_Chinh_Sua.drawio.png>]
-<Image/UC-02_Duyet_Kham_pha_SP.drawio.png, id=598, 762.85pt x 579.16376pt>
-File: Image/UC-02_Duyet_Kham_pha_SP.drawio.png Graphic file (type png)
-<use Image/UC-02_Duyet_Kham_pha_SP.drawio.png>
-Package pdftex.def Info: Image/UC-02_Duyet_Kham_pha_SP.drawio.png  used on input line 567.
-(pdftex.def)             Requested size: 455.24411pt x 345.62743pt.
- [24
-pdfTeX warning (ext4): destination with the same identifier (name{figure.2.3}) has been already used, duplicate ignored
-<argument> ...shipout:D \box_use:N \l_shipout_box 
-                                                  \__shipout_drop_firstpage_...
-l.571 
-       <./Image/UC-01_Xac_thuc_Tai_khoan.drawio.png>]
-<Image/UC-03_Dich_vu_AI.drawio.png, id=606, 903.375pt x 494.84875pt>
-File: Image/UC-03_Dich_vu_AI.drawio.png Graphic file (type png)
-<use Image/UC-03_Dich_vu_AI.drawio.png>
-Package pdftex.def Info: Image/UC-03_Dich_vu_AI.drawio.png  used on input line 588.
-(pdftex.def)             Requested size: 455.24411pt x 249.37943pt.
- [25
-pdfTeX warning (ext4): destination with the same identifier (name{figure.2.4}) has been already used, duplicate ignored
-<argument> ...shipout:D \box_use:N \l_shipout_box 
-                                                  \__shipout_drop_firstpage_...
-l.592 
-       <./Image/UC-02_Duyet_Kham_pha_SP.drawio.png>]
-<Image/UC-04_Tuong_tac_So_sanh.drawio.png, id=614, 903.375pt x 494.84875pt>
-File: Image/UC-04_Tuong_tac_So_sanh.drawio.png Graphic file (type png)
-<use Image/UC-04_Tuong_tac_So_sanh.drawio.png>
-Package pdftex.def Info: Image/UC-04_Tuong_tac_So_sanh.drawio.png  used on input line 601.
-(pdftex.def)             Requested size: 455.24411pt x 249.37943pt.
- [26
-pdfTeX warning (ext4): destination with the same identifier (name{figure.2.5}) has been already used, duplicate ignored
-<argument> ...shipout:D \box_use:N \l_shipout_box 
-                                                  \__shipout_drop_firstpage_...
-l.610 H
-       ·ªá th·ªëng h·ªó tr·ª£ thanh to√°n khi nh·∫≠n h√†ng (COD) v√† thanh t...
-pdfTeX warning (ext4): destination with the same identifier (name{figure.2.6}) has been already used, duplicate ignored
-<argument> ...shipout:D \box_use:N \l_shipout_box 
-                                                  \__shipout_drop_firstpage_...
-l.610 H
-       ·ªá th·ªëng h·ªó tr·ª£ thanh to√°n khi nh·∫≠n h√†ng (COD) v√† thanh t... <./Image/UC-03_Dich_vu_AI.drawio.png> <./Image/UC-04_Tuong_tac_So_sanh.drawio.png>]
-<Image/UC-05_Gio_hang_Thanh_toan.drawio.png, id=623, 903.375pt x 494.84875pt>
-File: Image/UC-05_Gio_hang_Thanh_toan.drawio.png Graphic file (type png)
-<use Image/UC-05_Gio_hang_Thanh_toan.drawio.png>
-Package pdftex.def Info: Image/UC-05_Gio_hang_Thanh_toan.drawio.png  used on input line 614.
-(pdftex.def)             Requested size: 455.24411pt x 249.37943pt.
-<Image/UC-06_Tin_tuc_Bai_viet.drawio.png, id=624, 762.85pt x 378.41376pt>
-File: Image/UC-06_Tin_tuc_Bai_viet.drawio.png Graphic file (type png)
-<use Image/UC-06_Tin_tuc_Bai_viet.drawio.png>
-Package pdftex.def Info: Image/UC-06_Tin_tuc_Bai_viet.drawio.png  used on input line 627.
-(pdftex.def)             Requested size: 455.24411pt x 225.82588pt.
- [27
-pdfTeX warning (ext4): destination with the same identifier (name{figure.2.7}) has been already used, duplicate ignored
-<argument> ...shipout:D \box_use:N \l_shipout_box 
-                                                  \__shipout_drop_firstpage_...
-l.631 
-       <./Image/UC-05_Gio_hang_Thanh_toan.drawio.png>]
-<Image/UC-07_Quan_tri_Admin.drawio.png, id=631, 904.37875pt x 832.10875pt>
-File: Image/UC-07_Quan_tri_Admin.drawio.png Graphic file (type png)
-<use Image/UC-07_Quan_tri_Admin.drawio.png>
-Package pdftex.def Info: Image/UC-07_Quan_tri_Admin.drawio.png  used on input line 640.
-(pdftex.def)             Requested size: 455.24411pt x 418.85938pt.
- [28
-pdfTeX warning (ext4): destination with the same identifier (name{figure.2.8}) has been already used, duplicate ignored
-<argument> ...shipout:D \box_use:N \l_shipout_box 
-                                                  \__shipout_drop_firstpage_...
-l.644 
-       <./Image/UC-06_Tin_tuc_Bai_viet.drawio.png>]
-Underfull \hbox (badness 10000) in paragraph at lines 646--663
+l.640     \[
+             <./Image/user_profile.png>] [23]
+Ch\uhorn \ohorn ng 2.
+
+Underfull \hbox (badness 10000) in paragraph at lines 656--659
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 646--663
+Underfull \hbox (badness 10000) in paragraph at lines 656--659
+
+ []
+
+[24
+
+] [25]
+Underfull \hbox (badness 10000) in paragraph at lines 698--700
+
+ []
+
+<Image/FDD_Tong_quan.drawio.png, id=631, 1626.075pt x 551.05875pt>
+File: Image/FDD_Tong_quan.drawio.png Graphic file (type png)
+<use Image/FDD_Tong_quan.drawio.png>
+Package pdftex.def Info: Image/FDD_Tong_quan.drawio.png  used on input line 713.
+(pdftex.def)             Requested size: 455.22346pt x 199.17139pt.
+[26]
+Underfull \hbox (badness 10000) in paragraph at lines 719--721
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 729--731
+
+ []
+
+[27
+pdfTeX warning (ext4): destination with the same identifier (name{figure.2.1}) has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.731 
+       <./Image/FDD_Tong_quan.drawio.png>]
+<Image/UC-00_Use_Case_Tong_Quat_Chinh_Sua.drawio.png, id=642, 1205.50375pt x 942.52126pt>
+File: Image/UC-00_Use_Case_Tong_Quat_Chinh_Sua.drawio.png Graphic file (type png)
+<use Image/UC-00_Use_Case_Tong_Quat_Chinh_Sua.drawio.png>
+Package pdftex.def Info: Image/UC-00_Use_Case_Tong_Quat_Chinh_Sua.drawio.png  used on input line 734.
+(pdftex.def)             Requested size: 455.24411pt x 355.91826pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 740--742
+
+ []
+
+[28
+pdfTeX warning (ext4): destination with the same identifier (name{figure.2.2}) has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.746     \item \textbf
+                       {Cloudinary:} L√† d·ªãch v·ª• b√™n ngo√†i ƒë∆∞·ª£c t√... <./Image/UC-00_Use_Case_Tong_Quat_Chinh_Sua.drawio.png>]
+<Image/UC-01_Xac_thuc_Tai_khoan.drawio.png, id=649, 903.375pt x 494.84875pt>
+File: Image/UC-01_Xac_thuc_Tai_khoan.drawio.png Graphic file (type png)
+<use Image/UC-01_Xac_thuc_Tai_khoan.drawio.png>
+Package pdftex.def Info: Image/UC-01_Xac_thuc_Tai_khoan.drawio.png  used on input line 753.
+(pdftex.def)             Requested size: 455.24411pt x 249.37943pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 759--761
 
  []
 
 [29
-pdfTeX warning (ext4): destination with the same identifier (name{figure.2.9}) has been already used, duplicate ignored
+pdfTeX warning (ext4): destination with the same identifier (name{figure.2.3}) has been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
                                                   \__shipout_drop_firstpage_...
-l.664 \subsection
-                 {Ki·∫øn tr√∫c t·ªïng th·ªÉ h·ªá th·ªëng} <./Image/UC-07_Quan_tri_Admin.drawio.png>]
-<Image/Kien_truc_tong_the_TechWiseAI.drawio.png, id=644, 1763.58875pt x 796.9775pt>
-File: Image/Kien_truc_tong_the_TechWiseAI.drawio.png Graphic file (type png)
-<use Image/Kien_truc_tong_the_TechWiseAI.drawio.png>
-Package pdftex.def Info: Image/Kien_truc_tong_the_TechWiseAI.drawio.png  used on input line 694.
-(pdftex.def)             Requested size: 455.24411pt x 205.72563pt.
+l.767     \item \textbf
+                       {Xem chi ti·∫øt s·∫£n ph·∫©m:} Hi·ªÉn th·ªã ƒë·∫ßy ƒë... <./Image/UC-01_Xac_thuc_Tai_khoan.drawio.png>]
+<Image/UC-02_Duyet_Kham_pha_SP.drawio.png, id=656, 762.85pt x 579.16376pt>
+File: Image/UC-02_Duyet_Kham_pha_SP.drawio.png Graphic file (type png)
+<use Image/UC-02_Duyet_Kham_pha_SP.drawio.png>
+Package pdftex.def Info: Image/UC-02_Duyet_Kham_pha_SP.drawio.png  used on input line 774.
+(pdftex.def)             Requested size: 455.24411pt x 345.62743pt.
 
-Underfull \hbox (badness 10000) in paragraph at lines 665--697
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 665--697
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 665--697
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 665--697
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 698--704
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 698--704
+Underfull \hbox (badness 10000) in paragraph at lines 780--781
 
  []
 
 [30
+pdfTeX warning (ext4): destination with the same identifier (name{figure.2.4}) has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.785     \item \textbf
+                       {H·ªá th·ªëng (t·ª± ƒë·ªông):} Th·ª±c hi·ªán qu·∫£n l... <./Image/UC-02_Duyet_Kham_pha_SP.drawio.png>]
+<Image/UC-03_Dich_vu_AI.drawio.png, id=664, 903.375pt x 494.84875pt>
+File: Image/UC-03_Dich_vu_AI.drawio.png Graphic file (type png)
+<use Image/UC-03_Dich_vu_AI.drawio.png>
+Package pdftex.def Info: Image/UC-03_Dich_vu_AI.drawio.png  used on input line 803.
+(pdftex.def)             Requested size: 455.24411pt x 249.37943pt.
+ [31]
+Underfull \hbox (badness 10000) in paragraph at lines 809--810
+
+ []
+
+[32
+pdfTeX warning (ext4): destination with the same identifier (name{figure.2.5}) has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.826 \end{itemize}
+                    <./Image/UC-03_Dich_vu_AI.drawio.png>]
+<Image/UC-04_Tuong_tac_So_sanh.drawio.png, id=675, 903.375pt x 494.84875pt>
+File: Image/UC-04_Tuong_tac_So_sanh.drawio.png Graphic file (type png)
+<use Image/UC-04_Tuong_tac_So_sanh.drawio.png>
+Package pdftex.def Info: Image/UC-04_Tuong_tac_So_sanh.drawio.png  used on input line 832.
+(pdftex.def)             Requested size: 455.24411pt x 249.37943pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 838--839
+
+ []
+
+[33
+pdfTeX warning (ext4): destination with the same identifier (name{figure.2.6}) has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.853     \item \textbf
+                       {Xem l·ªãch s·ª≠ v√† h·ªßy ƒë∆°n h√†ng:} Cho ph√©p kh... <./Image/UC-04_Tuong_tac_So_sanh.drawio.png>]
+<Image/UC-05_Gio_hang_Thanh_toan.drawio.png, id=682, 903.375pt x 494.84875pt>
+File: Image/UC-05_Gio_hang_Thanh_toan.drawio.png Graphic file (type png)
+<use Image/UC-05_Gio_hang_Thanh_toan.drawio.png>
+Package pdftex.def Info: Image/UC-05_Gio_hang_Thanh_toan.drawio.png  used on input line 860.
+(pdftex.def)             Requested size: 455.24411pt x 249.37943pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 866--867
+
+ []
+
+<Image/UC-06_Tin_tuc_Bai_viet.drawio.png, id=683, 762.85pt x 378.41376pt>
+File: Image/UC-06_Tin_tuc_Bai_viet.drawio.png Graphic file (type png)
+<use Image/UC-06_Tin_tuc_Bai_viet.drawio.png>
+Package pdftex.def Info: Image/UC-06_Tin_tuc_Bai_viet.drawio.png  used on input line 879.
+(pdftex.def)             Requested size: 455.24411pt x 225.82588pt.
+[34
+pdfTeX warning (ext4): destination with the same identifier (name{figure.2.7}) has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.883 
+       <./Image/UC-05_Gio_hang_Thanh_toan.drawio.png>]
+Underfull \hbox (badness 10000) in paragraph at lines 885--886
+
+ []
+
+[35
+pdfTeX warning (ext4): destination with the same identifier (name{figure.2.8}) has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.902     \item \textbf
+                       {Qu·∫£n l√Ω ng∆∞·ªùi d√πng:} Cung c·∫•p ch·ª©c nƒÉng ... <./Image/UC-06_Tin_tuc_Bai_viet.drawio.png>]
+<Image/UC-07_Quan_tri_Admin.drawio.png, id=696, 904.37875pt x 832.10875pt>
+File: Image/UC-07_Quan_tri_Admin.drawio.png Graphic file (type png)
+<use Image/UC-07_Quan_tri_Admin.drawio.png>
+Package pdftex.def Info: Image/UC-07_Quan_tri_Admin.drawio.png  used on input line 911.
+(pdftex.def)             Requested size: 455.24411pt x 418.85938pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 917--934
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 917--934
+
+ []
+
+[36
+pdfTeX warning (ext4): destination with the same identifier (name{figure.2.9}) has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.934 
+       <./Image/UC-07_Quan_tri_Admin.drawio.png>]
+<Image/Kien_truc_tong_the_TechWiseAI.drawio.png, id=704, 1763.58875pt x 796.9775pt>
+File: Image/Kien_truc_tong_the_TechWiseAI.drawio.png Graphic file (type png)
+<use Image/Kien_truc_tong_the_TechWiseAI.drawio.png>
+Package pdftex.def Info: Image/Kien_truc_tong_the_TechWiseAI.drawio.png  used on input line 965.
+(pdftex.def)             Requested size: 455.24411pt x 205.72563pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 936--968
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 936--968
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 936--968
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 936--968
+
+ []
+
+[37]
+Underfull \hbox (badness 10000) in paragraph at lines 969--975
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 969--975
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 977--1006
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 977--1006
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 977--1006
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 977--1006
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 977--1006
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 977--1006
+
+ []
+
+[38
 pdfTeX warning (ext4): destination with the same identifier (name{figure.2.10}) has been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
                                                   \__shipout_drop_firstpage_...
-l.704 
-       <./Image/Kien_truc_tong_the_TechWiseAI.drawio.png>]
-Underfull \hbox (badness 10000) in paragraph at lines 706--735
+l.1006 
+        <./Image/Kien_truc_tong_the_TechWiseAI.drawio.png>]
+Underfull \hbox (badness 10000) in paragraph at lines 1008--1021
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 706--735
+Underfull \hbox (badness 10000) in paragraph at lines 1008--1021
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 706--735
+Underfull \hbox (badness 10000) in paragraph at lines 1023--1043
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 706--735
+Underfull \hbox (badness 10000) in paragraph at lines 1023--1043
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 706--735
+Underfull \hbox (badness 10000) in paragraph at lines 1023--1043
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 706--735
+Underfull \hbox (badness 10000) in paragraph at lines 1023--1043
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 737--750
+Underfull \hbox (badness 10000) in paragraph at lines 1023--1043
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 737--750
+Underfull \hbox (badness 10000) in paragraph at lines 1045--1063
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 752--772
+Underfull \hbox (badness 10000) in paragraph at lines 1045--1063
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 752--772
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 752--772
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 752--772
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 752--772
-
- []
-
-[31]
-Underfull \hbox (badness 10000) in paragraph at lines 774--792
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 774--792
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 774--792
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 794--811
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 794--811
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 794--811
-
- []
-
-[32]
-Underfull \hbox (badness 10000) in paragraph at lines 813--824
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 826--852
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 826--852
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 826--852
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 826--852
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 826--852
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 854--869
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 854--869
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 854--869
-
- []
-
-[33]
-Underfull \hbox (badness 10000) in paragraph at lines 871--889
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 871--889
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 871--889
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 871--889
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 891--929
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 891--929
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 891--929
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 891--929
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 891--929
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 891--929
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 891--929
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 891--929
-
- []
-
-[34]
-Underfull \hbox (badness 10000) in paragraph at lines 931--939
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 941--956
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 941--956
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 941--956
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 958--975
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 958--975
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 958--975
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 977--1041
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 977--1041
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 977--1041
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 977--1041
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 977--1041
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 977--1041
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 977--1041
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 977--1041
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 977--1041
-
- []
-
-[35]
-Underfull \hbox (badness 10000) in paragraph at lines 1044--1046
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1048--1050
-
- []
-
-[36]
-LaTeX Font Info:    Trying to load font information for T5+pcr on input line 1061.
- (/home/toihoang/texmf/tex/latex/vntex/t5pcr.fd
-File: t5ucr.fd 2005/08/24 Fontinst v1.929 font definitions for T5/pcr.
-)
-<Image/ERD_TechwiseAI.drawio.png, id=686, 2364.835pt x 1793.70125pt>
-File: Image/ERD_TechwiseAI.drawio.png Graphic file (type png)
-<use Image/ERD_TechwiseAI.drawio.png>
-Package pdftex.def Info: Image/ERD_TechwiseAI.drawio.png  used on input line 1069.
-(pdftex.def)             Requested size: 455.24118pt x 345.29541pt.
-
-Underfull \hbox (badness 10000) in paragraph at lines 1060--1073
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1060--1073
-
- []
-
-
-Overfull \hbox (43.81454pt too wide) in paragraph at lines 1076--1080
-\T5/ptm/m/n/13 Nh‚m n†y bao gÁm c°c b£ng \T5/pcr/m/n/13 users\T5/ptm/m/n/13 , \T5/pcr/m/n/13 roles\T5/ptm/m/n/13 , \T5/pcr/m/n/13 user_roles \T5/ptm/m/n/13 v† \T5/pcr/m/n/13 pass-word_reset_tokens\T5/ptm/m/n/13 . 
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1076--1080
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1076--1080
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1076--1080
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1082--1087
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1082--1087
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1082--1087
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1082--1087
-
- []
-
-[37] [38
-pdfTeX warning (ext4): destination with the same identifier (name{figure.2.11}) has been already used, duplicate ignored
-<argument> ...shipout:D \box_use:N \l_shipout_box 
-                                                  \__shipout_drop_firstpage_...
-l.1087 
-        <./Image/ERD_TechwiseAI.drawio.png>]
-Underfull \hbox (badness 10000) in paragraph at lines 1089--1092
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1089--1092
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1089--1092
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1089--1092
-
- []
-
-
-Overfull \hbox (74.72856pt too wide) in paragraph at lines 1094--1099
-\T5/ptm/m/n/13 Nh‚m n†y bao gÁm c°c b£ng \T5/pcr/m/n/13 or-ders\T5/ptm/m/n/13 , \T5/pcr/m/n/13 or-der_items\T5/ptm/m/n/13 , \T5/pcr/m/n/13 pay-ments \T5/ptm/m/n/13 v† \T5/pcr/m/n/13 or-der_status_history\T5/ptm/m/n/13 . 
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1094--1099
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1094--1099
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1094--1099
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1094--1099
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1101--1105
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1101--1105
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1101--1105
+Underfull \hbox (badness 10000) in paragraph at lines 1045--1063
 
  []
 
 [39]
-Overfull \hbox (146.13763pt too wide) in paragraph at lines 1107--1110
-\T5/ptm/m/n/13 Nh‚m n†y bao gÁm c°c b£ng \T5/pcr/m/n/13 blog_authors\T5/ptm/m/n/13 , \T5/pcr/m/n/13 blogs\T5/ptm/m/n/13 , \T5/pcr/m/n/13 blog_categories \T5/ptm/m/n/13 v† \T5/pcr/m/n/13 blog_category_mappings\T5/ptm/m/n/13 . 
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1107--1110
+Underfull \hbox (badness 10000) in paragraph at lines 1065--1082
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1107--1110
+Underfull \hbox (badness 10000) in paragraph at lines 1065--1082
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1120--1123
+Underfull \hbox (badness 10000) in paragraph at lines 1065--1082
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1120--1123
+Underfull \hbox (badness 10000) in paragraph at lines 1084--1095
 
  []
 
 
-Overfull \hbox (34.01094pt too wide) in paragraph at lines 1125--1130
-\T5/ptm/m/n/13 D˙ liªu tºm ki∏m hºnh £nh ^^_˜Òc tÍ ch˘c thÊng qua hai b£ng \T5/pcr/m/n/13 prod-uct_image_embeddings
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1125--1130
+Underfull \hbox (badness 10000) in paragraph at lines 1097--1123
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1125--1130
+Underfull \hbox (badness 10000) in paragraph at lines 1097--1123
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1125--1130
+Underfull \hbox (badness 10000) in paragraph at lines 1097--1123
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1125--1130
+Underfull \hbox (badness 10000) in paragraph at lines 1097--1123
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1097--1123
 
  []
 
 [40]
-Overfull \hbox (178.29796pt too wide) in paragraph at lines 1132--1136
-\T5/ptm/m/n/13 Ch˘c n´ng gÒi ˛ s˚ dˆng hai b£ng chΩnh l† \T5/pcr/m/n/13 user_interaction_events \T5/ptm/m/n/13 v† \T5/pcr/m/n/13 user_recommendation_profiles\T5/ptm/m/n/13 . 
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1132--1136
+Underfull \hbox (badness 10000) in paragraph at lines 1125--1140
 
  []
 
 
-Overfull \hbox (137.99872pt too wide) in paragraph at lines 1132--1136
-\T5/ptm/m/n/13 B£ng \T5/pcr/m/n/13 user_interaction_events \T5/ptm/m/n/13 l˜u tr˙ l‡ch s˚ h†nh vi, trong khi \T5/pcr/m/n/13 user_recommendation_profiles
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1132--1136
+Underfull \hbox (badness 10000) in paragraph at lines 1125--1140
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1132--1136
+Underfull \hbox (badness 10000) in paragraph at lines 1125--1140
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1138--1143
+Underfull \hbox (badness 10000) in paragraph at lines 1142--1160
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1138--1143
+Underfull \hbox (badness 10000) in paragraph at lines 1142--1160
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1138--1143
+Underfull \hbox (badness 10000) in paragraph at lines 1142--1160
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1138--1143
+Underfull \hbox (badness 10000) in paragraph at lines 1142--1160
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1162--1200
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1162--1200
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1162--1200
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1162--1200
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1162--1200
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1162--1200
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1162--1200
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1162--1200
 
  []
 
 [41]
-Underfull \hbox (badness 10000) in paragraph at lines 1145--1150
+Underfull \hbox (badness 10000) in paragraph at lines 1202--1210
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1145--1150
+Underfull \hbox (badness 10000) in paragraph at lines 1212--1227
 
  []
 
-<Image/UseCase_Chatbot_RAG_TechWiseAI_Day_Du.drawio.png, id=720, 1429.34pt x 855.195pt>
-File: Image/UseCase_Chatbot_RAG_TechWiseAI_Day_Du.drawio.png Graphic file (type png)
-<use Image/UseCase_Chatbot_RAG_TechWiseAI_Day_Du.drawio.png>
-Package pdftex.def Info: Image/UseCase_Chatbot_RAG_TechWiseAI_Day_Du.drawio.png  used on input line 1168.
-(pdftex.def)             Requested size: 455.24411pt x 272.37613pt.
 
-Underfull \hbox (badness 10000) in paragraph at lines 1158--1171
+Underfull \hbox (badness 10000) in paragraph at lines 1212--1227
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1212--1227
 
  []
 
 [42]
-<Image/TechWiseAI_Kien_Truc_Tong_The_Chatbot_RAG.drawio.png, id=727, 1923.185pt x 753.81625pt>
-File: Image/TechWiseAI_Kien_Truc_Tong_The_Chatbot_RAG.drawio.png Graphic file (type png)
-<use Image/TechWiseAI_Kien_Truc_Tong_The_Chatbot_RAG.drawio.png>
-Package pdftex.def Info: Image/TechWiseAI_Kien_Truc_Tong_The_Chatbot_RAG.drawio.png  used on input line 1190.
-(pdftex.def)             Requested size: 455.24411pt x 178.4351pt.
-
-Underfull \hbox (badness 10000) in paragraph at lines 1174--1193
+Underfull \hbox (badness 10000) in paragraph at lines 1229--1246
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1174--1193
-
- []
-
-[43
-pdfTeX warning (ext4): destination with the same identifier (name{figure.2.12}) has been already used, duplicate ignored
-<argument> ...shipout:D \box_use:N \l_shipout_box 
-                                                  \__shipout_drop_firstpage_...
-l.1194 
-        <./Image/UseCase_Chatbot_RAG_TechWiseAI_Day_Du.drawio.png>]
-<Image/TechWiseAI_Sequence_Chatbot_RAG_Kich_Thuoc_Lon.drawio.png, id=736, 2391.93625pt x 1352.05125pt>
-File: Image/TechWiseAI_Sequence_Chatbot_RAG_Kich_Thuoc_Lon.drawio.png Graphic file (type png)
-<use Image/TechWiseAI_Sequence_Chatbot_RAG_Kich_Thuoc_Lon.drawio.png>
-Package pdftex.def Info: Image/TechWiseAI_Sequence_Chatbot_RAG_Kich_Thuoc_Lon.drawio.png  used on input line 1210.
-(pdftex.def)             Requested size: 455.24411pt x 257.32565pt.
- [44
-pdfTeX warning (ext4): destination with the same identifier (name{figure.2.13}) has been already used, duplicate ignored
-<argument> ...shipout:D \box_use:N \l_shipout_box 
-                                                  \__shipout_drop_firstpage_...
-l.1220 \subsubsection
-                     {S∆° ƒë·ªì Use Case}
-pdfTeX warning (ext4): destination with the same identifier (name{figure.2.14}) has been already used, duplicate ignored
-<argument> ...shipout:D \box_use:N \l_shipout_box 
-                                                  \__shipout_drop_firstpage_...
-l.1220 \subsubsection
-                     {S∆° ƒë·ªì Use Case} <./Image/TechWiseAI_Kien_Truc_Tong_The_Chatbot_RAG.drawio.png> <./Image/TechWiseAI_Sequence_Chatbot_RAG_Kich_Thuoc_Lon.drawio.png>]
-<Image/UseCase_TimKiemBangAnh.drawio.png, id=746, 1643.13875pt x 844.15375pt>
-File: Image/UseCase_TimKiemBangAnh.drawio.png Graphic file (type png)
-<use Image/UseCase_TimKiemBangAnh.drawio.png>
-Package pdftex.def Info: Image/UseCase_TimKiemBangAnh.drawio.png  used on input line 1232.
-(pdftex.def)             Requested size: 455.24411pt x 233.87546pt.
-
-Underfull \hbox (badness 10000) in paragraph at lines 1221--1235
+Underfull \hbox (badness 10000) in paragraph at lines 1229--1246
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1221--1235
-
- []
-
-<Image/So_do_module_tim_kiem_san_pham_bang_hinh_anh-1. Ki·∫øn tr√∫c t·ªïng th·ªÉ.drawio.png, id=747, 2702.095pt x 1507.6325pt>
-File: Image/So_do_module_tim_kiem_san_pham_bang_hinh_anh-1. Ki·∫øn tr√∫c t·ªïng th·ªÉ.drawio.png Graphic file (type png)
-<use Image/So_do_module_tim_kiem_san_pham_bang_hinh_anh-1. Ki·∫øn tr√∫c t·ªïng th·ªÉ.drawio.png>
-Package pdftex.def Info: Image/So_do_module_tim_kiem_san_pham_bang_hinh_anh-1. Ki·∫øn tr√∫c t·ªïng th·ªÉ.drawio.png  used on input line 1250.
-(pdftex.def)             Requested size: 455.24411pt x 253.99368pt.
-
-Underfull \hbox (badness 10000) in paragraph at lines 1238--1253
+Underfull \hbox (badness 10000) in paragraph at lines 1229--1246
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1238--1253
+Underfull \hbox (badness 10000) in paragraph at lines 1248--1312
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1248--1312
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1248--1312
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1248--1312
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1248--1312
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1248--1312
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1248--1312
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1248--1312
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1248--1312
+
+ []
+
+[43]
+Underfull \hbox (badness 10000) in paragraph at lines 1315--1317
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1319--1321
+
+ []
+
+<Image/ERD_TechwiseAI.drawio.png, id=745, 2364.835pt x 1793.70125pt>
+File: Image/ERD_TechwiseAI.drawio.png Graphic file (type png)
+<use Image/ERD_TechwiseAI.drawio.png>
+Package pdftex.def Info: Image/ERD_TechwiseAI.drawio.png  used on input line 1340.
+(pdftex.def)             Requested size: 455.24118pt x 345.29541pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 1331--1343
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1331--1343
+
+ []
+
+[44]
+Overfull \hbox (43.81454pt too wide) in paragraph at lines 1347--1351
+\T5/ptm/m/n/13 Nh‚m n†y bao gÁm c°c b£ng \T5/pcr/m/n/13 users\T5/ptm/m/n/13 , \T5/pcr/m/n/13 roles\T5/ptm/m/n/13 , \T5/pcr/m/n/13 user_roles \T5/ptm/m/n/13 v† \T5/pcr/m/n/13 password_reset_tokens\T5/ptm/m/n/13 . 
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1347--1351
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1347--1351
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1347--1351
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1353--1358
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1353--1358
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1353--1358
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1353--1358
 
  []
 
 [45
+pdfTeX warning (ext4): destination with the same identifier (name{figure.2.11}) has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.1358 
+        <./Image/ERD_TechwiseAI.drawio.png>]
+Underfull \hbox (badness 10000) in paragraph at lines 1360--1363
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1360--1363
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1360--1363
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1360--1363
+
+ []
+
+
+Overfull \hbox (74.72856pt too wide) in paragraph at lines 1365--1370
+\T5/ptm/m/n/13 Nh‚m n†y bao gÁm c°c b£ng \T5/pcr/m/n/13 orders\T5/ptm/m/n/13 , \T5/pcr/m/n/13 order_items\T5/ptm/m/n/13 , \T5/pcr/m/n/13 payments \T5/ptm/m/n/13 v† \T5/pcr/m/n/13 order_status_history\T5/ptm/m/n/13 . 
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1365--1370
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1365--1370
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1365--1370
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1365--1370
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1372--1376
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1372--1376
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1372--1376
+
+ []
+
+[46]
+Overfull \hbox (146.13763pt too wide) in paragraph at lines 1378--1381
+\T5/ptm/m/n/13 Nh‚m n†y bao gÁm c°c b£ng \T5/pcr/m/n/13 blog_authors\T5/ptm/m/n/13 , \T5/pcr/m/n/13 blogs\T5/ptm/m/n/13 , \T5/pcr/m/n/13 blog_categories \T5/ptm/m/n/13 v† \T5/pcr/m/n/13 blog_category_mappings\T5/ptm/m/n/13 . 
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1378--1381
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1378--1381
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1391--1394
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1391--1394
+
+ []
+
+
+Overfull \hbox (34.01094pt too wide) in paragraph at lines 1396--1401
+\T5/ptm/m/n/13 D˙ liªu tºm ki∏m hºnh £nh ^^_˜Òc tÍ ch˘c thÊng qua hai b£ng \T5/pcr/m/n/13 product_image_embeddings
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1396--1401
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1396--1401
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1396--1401
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1396--1401
+
+ []
+
+[47]
+Overfull \hbox (29.57974pt too wide) in paragraph at lines 1405--1406
+\T5/pcr/m/n/13 FAVORITE\T5/ptm/m/n/13 , \T5/pcr/m/n/13 VIEW\T5/ptm/m/n/13 , \T5/pcr/m/n/13 CLICK\T5/ptm/m/n/13 ), thÌi l˜Òng xem \T5/pcr/m/n/13 duration_seconds\T5/ptm/m/n/13 , tr˜Ìng \T5/pcr/m/n/13 metadata
+ []
+
+
+Overfull \hbox (204.88867pt too wide) in paragraph at lines 1405--1406
+\T5/ptm/m/n/13 v† thÌi ^^_i∫m \T5/pcr/m/n/13 created_at\T5/ptm/m/n/13 . B£ng ^^_˜Òc thi∏t l™p c°c chø mˆc tËi ˜u gÁm \T5/pcr/m/n/13 idx_user_interactions_session_time
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1411--1416
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1411--1416
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1411--1416
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1411--1416
+
+ []
+
+[48]
+Underfull \hbox (badness 10000) in paragraph at lines 1418--1423
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1418--1423
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1431--1432
+
+ []
+
+[49]
+<Image/UseCase_Chatbot_RAG_TechWiseAI_Day_Du.drawio.png, id=784, 1429.34pt x 855.195pt>
+File: Image/UseCase_Chatbot_RAG_TechWiseAI_Day_Du.drawio.png Graphic file (type png)
+<use Image/UseCase_Chatbot_RAG_TechWiseAI_Day_Du.drawio.png>
+Package pdftex.def Info: Image/UseCase_Chatbot_RAG_TechWiseAI_Day_Du.drawio.png  used on input line 1466.
+(pdftex.def)             Requested size: 455.24411pt x 272.37613pt.
+ [50]
+Underfull \hbox (badness 10000) in paragraph at lines 1472--1473
+
+ []
+
+[51
+pdfTeX warning (ext4): destination with the same identifier (name{figure.2.12}) has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.1482     \item \textbf
+                        {Hybrid Retrieval:} K·∫øt h·ª£p t√¨m ki·∫øm t·ª´ kh√... <./Image/UseCase_Chatbot_RAG_TechWiseAI_Day_Du.drawio.png>]
+Underfull \hbox (badness 10000) in paragraph at lines 1489--1490
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1491--1492
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1493--1494
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1495--1496
+
+ []
+
+<Image/TechWiseAI_Kien_Truc_Tong_The_Chatbot_RAG.drawio.png, id=796, 1923.185pt x 753.81625pt>
+File: Image/TechWiseAI_Kien_Truc_Tong_The_Chatbot_RAG.drawio.png Graphic file (type png)
+<use Image/TechWiseAI_Kien_Truc_Tong_The_Chatbot_RAG.drawio.png>
+Package pdftex.def Info: Image/TechWiseAI_Kien_Truc_Tong_The_Chatbot_RAG.drawio.png  used on input line 1502.
+(pdftex.def)             Requested size: 455.24411pt x 178.4351pt.
+[52]
+Underfull \hbox (badness 10000) in paragraph at lines 1508--1509
+
+ []
+
+
+Overfull \hbox (4.67314pt too wide) in paragraph at lines 1518--1519
+[]\T5/ptm/b/n/13 PostgreSQL/pgvector: \T5/ptm/m/n/13 L˜u tr˙ d˙ liªu s£n ph©m, t†i liªu RAG v† vector embedding,
+ []
+
+[53
+pdfTeX warning (ext4): destination with the same identifier (name{figure.2.13}) has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.1528     \item T
+                  ruy v·∫•n sau khi chu·∫©n h√≥a ƒë∆∞·ª£c g·ª≠i ƒë·∫øn BGE-M... <./Image/TechWiseAI_Kien_Truc_Tong_The_Chatbot_RAG.drawio.png>]
+<Image/TechWiseAI_Sequence_Chatbot_RAG_Kich_Thuoc_Lon.drawio.png, id=809, 2391.93625pt x 1352.05125pt>
+File: Image/TechWiseAI_Sequence_Chatbot_RAG_Kich_Thuoc_Lon.drawio.png Graphic file (type png)
+<use Image/TechWiseAI_Sequence_Chatbot_RAG_Kich_Thuoc_Lon.drawio.png>
+Package pdftex.def Info: Image/TechWiseAI_Sequence_Chatbot_RAG_Kich_Thuoc_Lon.drawio.png  used on input line 1542.
+(pdftex.def)             Requested size: 455.24411pt x 257.32565pt.
+ [54]
+<Image/UseCase_TimKiemBangAnh.drawio.png, id=824, 1643.13875pt x 844.15375pt>
+File: Image/UseCase_TimKiemBangAnh.drawio.png Graphic file (type png)
+<use Image/UseCase_TimKiemBangAnh.drawio.png>
+Package pdftex.def Info: Image/UseCase_TimKiemBangAnh.drawio.png  used on input line 1564.
+(pdftex.def)             Requested size: 455.24411pt x 233.87546pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 1553--1567
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1553--1567
+
+ []
+
+[55
+pdfTeX warning (ext4): destination with the same identifier (name{figure.2.14}) has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.1568 
+        <./Image/TechWiseAI_Sequence_Chatbot_RAG_Kich_Thuoc_Lon.drawio.png>]
+<Image/So_do_module_tim_kiem_san_pham_bang_hinh_anh-1. Ki·∫øn tr√∫c t·ªïng th·ªÉ.drawio.png, id=832, 2702.095pt x 1507.6325pt>
+File: Image/So_do_module_tim_kiem_san_pham_bang_hinh_anh-1. Ki·∫øn tr√∫c t·ªïng th·ªÉ.drawio.png Graphic file (type png)
+<use Image/So_do_module_tim_kiem_san_pham_bang_hinh_anh-1. Ki·∫øn tr√∫c t·ªïng th·ªÉ.drawio.png>
+Package pdftex.def Info: Image/So_do_module_tim_kiem_san_pham_bang_hinh_anh-1. Ki·∫øn tr√∫c t·ªïng th·ªÉ.drawio.png  used on input line 1582.
+(pdftex.def)             Requested size: 455.24411pt x 253.99368pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 1570--1585
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1570--1585
+
+ []
+
+[56
 pdfTeX warning (ext4): destination with the same identifier (name{figure.2.15}) has been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
                                                   \__shipout_drop_firstpage_...
-l.1254 
+l.1586 
         <./Image/UseCase_TimKiemBangAnh.drawio.png>]
-<Image/Sequence_TimKiemBangAnh.drawio.png, id=756, 1122.1925pt x 755.82375pt>
+<Image/Sequence_TimKiemBangAnh.drawio.png, id=840, 1122.1925pt x 755.82375pt>
 File: Image/Sequence_TimKiemBangAnh.drawio.png Graphic file (type png)
 <use Image/Sequence_TimKiemBangAnh.drawio.png>
-Package pdftex.def Info: Image/Sequence_TimKiemBangAnh.drawio.png  used on input line 1269.
+Package pdftex.def Info: Image/Sequence_TimKiemBangAnh.drawio.png  used on input line 1601.
 (pdftex.def)             Requested size: 455.24411pt x 306.6144pt.
- [46
+ [57
 pdfTeX warning (ext4): destination with the same identifier (name{figure.2.16}) has been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
                                                   \__shipout_drop_firstpage_...
-l.1274 
+l.1606 
         <./Image/So_do_module_tim_kiem_san_pham_bang_hinh_anh-1. Ki·∫øn tr√∫c t·ªïng th·ªÉ.drawio.png>]
-<Image/UC-03.2_De_xuat_san_pham_tu_hanh_vi-UC-03.2_De_Xuat_Hanh_Vi.drawio.png, id=764, 1084.05pt x 582.175pt>
+<Image/UC-03.2_De_xuat_san_pham_tu_hanh_vi-UC-03.2_De_Xuat_Hanh_Vi.drawio.png, id=848, 1084.05pt x 582.175pt>
 File: Image/UC-03.2_De_xuat_san_pham_tu_hanh_vi-UC-03.2_De_Xuat_Hanh_Vi.drawio.png Graphic file (type png)
 <use Image/UC-03.2_De_xuat_san_pham_tu_hanh_vi-UC-03.2_De_Xuat_Hanh_Vi.drawio.png>
-Package pdftex.def Info: Image/UC-03.2_De_xuat_san_pham_tu_hanh_vi-UC-03.2_De_Xuat_Hanh_Vi.drawio.png  used on input line 1293.
+Package pdftex.def Info: Image/UC-03.2_De_xuat_san_pham_tu_hanh_vi-UC-03.2_De_Xuat_Hanh_Vi.drawio.png  used on input line 1625.
 (pdftex.def)             Requested size: 455.24411pt x 244.48518pt.
 
-Underfull \hbox (badness 10000) in paragraph at lines 1282--1296
+Underfull \hbox (badness 10000) in paragraph at lines 1614--1628
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1282--1296
+Underfull \hbox (badness 10000) in paragraph at lines 1614--1628
 
  []
 
-[47
+[58
 pdfTeX warning (ext4): destination with the same identifier (name{figure.2.17}) has been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
                                                   \__shipout_drop_firstpage_...
-l.1297 
+l.1629 
         <./Image/Sequence_TimKiemBangAnh.drawio.png>]
-<Image/So_do_module_de_xuat_san_pham_tu_hanh_vi.drawio.png, id=772, 3218.0225pt x 1108.14pt>
+Underfull \hbox (badness 10000) in paragraph at lines 1631--1633
+
+ []
+
+
+Overfull \hbox (34.23373pt too wide) in paragraph at lines 1634--1635
+\T5/ptm/m/n/13 ki∫m tra kh˚ trÚng l∞p trong 15 gi•y, ghi nh™n v†o b£ng \T5/pcr/m/n/13 user_interaction_events\T5/ptm/m/n/13 ,
+ []
+
+
+Overfull \hbox (37.27495pt too wide) in paragraph at lines 1634--1635
+\T5/ptm/m/n/13 h‚a chu©n L2 Norm tr˜Óc khi c™p nh™t v†o b£ng \T5/pcr/m/n/13 user_recommendation_profiles\T5/ptm/m/n/13 . 
+ []
+
+
+Overfull \hbox (134.86746pt too wide) in paragraph at lines 1635--1636
+[]\T5/ptm/b/n/13 LuÁng phˆc vˆ gÒi ˛ (Serving Pipeline): \T5/ptm/m/n/13 Ti∏p nh™n y∂u c¶u t¯ API \T5/pcr/m/n/13 /api/v1/recommendations/for-
+ []
+
+<Image/So_do_module_de_xuat_san_pham_tu_hanh_vi.drawio.png, id=856, 3218.0225pt x 1108.14pt>
 File: Image/So_do_module_de_xuat_san_pham_tu_hanh_vi.drawio.png Graphic file (type png)
 <use Image/So_do_module_de_xuat_san_pham_tu_hanh_vi.drawio.png>
-Package pdftex.def Info: Image/So_do_module_de_xuat_san_pham_tu_hanh_vi.drawio.png  used on input line 1311.
+Package pdftex.def Info: Image/So_do_module_de_xuat_san_pham_tu_hanh_vi.drawio.png  used on input line 1640.
 (pdftex.def)             Requested size: 455.24411pt x 156.76178pt.
-
-Underfull \hbox (badness 10000) in paragraph at lines 1299--1314
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1299--1314
-
- []
-
-<Image/s∆° ƒë·ªì tu·∫ßn t·ª± g·ª£i √Ω s·∫£n ph·∫©m t·ª´ h√†nh vi ng∆∞·ªùi d√πng.drawio.png, id=773, 1264.725pt x 869.2475pt>
-File: Image/s∆° ƒë·ªì tu·∫ßn t·ª± g·ª£i √Ω s·∫£n ph·∫©m t·ª´ h√†nh vi ng∆∞·ªùi d√πng.drawio.png Graphic file (type png)
-<use Image/s∆° ƒë·ªì tu·∫ßn t·ª± g·ª£i √Ω s·∫£n ph·∫©m t·ª´ h√†nh vi ng∆∞·ªùi d√πng.drawio.png>
-Package pdftex.def Info: Image/s∆° ƒë·ªì tu·∫ßn t·ª± g·ª£i √Ω s·∫£n ph·∫©m t·ª´ h√†nh vi ng∆∞·ªùi d√πng.drawio.png  used on input line 1332.
-(pdftex.def)             Requested size: 455.24411pt x 312.88907pt.
-
-Underfull \hbox (badness 10000) in paragraph at lines 1317--1336
-
- []
-
-[48
+[59
 pdfTeX warning (ext4): destination with the same identifier (name{figure.2.18}) has been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
                                                   \__shipout_drop_firstpage_...
-l.1336 \end{figure}
-                   
+l.1644 
+        <./Image/UC-03.2_De_xuat_san_pham_tu_hanh_vi-UC-03.2_De_Xuat_Hanh_Vi.drawio.png>]
+<Image/s∆° ƒë·ªì tu·∫ßn t·ª± g·ª£i √Ω s·∫£n ph·∫©m t·ª´ h√†nh vi ng∆∞·ªùi d√πng.drawio.png, id=864, 1264.725pt x 869.2475pt>
+File: Image/s∆° ƒë·ªì tu·∫ßn t·ª± g·ª£i √Ω s·∫£n ph·∫©m t·ª´ h√†nh vi ng∆∞·ªùi d√πng.drawio.png Graphic file (type png)
+<use Image/s∆° ƒë·ªì tu·∫ßn t·ª± g·ª£i √Ω s·∫£n ph·∫©m t·ª´ h√†nh vi ng∆∞·ªùi d√πng.drawio.png>
+Package pdftex.def Info: Image/s∆° ƒë·ªì tu·∫ßn t·ª± g·ª£i √Ω s·∫£n ph·∫©m t·ª´ h√†nh vi ng∆∞·ªùi d√πng.drawio.png  used on input line 1652.
+(pdftex.def)             Requested size: 455.24411pt x 312.88907pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 1646--1656
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1646--1656
+
+ []
+
+[60
 pdfTeX warning (ext4): destination with the same identifier (name{figure.2.19}) has been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
                                                   \__shipout_drop_firstpage_...
-l.1336 \end{figure}
-                    <./Image/UC-03.2_De_xuat_san_pham_tu_hanh_vi-UC-03.2_De_Xuat_Hanh_Vi.drawio.png> <./Image/So_do_module_de_xuat_san_pham_tu_hanh_vi.drawio.png>] [49
+l.1657 
+        <./Image/So_do_module_de_xuat_san_pham_tu_hanh_vi.drawio.png>] [61
 pdfTeX warning (ext4): destination with the same identifier (name{figure.2.20}) has been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
                                                   \__shipout_drop_firstpage_...
-l.1338 \chapter
+l.1658 \chapter
                {TRI·ªÇN KHAI V√Ä KI·ªÇM TH·ª¨ H·ªÜ TH·ªêNG} <./Image/s∆° ƒë·ªì tu·∫ßn t·ª± g·ª£i √Ω s·∫£n ph·∫©m t·ª´ h√†nh vi ng∆∞·ªùi d√πng.drawio.png>]
 Ch\uhorn \ohorn ng 3.
-[50
+
+Overfull \hbox (0.2147pt too wide) in paragraph at lines 1692--1698
+\T5/ptm/m/n/13 hÈ trÒ x•y d¸ng API vÓi hiªu n´ng cao v† kh£ n´ng x˚ l˛ bßt ^^_Áng bÎ. Trong TechWiseAI,
+ []
+
+[62
 
 ]
-<Image/dangky.png, id=798, 1936.23375pt x 1002.74625pt>
+<Image/dangky.png, id=887, 1936.23375pt x 1002.74625pt>
 File: Image/dangky.png Graphic file (type png)
 <use Image/dangky.png>
-Package pdftex.def Info: Image/dangky.png  used on input line 1439.
+Package pdftex.def Info: Image/dangky.png  used on input line 1759.
 (pdftex.def)             Requested size: 455.24411pt x 235.7525pt.
-<Image/danhnhap.png, id=799, 1936.23375pt x 1002.74625pt>
+<Image/danhnhap.png, id=888, 1936.23375pt x 1002.74625pt>
 File: Image/danhnhap.png Graphic file (type png)
 <use Image/danhnhap.png>
-Package pdftex.def Info: Image/danhnhap.png  used on input line 1446.
+Package pdftex.def Info: Image/danhnhap.png  used on input line 1766.
 (pdftex.def)             Requested size: 455.24411pt x 235.7525pt.
- [51]
-<Image/danhsach.png, id=809, 1932.21875pt x 1003.75pt>
+ [63]
+<Image/danhsach.png, id=898, 1932.21875pt x 1003.75pt>
 File: Image/danhsach.png Graphic file (type png)
 <use Image/danhsach.png>
-Package pdftex.def Info: Image/danhsach.png  used on input line 1461.
+Package pdftex.def Info: Image/danhsach.png  used on input line 1781.
 (pdftex.def)             Requested size: 455.24411pt x 236.4786pt.
-<Image/chitiet.png, id=810, 1932.21875pt x 1003.75pt>
+<Image/chitiet.png, id=899, 1932.21875pt x 1003.75pt>
 File: Image/chitiet.png Graphic file (type png)
 <use Image/chitiet.png>
-Package pdftex.def Info: Image/chitiet.png  used on input line 1468.
+Package pdftex.def Info: Image/chitiet.png  used on input line 1788.
 (pdftex.def)             Requested size: 455.24411pt x 236.4786pt.
- [52
+ [64
 pdfTeX warning (ext4): destination with the same identifier (name{figure.3.1}) has been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
                                                   \__shipout_drop_firstpage_...
-l.1471 \end{figure}
+l.1791 \end{figure}
                    
 pdfTeX warning (ext4): destination with the same identifier (name{figure.3.2}) has been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
                                                   \__shipout_drop_firstpage_...
-l.1471 \end{figure}
+l.1791 \end{figure}
                     <./Image/dangky.png> <./Image/danhnhap.png>]
-<Image/quanly.png, id=819, 1932.21875pt x 1003.75pt>
+<Image/quanly.png, id=908, 1932.21875pt x 1003.75pt>
 File: Image/quanly.png Graphic file (type png)
 <use Image/quanly.png>
-Package pdftex.def Info: Image/quanly.png  used on input line 1475.
+Package pdftex.def Info: Image/quanly.png  used on input line 1795.
 (pdftex.def)             Requested size: 455.24411pt x 236.4786pt.
- [53
+ [65
 pdfTeX warning (ext4): destination with the same identifier (name{figure.3.3}) has been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
                                                   \__shipout_drop_firstpage_...
-l.1479 
+l.1799 
        
 pdfTeX warning (ext4): destination with the same identifier (name{figure.3.4}) has been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
                                                   \__shipout_drop_firstpage_...
-l.1479 
+l.1799 
         <./Image/danhsach.png> <./Image/chitiet.png>]
-<Image/giohang.png, id=828, 1932.21875pt x 1003.75pt>
+<Image/giohang.png, id=917, 1932.21875pt x 1003.75pt>
 File: Image/giohang.png Graphic file (type png)
 <use Image/giohang.png>
-Package pdftex.def Info: Image/giohang.png  used on input line 1488.
+Package pdftex.def Info: Image/giohang.png  used on input line 1808.
 (pdftex.def)             Requested size: 455.24411pt x 236.4786pt.
-<Image/dathang.png, id=829, 1932.21875pt x 1003.75pt>
+<Image/dathang.png, id=918, 1932.21875pt x 1003.75pt>
 File: Image/dathang.png Graphic file (type png)
 <use Image/dathang.png>
-Package pdftex.def Info: Image/dathang.png  used on input line 1495.
+Package pdftex.def Info: Image/dathang.png  used on input line 1815.
 (pdftex.def)             Requested size: 455.24411pt x 236.4786pt.
- [54
+ [66
 pdfTeX warning (ext4): destination with the same identifier (name{figure.3.5}) has been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
                                                   \__shipout_drop_firstpage_...
-l.1499 
+l.1819 
        
 pdfTeX warning (ext4): destination with the same identifier (name{figure.3.6}) has been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
                                                   \__shipout_drop_firstpage_...
-l.1499 
+l.1819 
         <./Image/quanly.png> <./Image/giohang.png>]
-<Image/danhgia.png, id=839, 1932.21875pt x 1003.75pt>
+<Image/danhgia.png, id=928, 1932.21875pt x 1003.75pt>
 File: Image/danhgia.png Graphic file (type png)
 <use Image/danhgia.png>
-Package pdftex.def Info: Image/danhgia.png  used on input line 1510.
+Package pdftex.def Info: Image/danhgia.png  used on input line 1830.
 (pdftex.def)             Requested size: 455.24411pt x 236.4786pt.
- [55
+ [67
 pdfTeX warning (ext4): destination with the same identifier (name{figure.3.7}) has been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
                                                   \__shipout_drop_firstpage_...
-l.1551 \end{table}
+l.1871 \end{table}
                   
 pdfTeX warning (ext4): destination with the same identifier (name{figure.3.8}) has been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
                                                   \__shipout_drop_firstpage_...
-l.1551 \end{table}
-                   <./Image/dathang.png> <./Image/danhgia.png>]
-Underfull \hbox (badness 2932) in paragraph at lines 1575--1575
-[]|\T5/ptm/m/n/13 Tr£ v∑ s£n ph©m t˜Ïng
- []
-
-[56
+l.1871 \end{table}
+                   <./Image/dathang.png> <./Image/danhgia.png>] [68
 pdfTeX warning (ext4): destination with the same identifier (name{table.3.1}) has been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
                                                   \__shipout_drop_firstpage_...
-l.1586 \chapter
+l.1912 \chapter
                {K·∫æT LU·∫¨N V√Ä H∆Ø·ªöNG PH√ÅT TRI·ªÇN}
 pdfTeX warning (ext4): destination with the same identifier (name{table.3.2}) has been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
                                                   \__shipout_drop_firstpage_...
-l.1586 \chapter
+l.1912 \chapter
                {K·∫æT LU·∫¨N V√Ä H∆Ø·ªöNG PH√ÅT TRI·ªÇN}]
 Ch\uhorn \ohorn ng 4.
 
-Underfull \hbox (badness 10000) in paragraph at lines 1589--1599
+Underfull \hbox (badness 10000) in paragraph at lines 1915--1925
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1589--1599
+Underfull \hbox (badness 10000) in paragraph at lines 1915--1925
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1601--1611
+Underfull \hbox (badness 10000) in paragraph at lines 1927--1937
 
  []
 
-[57
+[69
 
-] [58] (./main.aux)
+] [70] (./main.aux)
  ***********
-LaTeX2e <2025-11-01>
-L3 programming layer <2026-01-19>
+LaTeX2e <2023-11-01> patch level 1
+L3 programming layer <2024-01-22>
  ***********
 
 
@@ -2340,21 +2384,21 @@ LaTeX Font Warning: Size substitutions with differences
 LaTeX Warning: There were multiply-defined labels.
 
 Package rerunfilecheck Info: File `main.out' has not changed.
-(rerunfilecheck)             Checksum: 61B2540E81ABA321330BE0975FFC7B16;20792.
+(rerunfilecheck)             Checksum: 94B76B6EB41CAA9FA39C08864BFCE142;21635.
  ) 
 Here is how much of TeX's memory you used:
- 30381 strings out of 469515
- 608064 string characters out of 5470806
- 1243234 words of memory out of 5000000
- 58322 multiletter control sequences out of 15000+600000
- 679172 words of font info for 84 fonts, out of 8000000 for 9000
- 14 hyphenation exceptions out of 8191
- 108i,11n,107p,652b,638s stack positions out of 10000i,1000n,20000p,200000b,200000s
-</usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx12.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmex10.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi12.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi9.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmr12.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmr9.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb></home/toihoang/texmf/fonts/type1/vntex/urwvn/ucrr8v.pfb></home/toihoang/texmf/fonts/type1/vntex/urwvn/utmb8v.pfb></usr/share/texmf-dist/fonts/type1/urw/times/utmr8a.pfb></home/toihoang/texmf/fonts/type1/vntex/urwvn/utmr8v.pfb></home/toihoang/texmf/fonts/type1/vntex/urwvn/utmri8v.pfb>
-Output written on main.pdf (59 pages, 15975335 bytes).
+ 31037 strings out of 474222
+ 618800 string characters out of 5748733
+ 1944975 words of memory out of 5000000
+ 52504 multiletter control sequences out of 15000+600000
+ 617937 words of font info for 96 fonts, out of 8000000 for 9000
+ 1141 hyphenation exceptions out of 8191
+ 108i,16n,107p,880b,579s stack positions out of 10000i,1000n,20000p,200000b,200000s
+</usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx12.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmex10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi12.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi9.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr12.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr9.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy9.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/symbols/msbm10.pfb></usr/share/texlive/texmf-dist/fonts/type1/vntex/urwvn/ucrb8v.pfb></usr/share/texlive/texmf-dist/fonts/type1/vntex/urwvn/ucrr8v.pfb></usr/share/texlive/texmf-dist/fonts/type1/vntex/urwvn/utmb8v.pfb></usr/share/texlive/texmf-dist/fonts/type1/urw/times/utmr8a.pfb></usr/share/texlive/texmf-dist/fonts/type1/vntex/urwvn/utmr8v.pfb></usr/share/texlive/texmf-dist/fonts/type1/vntex/urwvn/utmri8v.pfb>
+Output written on main.pdf (71 pages, 13370690 bytes).
 PDF statistics:
- 968 PDF objects out of 1000 (max. 8388607)
- 785 compressed objects within 8 object streams
- 217 named destinations out of 1000 (max. 500000)
- 1006 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 1076 PDF objects out of 1200 (max. 8388607)
+ 874 compressed objects within 9 object streams
+ 256 named destinations out of 1000 (max. 500000)
+ 1017 words of extra memory for PDF output out of 10000 (max. 10000000)
 
