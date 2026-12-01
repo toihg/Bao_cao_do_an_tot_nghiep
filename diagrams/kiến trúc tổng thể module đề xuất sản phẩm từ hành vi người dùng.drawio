@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" agent="Codex" compressed="false">
+  <diagram id="architecture_complete" name="1. Kien truc hoan thien">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="1400" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="UvNG4tLrBw-oz7P6t8w_-38" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontStyle=1;fontColor=#000000;fontFamily=Times New Roman;fontSize=15;" value="&lt;span style=&quot;font-weight: normal;&quot;&gt;KIẾN TRÚC TỔNG THỂ MODULE ĐỀ XUẤT SẢN PHẨM TỪ HÀNH VI NGƯỜI DÙNG&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="930" x="-1145" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="UvNG4tLrBw-oz7P6t8w_-39" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Times New Roman;fontSize=12;align=center;verticalAlign=middle;" value="Khách hàng&lt;br&gt;(Web Browser)" vertex="1">
+          <mxGeometry height="65" width="180" x="-1000" y="187.5" as="geometry" />
+        </mxCell>
+        <mxCell id="UvNG4tLrBw-oz7P6t8w_-40" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Times New Roman;fontSize=11.5;align=left;verticalAlign=middle;spacing=8;" value="Frontend App (React / Next.js)&lt;br&gt;• Tracking dừng xem, click, giỏ hàng&lt;br&gt;• Hiển thị gợi ý &amp;amp; Lý do gợi ý&lt;br&gt;• Cổng trung gian API (BFF)" vertex="1">
+          <mxGeometry height="80" width="250" x="-690" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="UvNG4tLrBw-oz7P6t8w_-41" parent="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1;fontFamily=Times New Roman;fontSize=11.5;fontStyle=1;align=left;verticalAlign=top;spacingLeft=10;spacingTop=6;fontColor=#000000;" value="" vertex="1">
+          <mxGeometry height="175" width="280" x="-1000" y="375" as="geometry" />
+        </mxCell>
+        <mxCell id="UvNG4tLrBw-oz7P6t8w_-42" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Times New Roman;fontSize=11;align=center;verticalAlign=middle;" value="3 chế độ: COLD_START (N=0: 100% phổ biến)&lt;br&gt;EXPLORING (1–5: 25%/45% vec) | PERSONALIZED (N≥6: 60:25:15)" vertex="1">
+          <mxGeometry height="50" width="250" x="-985" y="405" as="geometry" />
+        </mxCell>
+        <mxCell id="UvNG4tLrBw-oz7P6t8w_-43" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Times New Roman;fontSize=11;align=center;verticalAlign=middle;" value="Truy xuất 3 tầng &amp;amp; Xếp hạng đa tiêu chí&lt;br&gt;S_total = 0,50·S_vec + 0,25·S_beh + 0,15·S_price + 0,10·S_spec" vertex="1">
+          <mxGeometry height="55" width="250" x="-985" y="475" as="geometry" />
+        </mxCell>
+        <mxCell id="UvNG4tLrBw-oz7P6t8w_-44" edge="1" parent="1" source="UvNG4tLrBw-oz7P6t8w_-45" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;dashed=1;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontFamily=Times New Roman;fontSize=11;endArrow=block;endFill=1;" target="UvNG4tLrBw-oz7P6t8w_-40" value="Trả về gợi ý (JSON DTO)">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="-350" y="462.5" />
+              <mxPoint x="-350" y="220" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="UvNG4tLrBw-oz7P6t8w_-45" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Times New Roman;fontSize=11.5;align=left;verticalAlign=middle;spacing=8;" value="Bộ tiếp nhận &amp;amp; Xử lý hành vi&lt;br&gt;• Xác thực JWT / HMAC Session&lt;br&gt;• Khử trùng 15s &amp;amp; Gộp VIEW 30p (max)" vertex="1">
+          <mxGeometry height="75" width="240" x="-650" y="425" as="geometry" />
+        </mxCell>
+        <mxCell id="UvNG4tLrBw-oz7P6t8w_-46" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Times New Roman;fontSize=11;align=left;verticalAlign=middle;spacing=8;" value="Bộ điều phối &amp;amp; Xây dựng hồ sơ (Bất đồng bộ)&lt;br&gt;• Kích hoạt sau hoàn tất giao dịch&lt;br&gt;• Suy giảm 7 ngày, lọc nhiễu, chuẩn hóa L2&lt;br&gt;• Khoảng giá ưu tiên [-35%, +45%]" vertex="1">
+          <mxGeometry height="90" width="320" x="-690" y="550" as="geometry" />
+        </mxCell>
+        <mxCell id="UvNG4tLrBw-oz7P6t8w_-48" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Times New Roman;fontSize=11;align=center;verticalAlign=middle;spacingTop=10;" value="PostgreSQL + pgvector&lt;br&gt;• products (vector 384d, HNSW)&lt;br&gt;• user_interaction_events&lt;br&gt;• user_recommendation_profiles &amp;amp; orders" vertex="1">
+          <mxGeometry height="95" width="290" x="-890" y="702.5" as="geometry" />
+        </mxCell>
+        <mxCell id="UvNG4tLrBw-oz7P6t8w_-49" edge="1" parent="1" source="UvNG4tLrBw-oz7P6t8w_-39" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontFamily=Times New Roman;fontSize=11;endArrow=block;endFill=1;" target="UvNG4tLrBw-oz7P6t8w_-40" value="HTTP / Click">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="UvNG4tLrBw-oz7P6t8w_-50" edge="1" parent="1" source="UvNG4tLrBw-oz7P6t8w_-45" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontFamily=Times New Roman;fontSize=11;endArrow=block;endFill=1;" target="UvNG4tLrBw-oz7P6t8w_-41" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="UvNG4tLrBw-oz7P6t8w_-51" edge="1" parent="1" source="UvNG4tLrBw-oz7P6t8w_-45" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;strokeDasharray=4 4;fontColor=#000000;fontFamily=Times New Roman;fontSize=11;endArrow=block;endFill=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="UvNG4tLrBw-oz7P6t8w_-46" value="Publish Event">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="UvNG4tLrBw-oz7P6t8w_-52" edge="1" parent="1" source="UvNG4tLrBw-oz7P6t8w_-46" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.741;entryY=0.047;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontFamily=Times New Roman;fontSize=11;endArrow=block;endFill=1;" target="UvNG4tLrBw-oz7P6t8w_-48" value="Lưu Profile Vector&amp;nbsp;">
+          <mxGeometry relative="1" x="-0.1389" y="-1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="UvNG4tLrBw-oz7P6t8w_-54" edge="1" parent="1" source="UvNG4tLrBw-oz7P6t8w_-43" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=1;exitDx=0;exitDy=0;entryX=0.29;entryY=0.021;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontFamily=Times New Roman;fontSize=11;endArrow=block;endFill=1;" target="UvNG4tLrBw-oz7P6t8w_-48" value="Truy vấn tương đồng&amp;nbsp;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="-805.9000000000001" y="530" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="UvNG4tLrBw-oz7P6t8w_-55" parent="1" style="text;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;color: rgb(0, 0, 0); font-family: &amp;quot;Times New Roman&amp;quot;; font-size: 11px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: center; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: nowrap; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; display: inline !important; float: none;&quot;&gt;REST API /interactions&lt;/span&gt;" vertex="1">
+          <mxGeometry height="40" width="140" x="-625" y="315" as="geometry" />
+        </mxCell>
+        <mxCell id="UvNG4tLrBw-oz7P6t8w_-56" edge="1" parent="1" source="UvNG4tLrBw-oz7P6t8w_-40" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.354;entryY=0.007;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeColor=#000000;strokeWidth=1;endArrow=block;endFill=1;" target="UvNG4tLrBw-oz7P6t8w_-45">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      <mxCell id="ai_svc_box" value="Dịch vụ AI (all-MiniLM-L6-v2)&lt;br&gt;• Chuẩn hóa văn bản SP → vector 384d L2&lt;br&gt;• Chỉ chạy khi tạo/cập nhật sản phẩm&lt;br&gt;(Không chạy lại khi user tương tác)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Times New Roman;fontSize=12;" vertex="1" parent="1"><mxGeometry x="-1220" y="695" width="290" height="95" as="geometry" /></mxCell><mxCell id="edge_ai_db" value="Lưu vector SP" style="endArrow=classic;html=1;strokeColor=#000000;fontFamily=Times New Roman;fontSize=11;rounded=0;" edge="1" parent="1" source="ai_svc_box" target="UvNG4tLrBw-oz7P6t8w_-48"><mxGeometry relative="1" as="geometry" /></mxCell></root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

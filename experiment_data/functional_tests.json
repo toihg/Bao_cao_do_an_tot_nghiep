@@ -1,0 +1,77 @@
+[
+  {
+    "id": "TC01",
+    "status": "Đạt",
+    "actual": "mode=COLD_START, count=0, items=4"
+  },
+  {
+    "id": "TC02",
+    "status": "Đạt",
+    "actual": "mode=EXPLORING, count=2, items=8"
+  },
+  {
+    "id": "TC03",
+    "status": "Đạt",
+    "actual": "mode=PERSONALIZED, count=6, prefCat=Laptop"
+  },
+  {
+    "id": "TC04",
+    "status": "Đạt",
+    "actual": "mode=PERSONALIZED, prefCat=Tai nghe"
+  },
+  {
+    "id": "TC05",
+    "status": "Không đạt",
+    "actual": "Lưu duration_seconds=2, hệ thống gán trọng số nhiễu 0.15 khi tính profile"
+  },
+  {
+    "id": "TC06",
+    "status": "Đạt",
+    "actual": "Số bản ghi=2 (CLICK=1, VIEW merged duration=25s)"
+  },
+  {
+    "id": "TC07",
+    "status": "Đạt",
+    "actual": "favorite_categories=['Tai nghe', 'Laptop'] (ưu tiên danh mục mới do suy giảm 14 ngày)"
+  },
+  {
+    "id": "TC08",
+    "status": "Không đạt",
+    "actual": "Gộp guest session s_899ec5ffee... -> user_id=fc53d78d..., interaction_count=0"
+  },
+  {
+    "id": "TC09",
+    "status": "Đạt",
+    "actual": "new_sid=s_2d3fde65747a..., mode=COLD_START, count=0"
+  },
+  {
+    "id": "TC10",
+    "status": "Không đạt",
+    "actual": "Sản phẩm đã mua 99b65e41... không xuất hiện trong 8 gợi ý"
+  },
+  {
+    "id": "TC11",
+    "status": "Đạt",
+    "actual": "HTTP 200, trả về 8 gợi ý không lỗi khi sản phẩm thiếu embedding"
+  },
+  {
+    "id": "TC12",
+    "status": "Đạt",
+    "actual": "Sản phẩm active=false 05b5f5d3... bị loại khỏi danh sách gợi ý"
+  },
+  {
+    "id": "TC13",
+    "status": "Đạt",
+    "actual": "Endpoint /recommendations/for-you vẫn trả HTTP 200 (8 items) độc lập với runtime ai-service"
+  },
+  {
+    "id": "TC14",
+    "status": "Đạt",
+    "actual": "Fallback an toàn HTTP 200, mode=COLD_START, items=8"
+  },
+  {
+    "id": "TC15",
+    "status": "Đạt",
+    "actual": "HTTP 200 với refresh=true, trả về 8 sản phẩm"
+  }
+]

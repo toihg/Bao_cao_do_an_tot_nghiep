@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.12.1)  1 DEC 2026 10:43
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.12.1)  1 DEC 2026 16:49
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -358,8 +358,41 @@ Package: iftex 2022/02/03 v1.0f TeX engine tests
 \Gm@layoutvoffset=\dimen158
 \Gm@dimlist=\toks25
 )
-(/usr/share/texlive/texmf-dist/tex/latex/psnfss/times.sty
-Package: times 2020/03/25 PSNFSS-v9.3 (SPQR) 
+(/usr/share/texlive/texmf-dist/tex/latex/psnfss/mathptmx.sty
+Package: mathptmx 2020/03/25 PSNFSS-v9.3 Times w/ Math, improved (SPQR, WaS) 
+LaTeX Font Info:    Redeclaring symbol font `operators' on input line 28.
+LaTeX Font Info:    Overwriting symbol font `operators' in version `normal'
+(Font)                  OT1/cmr/m/n --> OT1/ztmcm/m/n on input line 28.
+LaTeX Font Info:    Overwriting symbol font `operators' in version `bold'
+(Font)                  OT1/cmr/bx/n --> OT1/ztmcm/m/n on input line 28.
+LaTeX Font Info:    Redeclaring symbol font `letters' on input line 29.
+LaTeX Font Info:    Overwriting symbol font `letters' in version `normal'
+(Font)                  OML/cmm/m/it --> OML/ztmcm/m/it on input line 29.
+LaTeX Font Info:    Overwriting symbol font `letters' in version `bold'
+(Font)                  OML/cmm/b/it --> OML/ztmcm/m/it on input line 29.
+LaTeX Font Info:    Redeclaring symbol font `symbols' on input line 30.
+LaTeX Font Info:    Overwriting symbol font `symbols' in version `normal'
+(Font)                  OMS/cmsy/m/n --> OMS/ztmcm/m/n on input line 30.
+LaTeX Font Info:    Overwriting symbol font `symbols' in version `bold'
+(Font)                  OMS/cmsy/b/n --> OMS/ztmcm/m/n on input line 30.
+LaTeX Font Info:    Redeclaring symbol font `largesymbols' on input line 31.
+LaTeX Font Info:    Overwriting symbol font `largesymbols' in version `normal'
+(Font)                  OMX/cmex/m/n --> OMX/ztmcm/m/n on input line 31.
+LaTeX Font Info:    Overwriting symbol font `largesymbols' in version `bold'
+(Font)                  OMX/cmex/m/n --> OMX/ztmcm/m/n on input line 31.
+\symbold=\mathgroup6
+\symitalic=\mathgroup7
+LaTeX Font Info:    Redeclaring math alphabet \mathbf on input line 34.
+LaTeX Font Info:    Overwriting math alphabet `\mathbf' in version `normal'
+(Font)                  OT1/cmr/bx/n --> OT1/ptm/bx/n on input line 34.
+LaTeX Font Info:    Overwriting math alphabet `\mathbf' in version `bold'
+(Font)                  OT1/cmr/bx/n --> OT1/ptm/bx/n on input line 34.
+LaTeX Font Info:    Redeclaring math alphabet \mathit on input line 35.
+LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `normal'
+(Font)                  OT1/cmr/m/it --> OT1/ptm/m/it on input line 35.
+LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `bold'
+(Font)                  OT1/cmr/bx/it --> OT1/ptm/m/it on input line 35.
+LaTeX Info: Redefining \hbar on input line 50.
 )
 (/usr/share/texlive/texmf-dist/tex/latex/setspace/setspace.sty
 Package: setspace 2022/12/04 v6.7b set line spacing
@@ -1062,7 +1095,7 @@ Package: hypcap 2016/05/16 v1.12 Adjusting the anchors of captions (HO)
 Package: letltxmacro 2019/12/03 v1.6 Let assignment for LaTeX macros (HO)
 ))
 LaTeX Font Info:    Trying to load font information for T5+ptm on input line 13
-4.
+6.
 
 (/usr/share/texlive/texmf-dist/tex/latex/vntex/t5ptm.fd
 File: t5utm.fd 2005/08/24 Fontinst v1.929 font definitions for T5/ptm.
@@ -1075,26 +1108,26 @@ File: l3backend-pdftex.def 2024-01-04 L3 backend support: PDF output (pdfTeX)
 (./bao_cao_Nguyen_Dinh_Song.aux)
 \openout1 = `bao_cao_Nguyen_Dinh_Song.aux'.
 
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 134.
-LaTeX Font Info:    ... okay on input line 134.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 134.
-LaTeX Font Info:    ... okay on input line 134.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 134.
-LaTeX Font Info:    ... okay on input line 134.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 134.
-LaTeX Font Info:    ... okay on input line 134.
-LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 134.
-LaTeX Font Info:    ... okay on input line 134.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 134.
-LaTeX Font Info:    ... okay on input line 134.
-LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 134.
-LaTeX Font Info:    ... okay on input line 134.
-LaTeX Font Info:    Checking defaults for T5/cmr/m/n on input line 134.
-LaTeX Font Info:    ... okay on input line 134.
-LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 134.
-LaTeX Font Info:    ... okay on input line 134.
-LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 134.
-LaTeX Font Info:    ... okay on input line 134.
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 136.
+LaTeX Font Info:    ... okay on input line 136.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 136.
+LaTeX Font Info:    ... okay on input line 136.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 136.
+LaTeX Font Info:    ... okay on input line 136.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 136.
+LaTeX Font Info:    ... okay on input line 136.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 136.
+LaTeX Font Info:    ... okay on input line 136.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 136.
+LaTeX Font Info:    ... okay on input line 136.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 136.
+LaTeX Font Info:    ... okay on input line 136.
+LaTeX Font Info:    Checking defaults for T5/cmr/m/n on input line 136.
+LaTeX Font Info:    ... okay on input line 136.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 136.
+LaTeX Font Info:    ... okay on input line 136.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 136.
+LaTeX Font Info:    ... okay on input line 136.
 
 *geometry* driver: auto-detecting
 *geometry* detected driver: pdftex
@@ -1161,45 +1194,76 @@ File: epstopdf-sys.cfg 2010/07/13 v1.3 Configuration of (r)epstopdf for TeX Liv
 e
 ))
 \c@lstlisting=\count348
-Package hyperref Info: Link coloring OFF on input line 134.
+Package hyperref Info: Link coloring OFF on input line 136.
 
 (./bao_cao_Nguyen_Dinh_Song.out) (./bao_cao_Nguyen_Dinh_Song.out)
 \@outlinefile=\write4
 \openout4 = `bao_cao_Nguyen_Dinh_Song.out'.
 
-<Image/911px-LOGO_DHXD.png, id=508, 219.4599pt x 216.5691pt>
+<Image/911px-LOGO_DHXD.png, id=328, 219.4599pt x 216.5691pt>
 File: Image/911px-LOGO_DHXD.png Graphic file (type png)
 <use Image/911px-LOGO_DHXD.png>
-Package pdftex.def Info: Image/911px-LOGO_DHXD.png  used on input line 146.
+Package pdftex.def Info: Image/911px-LOGO_DHXD.png  used on input line 149.
 (pdftex.def)             Requested size: 71.13274pt x 71.13095pt.
-LaTeX Font Info:    Trying to load font information for U+msa on input line 159
-.
+LaTeX Font Info:    Trying to load font information for OT1+ztmcm on input line
+ 162.
 
-(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsa.fd
-File: umsa.fd 2013/01/14 v3.01 AMS symbols A
+(/usr/share/texlive/texmf-dist/tex/latex/psnfss/ot1ztmcm.fd
+File: ot1ztmcm.fd 2000/01/03 Fontinst v1.801 font definitions for OT1/ztmcm.
 )
-LaTeX Font Info:    Trying to load font information for U+msb on input line 159
-.
+LaTeX Font Info:    Trying to load font information for OML+ztmcm on input line
+ 162.
 
-(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd
-File: umsb.fd 2013/01/14 v3.01 AMS symbols B
-) [1
+(/usr/share/texlive/texmf-dist/tex/latex/psnfss/omlztmcm.fd
+File: omlztmcm.fd 2000/01/03 Fontinst v1.801 font definitions for OML/ztmcm.
+)
+LaTeX Font Info:    Trying to load font information for OMS+ztmcm on input line
+ 162.
+
+(/usr/share/texlive/texmf-dist/tex/latex/psnfss/omsztmcm.fd
+File: omsztmcm.fd 2000/01/03 Fontinst v1.801 font definitions for OMS/ztmcm.
+)
+LaTeX Font Info:    Trying to load font information for OMX+ztmcm on input line
+ 162.
+
+(/usr/share/texlive/texmf-dist/tex/latex/psnfss/omxztmcm.fd
+File: omxztmcm.fd 2000/01/03 Fontinst v1.801 font definitions for OMX/ztmcm.
+)
+LaTeX Font Info:    Trying to load font information for OT1+ptm on input line 1
+62.
+
+(/usr/share/texlive/texmf-dist/tex/latex/psnfss/ot1ptm.fd
+File: ot1ptm.fd 2001/06/04 font definitions for OT1/ptm.
+)
+LaTeX Font Info:    Font shape `OT1/ptm/bx/n' in size <12> not available
+(Font)              Font shape `OT1/ptm/b/n' tried instead on input line 162.
+LaTeX Font Info:    Font shape `OT1/ptm/bx/n' in size <9> not available
+(Font)              Font shape `OT1/ptm/b/n' tried instead on input line 162.
+LaTeX Font Info:    Font shape `OT1/ptm/bx/n' in size <7> not available
+(Font)              Font shape `OT1/ptm/b/n' tried instead on input line 162.
+ [1
 
 {/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map}{/usr/share/texlive/texmf-di
 st/fonts/enc/dvips/vntex/t5.enc} <./Image/911px-LOGO_DHXD.png>]
 File: Image/911px-LOGO_DHXD.png Graphic file (type png)
 <use Image/911px-LOGO_DHXD.png>
-Package pdftex.def Info: Image/911px-LOGO_DHXD.png  used on input line 184.
+Package pdftex.def Info: Image/911px-LOGO_DHXD.png  used on input line 187.
 (pdftex.def)             Requested size: 71.13274pt x 71.13095pt.
-LaTeX Font Info:    Calculating math sizes for size <14> on input line 201.
+LaTeX Font Info:    Calculating math sizes for size <14> on input line 204.
+LaTeX Font Info:    Font shape `OT1/ptm/bx/n' in size <14> not available
+(Font)              Font shape `OT1/ptm/b/n' tried instead on input line 204.
+LaTeX Font Info:    Font shape `OT1/ptm/bx/n' in size <10.36008> not available
+(Font)              Font shape `OT1/ptm/b/n' tried instead on input line 204.
+LaTeX Font Info:    Font shape `OT1/ptm/bx/n' in size <8.40009> not available
+(Font)              Font shape `OT1/ptm/b/n' tried instead on input line 204.
 
 pdfTeX warning (ext4): destination with the same identifier (name{page.1}) has 
 been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.213 \end{titlepage}
+l.216 \end{titlepage}
                       [1]
-Overfull \hbox (24.61902pt too wide) in paragraph at lines 241--247
+Overfull \hbox (24.61902pt too wide) in paragraph at lines 244--250
 [] 
  []
 
@@ -1208,1209 +1272,521 @@ pdfTeX warning (ext4): destination with the same identifier (name{page.1}) has
 been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.251 \newpage
+l.254 \newpage
                [1]
-LaTeX Font Info:    Calculating math sizes for size <10.5> on input line 280.
+LaTeX Font Info:    Calculating math sizes for size <10.5> on input line 283.
+LaTeX Font Info:    Font shape `OT1/ptm/bx/n' in size <10.5> not available
+(Font)              Font shape `OT1/ptm/b/n' tried instead on input line 283.
+LaTeX Font Info:    Font shape `OT1/ptm/bx/n' in size <7.77005> not available
+(Font)              Font shape `OT1/ptm/b/n' tried instead on input line 283.
+LaTeX Font Info:    Font shape `OT1/ptm/bx/n' in size <6.30006> not available
+(Font)              Font shape `OT1/ptm/b/n' tried instead on input line 283.
 
-
-LaTeX Font Warning: Font shape `OT1/cmr/m/n' in size <10.5> not available
-(Font)              size <10.95> substituted on input line 280.
-
-
-LaTeX Font Warning: Font shape `OML/cmm/m/it' in size <10.5> not available
-(Font)              size <10.95> substituted on input line 280.
-
-
-LaTeX Font Warning: Font shape `OMS/cmsy/m/n' in size <10.5> not available
-(Font)              size <10.95> substituted on input line 280.
-
-
-Overfull \hbox (15.8567pt too wide) in paragraph at lines 279--291
+Overfull \hbox (15.8567pt too wide) in paragraph at lines 282--294
 []
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 279--291
+Underfull \hbox (badness 10000) in paragraph at lines 282--294
 
  []
 
 LaTeX Font Info:    Trying to load font information for TS1+ptm on input line 3
-02.
+05.
 (/usr/share/texlive/texmf-dist/tex/latex/psnfss/ts1ptm.fd
 File: ts1ptm.fd 2001/06/04 font definitions for TS1/ptm.
 ) [2{/usr/share/texlive/texmf-dist/fonts/enc/dvips/base/8r.enc}]
-Overfull \hbox (10.16623pt too wide) in paragraph at lines 320--331
+LaTeX Font Info:    Font shape `OT1/ptm/bx/n' in size <10> not available
+(Font)              Font shape `OT1/ptm/b/n' tried instead on input line 323.
+LaTeX Font Info:    Font shape `OT1/ptm/bx/n' in size <7.4> not available
+(Font)              Font shape `OT1/ptm/b/n' tried instead on input line 323.
+LaTeX Font Info:    Font shape `OT1/ptm/bx/n' in size <6> not available
+(Font)              Font shape `OT1/ptm/b/n' tried instead on input line 323.
+
+Overfull \hbox (10.16623pt too wide) in paragraph at lines 323--334
  [] 
  []
 
-LaTeX Font Info:    Calculating math sizes for size <11> on input line 333.
-
-LaTeX Font Warning: Font shape `OT1/cmr/m/n' in size <5.5> not available
-(Font)              size <5> substituted on input line 333.
-
-
-LaTeX Font Warning: Font shape `OML/cmm/m/it' in size <5.5> not available
-(Font)              size <5> substituted on input line 333.
-
-
-LaTeX Font Warning: Font shape `OMS/cmsy/m/n' in size <5.5> not available
-(Font)              size <5> substituted on input line 333.
-
+LaTeX Font Info:    Calculating math sizes for size <11> on input line 336.
+LaTeX Font Info:    Font shape `OT1/ptm/bx/n' in size <11> not available
+(Font)              Font shape `OT1/ptm/b/n' tried instead on input line 336.
+LaTeX Font Info:    Font shape `OT1/ptm/bx/n' in size <8.14006> not available
+(Font)              Font shape `OT1/ptm/b/n' tried instead on input line 336.
+LaTeX Font Info:    Font shape `OT1/ptm/bx/n' in size <6.60007> not available
+(Font)              Font shape `OT1/ptm/b/n' tried instead on input line 336.
 [3] [1]
-Underfull \hbox (badness 10000) in paragraph at lines 399--402
+Underfull \hbox (badness 10000) in paragraph at lines 402--405
 
  []
 
-LaTeX Font Info:    Trying to load font information for T5+pcr on input line 40
-5.
-(/usr/share/texlive/texmf-dist/tex/latex/vntex/t5pcr.fd
-File: t5ucr.fd 2005/08/24 Fontinst v1.929 font definitions for T5/pcr.
-) [2] [3] [4]
-(./bao_cao_Nguyen_Dinh_Song.toc
-LaTeX Font Info:    Trying to load font information for OT1+ptm on input line 1
-.
+[2] [3] [4] (./bao_cao_Nguyen_Dinh_Song.toc [5
 
-(/usr/share/texlive/texmf-dist/tex/latex/psnfss/ot1ptm.fd
-File: ot1ptm.fd 2001/06/04 font definitions for OT1/ptm.
-) [5
-
-] [6] [7])
+] [6])
 \tf@toc=\write5
 \openout5 = `bao_cao_Nguyen_Dinh_Song.toc'.
 
-
-[8] (./bao_cao_Nguyen_Dinh_Song.lof)
+ [7]
+(./bao_cao_Nguyen_Dinh_Song.lof)
 \tf@lof=\write6
 \openout6 = `bao_cao_Nguyen_Dinh_Song.lof'.
 
- [9
+ [8
 
 ] (./bao_cao_Nguyen_Dinh_Song.lot)
 \tf@lot=\write7
 \openout7 = `bao_cao_Nguyen_Dinh_Song.lot'.
 
+ [9
 
-[10
-
-] [11]
+]
+[10]
 Ch\uhorn \ohorn ng 1.
-
-Underfull \hbox (badness 10000) in paragraph at lines 525--529
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 530--533
-
- []
-
 
 pdfTeX warning (ext4): destination with the same identifier (name{page.1}) has 
 been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.554     \item \textbf
-                       {PhÃ¢n tÃ­ch vÃ  thiáº¿t káº¿ há»‡ thá»‘ng:} XÃ¡c Ä‘á...
-[1
+l.545 \begin{itemize}
+                      [1
 
 ]
-Overfull \hbox (7.86069pt too wide) in paragraph at lines 572--573
-[]\T5/ptm/b/n/12 Cæng ngh» ph¡t triºn web: \T5/ptm/m/n/12 Next.js, Spring Boot,
- FastAPI v  PostgreSQL k¸t hñp pgvector. 
- []
-
-
-Overfull \hbox (11.61671pt too wide) in paragraph at lines 573--575
-[]\T5/ptm/b/n/12 Chatbot t÷ v§n s£n ph©m: \T5/ptm/m/n/12 Mæ h¼nh ngæn ngú lîn (
-LLM), Retrieval-Augmented Generation
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 580--582
-
- []
-
-
 pdfTeX warning (ext4): destination with the same identifier (name{page.2}) has 
 been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.582 
-       [2]
-Underfull \hbox (badness 10000) in paragraph at lines 583--586
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 587--590
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 605--608
-
- []
-
-
+l.561     \item T
+                 hiáº¿t káº¿ vÃ  xÃ¢y dá»±ng giao diá»‡n website thÆ°Æ¡ng má...
+[2]
 pdfTeX warning (ext4): destination with the same identifier (name{page.3}) has 
 been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.611 
-       [3] [4]
+l.580     \item C
+                 hÆ°Æ¡ng 3 -- PhÃ¢n tÃ­ch vÃ  thiáº¿t káº¿ há»‡ thá»‘ng: TrÃ...
+[3] [4]
 Ch\uhorn \ohorn ng 2.
-
-Underfull \hbox (badness 10000) in paragraph at lines 625--628
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 632--633
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 634--635
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 639--640
-
- []
-
-
-Overfull \hbox (8.50797pt too wide) in paragraph at lines 643--644
-[]\T5/ptm/b/n/12 Chatbot t÷ v§n s£n ph©m: \T5/ptm/m/n/12 K¸t hñp mæ h¼nh ngæn n
-gú lîn (LLM) vîi Retrieval-Augmented
- []
-
 [5
 
-]
-Underfull \hbox (badness 10000) in paragraph at lines 651--652
+] [6] [7]
+<Image/ch2_vector_pipeline.png, id=613, 859.6845pt x 173.448pt>
+File: Image/ch2_vector_pipeline.png Graphic file (type png)
+<use Image/ch2_vector_pipeline.png>
+Package pdftex.def Info: Image/ch2_vector_pipeline.png  used on input line 659.
 
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 656--658
-
- []
-
-<Image/vector.png, id=778, 1541.76pt x 1027.84pt>
-File: Image/vector.png Graphic file (type png)
-<use Image/vector.png>
-Package pdftex.def Info: Image/vector.png  used on input line 662.
-(pdftex.def)             Requested size: 386.96027pt x 257.96312pt.
-[6]
-Underfull \hbox (badness 10000) in paragraph at lines 668--669
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 673--674
-
- []
-
-[7 <./Image/vector.png (PNG copy)>]
-Underfull \hbox (badness 10000) in paragraph at lines 680--682
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 687--689
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 694--696
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 713--714
-
- []
-
-[8]
-<Image/hnsw.png, id=803, 1219.55624pt x 1299.85625pt>
+(pdftex.def)             Requested size: 455.24411pt x 91.85023pt.
+<Image/ch2_cosine_similarity.png, id=614, 660.285pt x 281.853pt>
+File: Image/ch2_cosine_similarity.png Graphic file (type png)
+<use Image/ch2_cosine_similarity.png>
+Package pdftex.def Info: Image/ch2_cosine_similarity.png  used on input line 67
+8.
+(pdftex.def)             Requested size: 418.82375pt x 178.78113pt.
+ [8 <./Image/ch2_vector_pipeline.png>] [9 <./Image/ch2_cosine_similarity.png>]
+<Image/hnsw.png, id=629, 1219.55624pt x 1299.85625pt>
 File: Image/hnsw.png Graphic file (type png)
 <use Image/hnsw.png>
-Package pdftex.def Info: Image/hnsw.png  used on input line 725.
-(pdftex.def)             Requested size: 432.48051pt x 460.94643pt.
-
-Underfull \hbox (badness 10000) in paragraph at lines 720--728
-
+Package pdftex.def Info: Image/hnsw.png  used on input line 700.
+(pdftex.def)             Requested size: 409.71692pt x 436.68922pt.
+ [10 <./Image/hnsw.png (PNG copy)>] [11] [12]
+<Image/ch2_temporal_decay.png, id=651, 606.7395pt x 281.853pt>
+File: Image/ch2_temporal_decay.png Graphic file (type png)
+<use Image/ch2_temporal_decay.png>
+Package pdftex.def Info: Image/ch2_temporal_decay.png  used on input line 768.
+(pdftex.def)             Requested size: 400.61703pt x 186.10527pt.
+ [13] [14 <./Image/ch2_temporal_decay.png>]
+<Image/ch2_profile_pipeline.png, id=665, 859.6845pt x 173.448pt>
+File: Image/ch2_profile_pipeline.png Graphic file (type png)
+<use Image/ch2_profile_pipeline.png>
+Package pdftex.def Info: Image/ch2_profile_pipeline.png  used on input line 826
+.
+(pdftex.def)             Requested size: 455.24411pt x 91.85023pt.
+ [15 <./Image/ch2_profile_pipeline.png>] [16] [17] [18]
+[19]
+Underfull \hbox (badness 1412) in paragraph at lines 1004--1005
+[]\T5/ptm/m/n/12 Vîi $\OML/ztmcm/m/it/12 C[]$\T5/ptm/m/n/12 : $\OML/ztmcm/m/it/
+12 S[] \OT1/ztmcm/m/n/12 = 1[]00$\T5/ptm/m/n/12 , $\OML/ztmcm/m/it/12 S[] \OT1/
+ztmcm/m/n/12 = 1[]0000$\T5/ptm/m/n/12 . Tªp tø khâa cõa $\OML/ztmcm/m/it/12 C[]
+$ \T5/ptm/m/n/12 l  $\OML/ztmcm/m/it/12 T\OT1/ztmcm/m/n/12 (\OML/ztmcm/m/it/12 
+C[]\OT1/ztmcm/m/n/12 ) =
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 720--728
-
- []
-
-[9]
-Underfull \hbox (badness 10000) in paragraph at lines 738--740
-
- []
-
-[10 <./Image/hnsw.png (PNG copy)>]
-Underfull \hbox (badness 10000) in paragraph at lines 745--747
-
+Underfull \hbox (badness 10000) in paragraph at lines 1004--1005
+\OMS/ztmcm/m/n/12 f[]\OML/ztmcm/m/it/12 ;  []\OMS/ztmcm/m/n/12 g$\T5/ptm/m/n/12
+ , ph²p giao $\OML/ztmcm/m/it/12 T\OT1/ztmcm/m/n/12 (\OML/ztmcm/m/it/12 C[]\OT1
+/ztmcm/m/n/12 ) \OMS/ztmcm/m/n/12 \ \OML/ztmcm/m/it/12 U[] \OT1/ztmcm/m/n/12 =
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 749--751
-
+Underfull \hbox (badness 1810) in paragraph at lines 1004--1005
+\OMS/ztmcm/m/n/12 f[]\OML/ztmcm/m/it/12 ;  []\OMS/ztmcm/m/n/12 g$ \T5/ptm/m/n/1
+2 cho $[]\OT1/ztmcm/m/n/12 (\OML/ztmcm/m/it/12 C[]; U[]\OT1/ztmcm/m/n/12 ) = []
+$\T5/ptm/m/n/12 , suy ra
  []
 
-[11]
-Underfull \hbox (badness 10000) in paragraph at lines 773--775
-
+[20]
+Underfull \hbox (badness 2932) in paragraph at lines 1007--1010
+[]\T5/ptm/m/n/12 T½nh ^^_iºm têng hñp Hybrid Ranking: $\OML/ztmcm/m/it/12 S[]\O
+T1/ztmcm/m/n/12 (\OML/ztmcm/m/it/12 C[]\OT1/ztmcm/m/n/12 ) = 0[]50(0[]9990) + 0
+[]25(1[]00) +
  []
 
-[12] [13] [14] [15]
-Overfull \hbox (1.42325pt too wide) in paragraph at lines 875--876
-\T5/ptm/m/n/12 (\T5/pcr/m/n/12 VIEW\T5/ptm/m/n/12 , trång sè cì sð $\OML/cmm/m/
-it/12 w[] \OT1/cmr/m/n/12 = 1[]0$\T5/ptm/m/n/12 ), sau ^^_â b§m \T5/ptm/m/it/12
- Th¶m v o giä h ng \T5/ptm/m/n/12 (\T5/pcr/m/n/12 ADD_TO_CART\T5/ptm/m/n/12 ,
+
+Underfull \hbox (badness 4634) in paragraph at lines 1007--1010
+\OT1/ztmcm/m/n/12 0[]15(1[]0000) + 0[]10(0[]7833) = []$\T5/ptm/m/n/12 ; $\OML/z
+tmcm/m/it/12 S[]\OT1/ztmcm/m/n/12 (\OML/ztmcm/m/it/12 C[]\OT1/ztmcm/m/n/12 ) = 
+0[]50(0[]5379) + 0[]25(1[]00) +
  []
 
-[16]
+[21]
 Ch\uhorn \ohorn ng 3.
+<Image/Kien_truc_tong_the_TechWiseAI.drawio.png, id=729, 1763.58875pt x 796.977
+5pt>
+File: Image/Kien_truc_tong_the_TechWiseAI.drawio.png Graphic file (type png)
+<use Image/Kien_truc_tong_the_TechWiseAI.drawio.png>
+Package pdftex.def Info: Image/Kien_truc_tong_the_TechWiseAI.drawio.png  used o
+n input line 1044.
+(pdftex.def)             Requested size: 523.52794pt x 236.57779pt.
+[22
 
-Underfull \hbox (badness 10000) in paragraph at lines 891--894
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 891--894
-
- []
-
-[17
-
-] [18]
-Underfull \hbox (badness 10000) in paragraph at lines 933--935
-
- []
-
-<Image/FDD_Tong_quan.drawio.png, id=872, 1626.075pt x 551.05875pt>
+]
+<Image/FDD_Tong_quan.drawio.png, id=738, 1626.075pt x 551.05875pt>
 File: Image/FDD_Tong_quan.drawio.png Graphic file (type png)
 <use Image/FDD_Tong_quan.drawio.png>
-Package pdftex.def Info: Image/FDD_Tong_quan.drawio.png  used on input line 948
-.
-(pdftex.def)             Requested size: 455.22346pt x 199.17139pt.
-[19]
-Underfull \hbox (badness 10000) in paragraph at lines 954--956
-
- []
-
-[20 <./Image/FDD_Tong_quan.drawio.png>]
-Underfull \hbox (badness 10000) in paragraph at lines 964--966
-
- []
-
-<Image/UC-00_Use_Case_Tong_Quat_Chinh_Sua.drawio.png, id=882, 1205.50375pt x 94
+Package pdftex.def Info: Image/FDD_Tong_quan.drawio.png  used on input line 105
+3.
+(pdftex.def)             Requested size: 523.52794pt x 177.41867pt.
+<Image/UC-00_Use_Case_Tong_Quat_Chinh_Sua.drawio.png, id=739, 1205.50375pt x 94
 2.52126pt>
 File: Image/UC-00_Use_Case_Tong_Quat_Chinh_Sua.drawio.png Graphic file (type pn
 g)
 <use Image/UC-00_Use_Case_Tong_Quat_Chinh_Sua.drawio.png>
 Package pdftex.def Info: Image/UC-00_Use_Case_Tong_Quat_Chinh_Sua.drawio.png  u
-sed on input line 969.
-(pdftex.def)             Requested size: 455.24411pt x 355.91826pt.
-
-Underfull \hbox (badness 10000) in paragraph at lines 975--977
-
- []
-
-[21 <./Image/UC-00_Use_Case_Tong_Quat_Chinh_Sua.drawio.png>]
-<Image/UC-01_Xac_thuc_Tai_khoan.drawio.png, id=889, 903.375pt x 494.84875pt>
-File: Image/UC-01_Xac_thuc_Tai_khoan.drawio.png Graphic file (type png)
-<use Image/UC-01_Xac_thuc_Tai_khoan.drawio.png>
-Package pdftex.def Info: Image/UC-01_Xac_thuc_Tai_khoan.drawio.png  used on inp
-ut line 988.
-(pdftex.def)             Requested size: 455.24411pt x 249.37943pt.
-
-Underfull \hbox (badness 10000) in paragraph at lines 994--996
-
- []
-
-[22 <./Image/UC-01_Xac_thuc_Tai_khoan.drawio.png>]
-<Image/UC-02_Duyet_Kham_pha_SP.drawio.png, id=895, 762.85pt x 579.16376pt>
-File: Image/UC-02_Duyet_Kham_pha_SP.drawio.png Graphic file (type png)
-<use Image/UC-02_Duyet_Kham_pha_SP.drawio.png>
-Package pdftex.def Info: Image/UC-02_Duyet_Kham_pha_SP.drawio.png  used on inpu
-t line 1009.
-(pdftex.def)             Requested size: 455.24411pt x 345.62743pt.
-
-Underfull \hbox (badness 10000) in paragraph at lines 1015--1016
-
- []
-
-[23 <./Image/UC-02_Duyet_Kham_pha_SP.drawio.png>]
-<Image/UC-03_Dich_vu_AI.drawio.png, id=901, 903.375pt x 494.84875pt>
-File: Image/UC-03_Dich_vu_AI.drawio.png Graphic file (type png)
-<use Image/UC-03_Dich_vu_AI.drawio.png>
-Package pdftex.def Info: Image/UC-03_Dich_vu_AI.drawio.png  used on input line 
-1038.
-(pdftex.def)             Requested size: 455.24411pt x 249.37943pt.
- [24]
-Underfull \hbox (badness 10000) in paragraph at lines 1044--1045
-
- []
-
-[25 <./Image/UC-03_Dich_vu_AI.drawio.png>]
-<Image/UC-04_Tuong_tac_So_sanh.drawio.png, id=911, 903.375pt x 494.84875pt>
-File: Image/UC-04_Tuong_tac_So_sanh.drawio.png Graphic file (type png)
-<use Image/UC-04_Tuong_tac_So_sanh.drawio.png>
-Package pdftex.def Info: Image/UC-04_Tuong_tac_So_sanh.drawio.png  used on inpu
-t line 1067.
-(pdftex.def)             Requested size: 455.24411pt x 249.37943pt.
-
-Underfull \hbox (badness 10000) in paragraph at lines 1073--1074
-
- []
-
-[26 <./Image/UC-04_Tuong_tac_So_sanh.drawio.png>]
-<Image/UC-05_Gio_hang_Thanh_toan.drawio.png, id=917, 903.375pt x 494.84875pt>
-File: Image/UC-05_Gio_hang_Thanh_toan.drawio.png Graphic file (type png)
-<use Image/UC-05_Gio_hang_Thanh_toan.drawio.png>
-Package pdftex.def Info: Image/UC-05_Gio_hang_Thanh_toan.drawio.png  used on in
-put line 1095.
-(pdftex.def)             Requested size: 455.24411pt x 249.37943pt.
-
-Underfull \hbox (badness 10000) in paragraph at lines 1101--1102
-
- []
-
-[27 <./Image/UC-05_Gio_hang_Thanh_toan.drawio.png>]
-<Image/UC-06_Tin_tuc_Bai_viet.drawio.png, id=925, 762.85pt x 378.41376pt>
-File: Image/UC-06_Tin_tuc_Bai_viet.drawio.png Graphic file (type png)
-<use Image/UC-06_Tin_tuc_Bai_viet.drawio.png>
-Package pdftex.def Info: Image/UC-06_Tin_tuc_Bai_viet.drawio.png  used on input
- line 1114.
-(pdftex.def)             Requested size: 455.24411pt x 225.82588pt.
-
-Underfull \hbox (badness 10000) in paragraph at lines 1120--1121
-
- []
-
-[28 <./Image/UC-06_Tin_tuc_Bai_viet.drawio.png>]
-<Image/UC-07_Quan_tri_Admin.drawio.png, id=931, 904.37875pt x 832.10875pt>
-File: Image/UC-07_Quan_tri_Admin.drawio.png Graphic file (type png)
-<use Image/UC-07_Quan_tri_Admin.drawio.png>
-Package pdftex.def Info: Image/UC-07_Quan_tri_Admin.drawio.png  used on input l
-ine 1146.
-(pdftex.def)             Requested size: 455.24411pt x 418.85938pt.
- [29]
-Underfull \hbox (badness 10000) in paragraph at lines 1152--1169
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1152--1169
-
- []
-
-[30 <./Image/UC-07_Quan_tri_Admin.drawio.png>]
-<Image/Kien_truc_tong_the_TechWiseAI.drawio.png, id=941, 1763.58875pt x 796.977
-5pt>
-File: Image/Kien_truc_tong_the_TechWiseAI.drawio.png Graphic file (type png)
-<use Image/Kien_truc_tong_the_TechWiseAI.drawio.png>
-Package pdftex.def Info: Image/Kien_truc_tong_the_TechWiseAI.drawio.png  used o
-n input line 1200.
-(pdftex.def)             Requested size: 455.24411pt x 205.72563pt.
-
-Underfull \hbox (badness 10000) in paragraph at lines 1171--1203
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1171--1203
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1171--1203
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1171--1203
-
- []
-
-[31]
-Underfull \hbox (badness 10000) in paragraph at lines 1204--1210
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1204--1210
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1212--1241
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1212--1241
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1212--1241
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1212--1241
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1212--1241
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1212--1241
-
- []
-
-[32 <./Image/Kien_truc_tong_the_TechWiseAI.drawio.png>]
-Underfull \hbox (badness 10000) in paragraph at lines 1243--1256
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1243--1256
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1258--1278
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1258--1278
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1258--1278
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1258--1278
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1258--1278
-
- []
-
-[33]
-Underfull \hbox (badness 10000) in paragraph at lines 1280--1298
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1280--1298
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1280--1298
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1300--1317
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1300--1317
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1300--1317
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1319--1330
-
- []
-
-[34]
-Underfull \hbox (badness 10000) in paragraph at lines 1332--1358
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1332--1358
-
- []
-
-
-Overfull \hbox (3.02385pt too wide) in paragraph at lines 1332--1358
-\T5/ptm/m/n/12 Mæ h¼nh BAAI/bge-m3 ^^_÷ñc sû döng ^^_º biºu di¹n nëi dung v«n b
-£n d÷îi d¤ng vector embedding.
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1332--1358
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1332--1358
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1332--1358
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1360--1375
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1360--1375
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1360--1375
-
- []
-
-[35]
-Underfull \hbox (badness 10000) in paragraph at lines 1377--1395
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1377--1395
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1377--1395
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1377--1395
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1397--1435
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1397--1435
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1397--1435
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1397--1435
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1397--1435
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1397--1435
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1397--1435
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1397--1435
-
- []
-
-[36]
-Underfull \hbox (badness 10000) in paragraph at lines 1437--1445
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1447--1462
-
- []
-
-
-Overfull \hbox (5.22057pt too wide) in paragraph at lines 1447--1462
-\T5/ptm/m/n/12 Trong c¡c nghi»p vö li¶n quan ^^_¸n h¼nh £nh s£n ph©m, backend t
-hüc hi»n phèi hñp vîi Cloudinary
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1447--1462
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1447--1462
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1464--1481
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1464--1481
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1464--1481
-
- []
-
-[37]
-Underfull \hbox (badness 10000) in paragraph at lines 1483--1547
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1483--1547
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1483--1547
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1483--1547
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1483--1547
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1483--1547
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1483--1547
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1483--1547
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1483--1547
-
- []
-
-[38]
-Underfull \hbox (badness 10000) in paragraph at lines 1550--1552
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1554--1556
-
- []
-
-<Image/ERD_TechwiseAI.drawio.png, id=976, 2364.835pt x 1793.70125pt>
+sed on input line 1060.
+(pdftex.def)             Requested size: 523.52794pt x 409.3175pt.
+ [23 <./Image/Kien_truc_tong_the_TechWiseAI.drawio.png> <./Image/FDD_Tong_quan.
+drawio.png>]
+<Image/ERD_TechwiseAI.drawio.png, id=747, 2364.835pt x 1793.70125pt>
 File: Image/ERD_TechwiseAI.drawio.png Graphic file (type png)
 <use Image/ERD_TechwiseAI.drawio.png>
-Package pdftex.def Info: Image/ERD_TechwiseAI.drawio.png  used on input line 15
-75.
-(pdftex.def)             Requested size: 455.24118pt x 345.29541pt.
+Package pdftex.def Info: Image/ERD_TechwiseAI.drawio.png  used on input line 10
+67.
+(pdftex.def)             Requested size: 523.52794pt x 397.07877pt.
+ [24 <./Image/UC-00_Use_Case_Tong_Quat_Chinh_Sua.drawio.png>]
+[25 <./Image/ERD_TechwiseAI.drawio.png>]
+<Image/frontend_architecture.png, id=759, 2491.3075pt x 1354.05875pt>
+File: Image/frontend_architecture.png Graphic file (type png)
+<use Image/frontend_architecture.png>
+Package pdftex.def Info: Image/frontend_architecture.png  used on input line 10
+88.
+(pdftex.def)             Requested size: 509.87117pt x 277.10863pt.
+ [26 <./Image/frontend_architecture.png (PNG copy)>] [27] [28]
+<Image/rec_fdd.png, id=776, 2328.7pt x 1124.2pt>
+File: Image/rec_fdd.png Graphic file (type png)
+<use Image/rec_fdd.png>
+Package pdftex.def Info: Image/rec_fdd.png  used on input line 1134.
+(pdftex.def)             Requested size: 509.87117pt x 246.14114pt.
+<Image/rec_usecase_v4.png, id=777, 2391.93625pt x 1307.88625pt>
+File: Image/rec_usecase_v4.png Graphic file (type png)
+<use Image/rec_usecase_v4.png>
+Package pdftex.def Info: Image/rec_usecase_v4.png  used on input line 1141.
+(pdftex.def)             Requested size: 509.87117pt x 278.7753pt.
+ [29 <./Image/rec_fdd.png (PNG copy)>]
+<Image/rec_architecture_v4.png, id=786, 1903.11pt x 1489.565pt>
+File: Image/rec_architecture_v4.png Graphic file (type png)
+<use Image/rec_architecture_v4.png>
+Package pdftex.def Info: Image/rec_architecture_v4.png  used on input line 1155
+.
+(pdftex.def)             Requested size: 509.87117pt x 399.07407pt.
+ [30 <./Image/rec_usecase_v4.png (PNG copy)>]
+<Image/rec_activity_v4.png, id=791, 2571.6075pt x 1875.005pt>
+File: Image/rec_activity_v4.png Graphic file (type png)
+<use Image/rec_activity_v4.png>
+Package pdftex.def Info: Image/rec_activity_v4.png  used on input line 1162.
+(pdftex.def)             Requested size: 509.87117pt x 371.73279pt.
+ [31 <./Image/rec_architecture_v4.png (PNG copy)>]
+<Image/rec_sequence_v4.png, id=796, 2330.7075pt x 1813.77625pt>
+File: Image/rec_sequence_v4.png Graphic file (type png)
+<use Image/rec_sequence_v4.png>
+Package pdftex.def Info: Image/rec_sequence_v4.png  used on input line 1169.
+(pdftex.def)             Requested size: 509.87117pt x 396.76259pt.
 
-Underfull \hbox (badness 10000) in paragraph at lines 1566--1578
+[32 <./Image/rec_activity_v4.png (PNG copy)>]
+<Image/rec_dfd.png, id=801, 2368.85pt x 1244.65pt>
+File: Image/rec_dfd.png Graphic file (type png)
+<use Image/rec_dfd.png>
+Package pdftex.def Info: Image/rec_dfd.png  used on input line 1176.
+(pdftex.def)             Requested size: 509.87117pt x 267.89839pt.
+ [33 <./Image/rec_sequence_v4.png (PNG copy)>]
+Underfull \hbox (badness 1102) in paragraph at lines 1190--1191
+\T5/ptm/m/n/12 Sì ^^_ç ERD ri¶ng cõa module Recommendation (H¼nh []3.12[]) gçm 
+7 thüc thº cèt lãi:
+ []
 
+[34 <./Image/rec_dfd.png (PNG copy)>]
+<Image/rec_erd.png, id=815, 2449.15pt x 1365.1pt>
+File: Image/rec_erd.png Graphic file (type png)
+<use Image/rec_erd.png>
+Package pdftex.def Info: Image/rec_erd.png  used on input line 1194.
+(pdftex.def)             Requested size: 509.87117pt x 284.1799pt.
+ [35 <./Image/rec_erd.png (PNG copy)>]
+Underfull \hbox (badness 10000) in paragraph at lines 1204--1205
+[]\T5/ptm/m/n/12 idx_user_profile_vector tr¶n b£ng user_recommendation_profiles
+(profile_vector)
+ []
+
+LaTeX Font Info:    Font shape `OT1/ptm/bx/n' in size <5> not available
+(Font)              Font shape `OT1/ptm/b/n' tried instead on input line 1221.
+[36] [37]
+Ch\uhorn \ohorn ng 4.
+
+Underfull \hbox (badness 5622) in paragraph at lines 1249--1250
+\T5/ptm/m/n/12 Qua ^^_èi chi¸u c¡c t»p c§u h¼nh thüc t¸ (pom.xml, package.json,
+ compose.yaml,
+ []
+
+[38
+
+]
+<Image/danhnhap_clean.png, id=833, 1936.23375pt x 923.45pt>
+File: Image/danhnhap_clean.png Graphic file (type png)
+<use Image/danhnhap_clean.png>
+Package pdftex.def Info: Image/danhnhap_clean.png  used on input line 1287.
+(pdftex.def)             Requested size: 409.71692pt x 195.39565pt.
+<Image/danhsach_clean.png, id=834, 1932.21875pt x 922.44624pt>
+File: Image/danhsach_clean.png Graphic file (type png)
+<use Image/danhsach_clean.png>
+Package pdftex.def Info: Image/danhsach_clean.png  used on input line 1294.
+(pdftex.def)             Requested size: 409.71692pt x 195.59145pt.
+ [39 <./Image/danhnhap_clean.png>]
+<Image/chitiet_clean.png, id=840, 1932.21875pt x 922.44624pt>
+File: Image/chitiet_clean.png Graphic file (type png)
+<use Image/chitiet_clean.png>
+Package pdftex.def Info: Image/chitiet_clean.png  used on input line 1301.
+(pdftex.def)             Requested size: 409.71692pt x 195.59145pt.
+<Image/giohang_clean.png, id=841, 1932.21875pt x 922.44624pt>
+File: Image/giohang_clean.png Graphic file (type png)
+<use Image/giohang_clean.png>
+Package pdftex.def Info: Image/giohang_clean.png  used on input line 1308.
+(pdftex.def)             Requested size: 409.71692pt x 195.59145pt.
+ [40 <./Image/danhsach_clean.png> <./Image/chitiet_clean.png>]
+<Image/danhgia_clean.png, id=849, 1932.21875pt x 922.44624pt>
+File: Image/danhgia_clean.png Graphic file (type png)
+<use Image/danhgia_clean.png>
+Package pdftex.def Info: Image/danhgia_clean.png  used on input line 1315.
+(pdftex.def)             Requested size: 409.71692pt x 195.59145pt.
+<Image/blog_clean.png, id=850, 1932.21875pt x 922.44624pt>
+File: Image/blog_clean.png Graphic file (type png)
+<use Image/blog_clean.png>
+Package pdftex.def Info: Image/blog_clean.png  used on input line 1322.
+(pdftex.def)             Requested size: 409.71692pt x 195.59145pt.
+ [41 <./Image/giohang_clean.png> <./Image/danhgia_clean.png>]
+<Image/quanly_clean.png, id=857, 1932.21875pt x 922.44624pt>
+File: Image/quanly_clean.png Graphic file (type png)
+<use Image/quanly_clean.png>
+Package pdftex.def Info: Image/quanly_clean.png  used on input line 1329.
+(pdftex.def)             Requested size: 409.71692pt x 195.59145pt.
+ [42 <./Image/blog_clean.png> <./Image/quanly_clean.png>] [43]
+Underfull \hbox (badness 1762) in paragraph at lines 1380--1382
+\T5/ptm/m/n/12 VN^^^. Khi ch¤y EXPLAIN ANALYZE tr¶n c¥u truy v§n Cosine (ORDER 
+BY
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1566--1578
-
- []
-
-
-Overfull \hbox (45.58844pt too wide) in paragraph at lines 1566--1578
-\T5/ptm/m/n/12 thèng sû döng c¡c b£ng trung gian nh÷ \T5/pcr/m/n/12 user_roles\
-T5/ptm/m/n/12 , \T5/pcr/m/n/12 favorites \T5/ptm/m/n/12 v  \T5/pcr/m/n/12 blog_
-category_mappings\T5/ptm/m/n/12 . 
- []
-
-[39]
-Overfull \hbox (5.42516pt too wide) in paragraph at lines 1582--1586
-\T5/ptm/m/n/12 Nhâm n y bao gçm c¡c b£ng \T5/pcr/m/n/12 users\T5/ptm/m/n/12 , \
-T5/pcr/m/n/12 roles\T5/ptm/m/n/12 , \T5/pcr/m/n/12 user_roles \T5/ptm/m/n/12 v 
- \T5/pcr/m/n/12 password_reset_tokens\T5/ptm/m/n/12 . 
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1582--1586
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1582--1586
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1582--1586
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1588--1593
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1588--1593
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1588--1593
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1588--1593
-
- []
-
-[40 <./Image/ERD_TechwiseAI.drawio.png>]
-Underfull \hbox (badness 10000) in paragraph at lines 1595--1598
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1595--1598
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1595--1598
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1595--1598
-
- []
-
-
-Overfull \hbox (33.96117pt too wide) in paragraph at lines 1600--1605
-\T5/ptm/m/n/12 Nhâm n y bao gçm c¡c b£ng \T5/pcr/m/n/12 orders\T5/ptm/m/n/12 , 
-\T5/pcr/m/n/12 order_items\T5/ptm/m/n/12 , \T5/pcr/m/n/12 payments \T5/ptm/m/n/
-12 v  \T5/pcr/m/n/12 order_status_history\T5/ptm/m/n/12 . 
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1600--1605
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1600--1605
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1600--1605
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1600--1605
-
- []
-
-[41]
-Underfull \hbox (badness 10000) in paragraph at lines 1607--1611
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1607--1611
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1607--1611
-
- []
-
-
-Overfull \hbox (99.87717pt too wide) in paragraph at lines 1613--1616
-\T5/ptm/m/n/12 Nhâm n y bao gçm c¡c b£ng \T5/pcr/m/n/12 blog_authors\T5/ptm/m/n
-/12 , \T5/pcr/m/n/12 blogs\T5/ptm/m/n/12 , \T5/pcr/m/n/12 blog_categories \T5/p
-tm/m/n/12 v  \T5/pcr/m/n/12 blog_category_mappings\T5/ptm/m/n/12 . 
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1613--1616
-
- []
-
-
-Overfull \hbox (28.38556pt too wide) in paragraph at lines 1613--1616
-\T5/ptm/m/n/12 B£ng \T5/pcr/m/n/12 blogs \T5/ptm/m/n/12 l÷u trú nëi dung b i vi
-¸t, ti¶u ^^_·, h¼nh £nh v  tr¤ng th¡i xu§t b£n. B£ng \T5/pcr/m/n/12 blog_author
-s
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1613--1616
-
- []
-
-
-Overfull \hbox (82.45178pt too wide) in paragraph at lines 1613--1616
-\T5/ptm/m/n/12 Quan h» nhi·u -- nhi·u giúa b i vi¸t v  danh möc ^^_÷ñc biºu di¹
-n thæng qua b£ng \T5/pcr/m/n/12 blog_category_mappings\T5/ptm/m/n/12 . 
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1626--1629
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1626--1629
-
- []
-
-[42]
-Underfull \hbox (badness 10000) in paragraph at lines 1631--1636
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1631--1636
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1631--1636
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1631--1636
-
- []
-
-
-Overfull \hbox (12.94719pt too wide) in paragraph at lines 1640--1641
-\T5/pcr/m/n/12 session_id \T5/ptm/m/n/12 (^^_ành danh phi¶n kh¡ch v¢ng lai), \T
-5/pcr/m/n/12 product_id \T5/ptm/m/n/12 (li¶n k¸t b£ng \T5/pcr/m/n/12 products\T
-5/ptm/m/n/12 ),
- []
-
-
-Overfull \hbox (23.15845pt too wide) in paragraph at lines 1640--1641
-\T5/ptm/m/n/12 B£ng ^^_÷ñc thi¸t lªp c¡c ch¿ möc tèi ÷u gçm \T5/pcr/m/n/12 idx_
-user_interactions_session_time
- []
-
-
-Overfull \hbox (24.50314pt too wide) in paragraph at lines 1641--1642
-\T5/pcr/m/n/12 session_id\T5/ptm/m/n/12 , vector sð th½ch \T5/pcr/m/n/12 profil
-e_vector \T5/ptm/m/n/12 câ k½ch th÷îc 384 chi·u (\T5/pcr/m/n/12 vector(384)\T5/
-ptm/m/n/12 )
- []
-
-
-Overfull \hbox (60.22646pt too wide) in paragraph at lines 1641--1642
-\T5/ptm/m/n/12 ^^_÷ñc ^^_¡nh ch¿ möc HNSW (\T5/pcr/m/n/12 vector_cosine_ops\T5/
-ptm/m/n/12 ), danh möc ÷a th½ch \T5/pcr/m/n/12 favorite_categories
- []
-
-
-Overfull \hbox (25.64311pt too wide) in paragraph at lines 1641--1642
-\T5/ptm/m/n/12 (kiºu \T5/pcr/m/n/12 JSONB\T5/ptm/m/n/12 ), kho£ng gi¡ quan t¥m 
-\T5/pcr/m/n/12 preferred_price_min\T5/ptm/m/n/12 , \T5/pcr/m/n/12 preferred_pri
-ce_max\T5/ptm/m/n/12 ,
- []
-
-[43]
-Underfull \hbox (badness 10000) in paragraph at lines 1646--1651
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1646--1651
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1646--1651
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1646--1651
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1653--1658
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1653--1658
-
+Underfull \hbox (badness 1881) in paragraph at lines 1380--1382
+\T5/ptm/m/n/12 p.embedding <=> query_vec LIMIT 24) vîi ^^_i·u ki»n låc active =
+ true AND
  []
 
 [44]
-<Image/recommendation_usecase_v2.png, id=1003, 2110.88625pt x 1329.96875pt>
-File: Image/recommendation_usecase_v2.png Graphic file (type png)
-<use Image/recommendation_usecase_v2.png>
-Package pdftex.def Info: Image/recommendation_usecase_v2.png  used on input lin
-e 1676.
-(pdftex.def)             Requested size: 455.24411pt x 286.81033pt.
- [45]
-<Image/recommendation_activity.png, id=1009, 2579.6375pt x 1883.035pt>
-File: Image/recommendation_activity.png Graphic file (type png)
-<use Image/recommendation_activity.png>
-Package pdftex.def Info: Image/recommendation_activity.png  used on input line 
-1690.
-(pdftex.def)             Requested size: 455.24411pt x 332.2944pt.
- [46 <./Image/recommendation_usecase_v2.png (PNG copy)>]
-Overfull \hbox (5.89587pt too wide) in paragraph at lines 1699--1700
-\T5/pcr/m/n/12 Start Rule ($\OML/cmm/m/it/12 N \OT1/cmr/m/n/12 = 0$\T5/pcr/m/n/
-12 ) \T5/ptm/m/n/12 v  \T5/pcr/m/n/12 Personalized Scorer ($\OML/cmm/m/it/12 N 
-> \OT1/cmr/m/n/12 0$\T5/pcr/m/n/12 : AI 50% + Danh
- []
-
-
-Overfull \hbox (111.63513pt too wide) in paragraph at lines 1701--1702
-[]\T5/ptm/b/n/12 T¦ng l÷u trú (PostgreSQL + pgvector & Redis Cache): \T5/ptm/m/
-n/12 PostgreSQL l÷u trú \T5/pcr/m/n/12 user_interaction_events\T5/ptm/m/n/12 ,
- []
-
-[47 <./Image/recommendation_activity.png (PNG copy)>]
-<Image/recommendation_architecture_v2.png, id=1019, 1870.99pt x 1497.595pt>
-File: Image/recommendation_architecture_v2.png Graphic file (type png)
-<use Image/recommendation_architecture_v2.png>
-Package pdftex.def Info: Image/recommendation_architecture_v2.png  used on inpu
-t line 1706.
-(pdftex.def)             Requested size: 455.24411pt x 364.3889pt.
- [48 <./Image/recommendation_architecture_v2.png (PNG copy)>]
-<Image/recommendation_sequence_v2.png, id=1024, 2338.7375pt x 1773.62625pt>
-File: Image/recommendation_sequence_v2.png Graphic file (type png)
-<use Image/recommendation_sequence_v2.png>
-Package pdftex.def Info: Image/recommendation_sequence_v2.png  used on input li
-ne 1720.
-(pdftex.def)             Requested size: 455.24411pt x 345.21974pt.
- [49 <./Image/recommendation_sequence_v2.png (PNG copy)>]
-Ch\uhorn \ohorn ng 4.
-[50
-
-]
-<Image/dangky.png, id=1039, 1936.23375pt x 1002.74625pt>
-File: Image/dangky.png Graphic file (type png)
-<use Image/dangky.png>
-Package pdftex.def Info: Image/dangky.png  used on input line 1799.
-(pdftex.def)             Requested size: 455.24411pt x 235.7525pt.
-<Image/danhnhap.png, id=1040, 1936.23375pt x 1002.74625pt>
-File: Image/danhnhap.png Graphic file (type png)
-<use Image/danhnhap.png>
-Package pdftex.def Info: Image/danhnhap.png  used on input line 1806.
-(pdftex.def)             Requested size: 455.24411pt x 235.7525pt.
- [51 <./Image/dangky.png>]
-<Image/danhsach.png, id=1047, 1932.21875pt x 1003.75pt>
-File: Image/danhsach.png Graphic file (type png)
-<use Image/danhsach.png>
-Package pdftex.def Info: Image/danhsach.png  used on input line 1821.
-(pdftex.def)             Requested size: 455.24411pt x 236.4786pt.
-<Image/chitiet.png, id=1048, 1932.21875pt x 1003.75pt>
-File: Image/chitiet.png Graphic file (type png)
-<use Image/chitiet.png>
-Package pdftex.def Info: Image/chitiet.png  used on input line 1828.
-(pdftex.def)             Requested size: 455.24411pt x 236.4786pt.
-<Image/quanly.png, id=1049, 1932.21875pt x 1003.75pt>
-File: Image/quanly.png Graphic file (type png)
-<use Image/quanly.png>
-Package pdftex.def Info: Image/quanly.png  used on input line 1835.
-(pdftex.def)             Requested size: 455.24411pt x 236.4786pt.
- [52 <./Image/danhnhap.png> <./Image/danhsach.png>]
-<Image/giohang.png, id=1056, 1932.21875pt x 1003.75pt>
-File: Image/giohang.png Graphic file (type png)
-<use Image/giohang.png>
-Package pdftex.def Info: Image/giohang.png  used on input line 1848.
-(pdftex.def)             Requested size: 455.24411pt x 236.4786pt.
-<Image/dathang.png, id=1057, 1932.21875pt x 1003.75pt>
-File: Image/dathang.png Graphic file (type png)
-<use Image/dathang.png>
-Package pdftex.def Info: Image/dathang.png  used on input line 1855.
-(pdftex.def)             Requested size: 455.24411pt x 236.4786pt.
- [53 <./Image/chitiet.png> <./Image/quanly.png>]
-<Image/danhgia.png, id=1064, 1932.21875pt x 1003.75pt>
-File: Image/danhgia.png Graphic file (type png)
-<use Image/danhgia.png>
-Package pdftex.def Info: Image/danhgia.png  used on input line 1870.
-(pdftex.def)             Requested size: 455.24411pt x 236.4786pt.
- [54 <./Image/giohang.png> <./Image/dathang.png>]
-Underfull \hbox (badness 10000) in paragraph at lines 1880--1881
-[]\T5/ptm/b/n/12 T¦ng Backend ghi nhªn h nh vi v  hç sì ng÷íi dòng: \T5/ptm/m/n
-/12 Lîp
- []
-
-
-Underfull \hbox (badness 2495) in paragraph at lines 1880--1881
-\T5/pcr/m/n/12 Personalized-Recommendation-Controller \T5/ptm/m/n/12 ti¸p nhªn 
-sü ki»n qua \T5/pcr/m/n/12 POST
- []
-
-
-Underfull \hbox (badness 4792) in paragraph at lines 1880--1881
-\T5/ptm/m/n/12 ho n t§t (\T5/pcr/m/n/12 AFTER_COMMIT\T5/ptm/m/n/12 ), \T5/pcr/m
-/n/12 User-Profile-Service.recalculateProfile
- []
-
-
-Underfull \hbox (badness 3158) in paragraph at lines 1881--1882
-[]\T5/ptm/b/n/12 T¦ng Truy xu§t, x¸p h¤ng v  giao di»n Frontend: \T5/ptm/m/n/12
- Lîp \T5/pcr/m/n/12 Personalized-
- []
-
-
-Underfull \hbox (badness 3323) in paragraph at lines 1881--1882
-\T5/pcr/m/n/12 Recommendation-Service \T5/ptm/m/n/12 ^^_i·u phèi 3 ch¸ ^^_ë (\T
-5/pcr/m/n/12 COLD_START \T5/ptm/m/n/12 qua \T5/pcr/m/n/12 Cold-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1881--1882
-\T5/pcr/m/n/12 Start-Recommendation-Service\T5/ptm/m/n/12 , \T5/pcr/m/n/12 EXPL
-ORING\T5/ptm/m/n/12 , \T5/pcr/m/n/12 PERSONALIZED\T5/ptm/m/n/12 ),
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1881--1882
-\T5/ptm/m/n/12 lo¤i trø s£n ph©m ^^_¢ mua trong 30 ng y, gåi \T5/pcr/m/n/12 Pro
-duct-Embedding-
- []
-
-
-Underfull \hbox (badness 5077) in paragraph at lines 1881--1882
-\T5/pcr/m/n/12 Repository.findSimilarToVector \T5/ptm/m/n/12 truy v§n Cosine tr
-¶n \T5/pcr/m/n/12 pgvector \T5/ptm/m/n/12 v 
- []
-
-[55 <./Image/danhgia.png>]
-<Image/danh_rieng_cho_ban.jpg, id=1076, 1027.84pt x 507.8975pt>
+<Image/danh_rieng_cho_ban.jpg, id=904, 1027.84pt x 507.8975pt>
 File: Image/danh_rieng_cho_ban.jpg Graphic file (type jpg)
 <use Image/danh_rieng_cho_ban.jpg>
-Package pdftex.def Info: Image/danh_rieng_cho_ban.jpg  used on input line 1886.
+Package pdftex.def Info: Image/danh_rieng_cho_ban.jpg  used on input line 1429.
 
 (pdftex.def)             Requested size: 455.24411pt x 224.95583pt.
 
-Overfull \hbox (26.03766pt too wide) in paragraph at lines 1962--1963
-\T5/ptm/m/n/12 (\T5/pcr/m/n/12 COLD_START\T5/ptm/m/n/12 , \T5/pcr/m/n/12 EXPLOR
-ING\T5/ptm/m/n/12 , \T5/pcr/m/n/12 PERSONALIZED\T5/ptm/m/n/12 ) v  hé trñ \T5/p
-cr/m/n/12 mergeGuestSessionToUser\T5/ptm/m/n/12 ,
+Overfull \hbox (4.87312pt too wide) in paragraph at lines 1460--1460
+\T5/ptm/m/n/10 PURCHASE|  
  []
 
-[56 <./Image/danh_rieng_cho_ban.jpg>] [57] [58]
+[45 <./Image/danh_rieng_cho_ban.jpg>] [46]
+Underfull \hbox (badness 1210) in paragraph at lines 1489--1489
+[]|\T5/ptm/b/n/10 ^^^¦u v o / Thao
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1489--1489
+[]|\T5/ptm/m/n/10 POST
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1489--1489
+\T5/ptm/m/n/10 /auth/register,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1489--1489
+[]|\T5/ptm/m/n/10 ^^^¢ kiºm thû
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1489--1489
+[]|\T5/ptm/m/n/10 Qu¶n mªt kh©u
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1489--1489
+[]|\T5/ptm/m/n/10 email, otp,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1489--1489
+[]|\T5/ptm/m/n/10 ^^^¢ ^^_èi chi¸u
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1489--1489
+\T5/ptm/m/n/10 luçng xû lþ
+ []
+
+
+Underfull \hbox (badness 7116) in paragraph at lines 1489--1489
+[]|\T5/ptm/m/n/10 Ch÷a ch¤y
+ []
+
+
+Underfull \hbox (badness 1552) in paragraph at lines 1489--1489
+[]|\T5/ptm/m/n/10 Låc & t¼m ki¸m
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1489--1489
+\T5/ptm/m/n/10 kho£ng gi¡, tø
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1489--1489
+[]|\T5/ptm/m/n/10 ^^^¢ ^^_èi chi¸u
+ []
+
+
+Underfull \hbox (badness 7116) in paragraph at lines 1489--1489
+[]|\T5/ptm/m/n/10 Ch÷a ch¤y
+ []
+
+
+Underfull \hbox (badness 5519) in paragraph at lines 1489--1489
+[]|\T5/ptm/m/n/10 So s¡nh & y¶u
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1489--1489
+[]|\T5/ptm/m/n/10 ^^^¢ ^^_èi chi¸u
+ []
+
+
+Underfull \hbox (badness 7116) in paragraph at lines 1489--1489
+[]|\T5/ptm/m/n/10 Ch÷a ch¤y
+ []
+
+
+Underfull \hbox (badness 2671) in paragraph at lines 1489--1489
+[]|\T5/ptm/m/n/10 Giä h ng & ^^_°t
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1489--1489
+[]|\T5/ptm/m/n/10 ^^^¢ ^^_èi chi¸u
+ []
+
+
+Underfull \hbox (badness 7116) in paragraph at lines 1489--1489
+[]|\T5/ptm/m/n/10 Ch÷a ch¤y
+ []
+
+
+Underfull \hbox (badness 3579) in paragraph at lines 1489--1489
+[]|\T5/ptm/m/n/10 Mð 2 tab, ^^_«ng
+ []
+
+
+Underfull \hbox (badness 6510) in paragraph at lines 1489--1489
+\T5/ptm/m/n/10 nhªp ho°c th¶m
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1489--1489
+[]|\T5/ptm/m/n/10 ^^^¢ ^^_èi chi¸u
+ []
+
+
+Underfull \hbox (badness 7415) in paragraph at lines 1489--1489
+\T5/ptm/m/n/10 k¶nh ^^_çng bë
+ []
+
+
+Underfull \hbox (badness 7116) in paragraph at lines 1489--1489
+[]|\T5/ptm/m/n/10 Ch÷a ch¤y
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1489--1489
+[]|\T5/ptm/m/n/10 API /blogs,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1489--1489
+\T5/ptm/m/n/10 /reviews,
+ []
+
+[47] [48] [49]
+<Image/ab_comparison_chart.png, id=930, 592.614pt x 317.988pt>
+File: Image/ab_comparison_chart.png Graphic file (type png)
+<use Image/ab_comparison_chart.png>
+Package pdftex.def Info: Image/ab_comparison_chart.png  used on input line 1542
+.
+(pdftex.def)             Requested size: 409.71692pt x 219.85349pt.
+ [50 <./Image/ab_comparison_chart.png>] [51]
 Ch\uhorn \ohorn ng 5.
+[52
 
-Overfull \hbox (14.90327pt too wide) in paragraph at lines 1976--1977
-[]\T5/ptm/m/n/12 X¥y düng ho n ch¿nh t¦ng giao di»n ng÷íi dòng (Frontend) b¬ng 
-Next.js, React v  TypeScript
- []
+] [53] [54
 
-
-Underfull \hbox (badness 10000) in paragraph at lines 1982--1992
-
- []
-
-[59
-
-] [60] [61
+] [55
 
 ] (./bao_cao_Nguyen_Dinh_Song.aux)
  ***********
 LaTeX2e <2023-11-01> patch level 1
 L3 programming layer <2024-01-22>
  ***********
-
-
-LaTeX Font Warning: Size substitutions with differences
-(Font)              up to 0.5pt have occurred.
-
 Package rerunfilecheck Info: File `bao_cao_Nguyen_Dinh_Song.out' has not change
 d.
-(rerunfilecheck)             Checksum: 79FA2688075258990E134846F3E66564;28666.
+(rerunfilecheck)             Checksum: FB73D988AD655D69B936C2B3E4023FC2;19709.
  ) 
 Here is how much of TeX's memory you used:
- 31868 strings out of 474222
- 629373 string characters out of 5748733
- 1940975 words of memory out of 5000000
- 53311 multiletter control sequences out of 15000+600000
- 638242 words of font info for 130 fonts, out of 8000000 for 9000
+ 32488 strings out of 474222
+ 634502 string characters out of 5748733
+ 1999975 words of memory out of 5000000
+ 53871 multiletter control sequences out of 15000+600000
+ 714707 words of font info for 270 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 108i,16n,109p,998b,621s stack positions out of 10000i,1000n,20000p,200000b,200000s
-</usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx12.pfb></us
-r/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmex10.pfb></usr/shar
-e/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi12.pfb></usr/share/texl
-ive/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi8.pfb></usr/share/texlive/tex
-mf-dist/fonts/type1/public/amsfonts/cm/cmr12.pfb></usr/share/texlive/texmf-dist
-/fonts/type1/public/amsfonts/cm/cmr8.pfb></usr/share/texlive/texmf-dist/fonts/t
-ype1/public/amsfonts/cm/cmsy10.pfb></usr/share/texlive/texmf-dist/fonts/type1/p
-ublic/amsfonts/cm/cmsy8.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/a
-msfonts/symbols/msbm10.pfb></usr/share/texlive/texmf-dist/fonts/type1/vntex/urw
-vn/ucrb8v.pfb></usr/share/texlive/texmf-dist/fonts/type1/vntex/urwvn/ucrr8v.pfb
-></usr/share/texlive/texmf-dist/fonts/type1/vntex/urwvn/utmb8v.pfb></usr/share/
-texlive/texmf-dist/fonts/type1/vntex/urwvn/utmbi8v.pfb></usr/share/texlive/texm
-f-dist/fonts/type1/urw/times/utmr8a.pfb></usr/share/texlive/texmf-dist/fonts/ty
-pe1/vntex/urwvn/utmr8v.pfb></usr/share/texlive/texmf-dist/fonts/type1/vntex/urw
-vn/utmri8v.pfb>
-Output written on bao_cao_Nguyen_Dinh_Song.pdf (77 pages, 7916026 bytes).
+ 108i,16n,109p,1367b,2153s stack positions out of 10000i,1000n,20000p,200000b,200000s
+</usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmex10.pfb></us
+r/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb></usr/shar
+e/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb></usr/share/texli
+ve/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb></usr/share/texlive/tex
+mf-dist/fonts/type1/public/amsfonts/symbols/msbm10.pfb></usr/share/texlive/texm
+f-dist/fonts/type1/urw/symbol/usyr.pfb></usr/share/texlive/texmf-dist/fonts/typ
+e1/urw/symbol/usyr.pfb></usr/share/texlive/texmf-dist/fonts/type1/urw/times/utm
+b8a.pfb></usr/share/texlive/texmf-dist/fonts/type1/vntex/urwvn/utmb8v.pfb></usr
+/share/texlive/texmf-dist/fonts/type1/urw/times/utmr8a.pfb></usr/share/texlive/
+texmf-dist/fonts/type1/vntex/urwvn/utmr8v.pfb></usr/share/texlive/texmf-dist/fo
+nts/type1/urw/times/utmri8a.pfb></usr/share/texlive/texmf-dist/fonts/type1/vnte
+x/urwvn/utmri8v.pfb>
+Output written on bao_cao_Nguyen_Dinh_Song.pdf (70 pages, 7100868 bytes).
 PDF statistics:
- 1236 PDF objects out of 1440 (max. 8388607)
- 1043 compressed objects within 11 object streams
- 239 named destinations out of 1000 (max. 500000)
- 1228 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 1086 PDF objects out of 1200 (max. 8388607)
+ 910 compressed objects within 10 object streams
+ 256 named destinations out of 1000 (max. 500000)
+ 868 words of extra memory for PDF output out of 10000 (max. 10000000)
 

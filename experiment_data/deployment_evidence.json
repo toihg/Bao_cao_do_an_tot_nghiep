@@ -1,0 +1,575 @@
+{
+  "sample_product": {
+    "id": "6ecacfa9-455e-4aed-a57a-c98241722a02",
+    "name": "Laptop MSI Raider 16 Max HX B2WI-095VN",
+    "brand": "MSI",
+    "category": "Laptop",
+    "price": 127990000.0
+  },
+  "normalized_text": "Tên: Laptop MSI Raider 16 Max HX B2WI-095VN\nThương hiệu: MSI\nDanh mục: Laptop\nMô tả: Mẫu vừa được thương hiệu MSI trình làng này được trang bị cấu hình tiên tiến. Cỗ máy này giúp game thủ chinh phục các tựa game AAA đồng thời đáp ứng nhu cầu render đồ họa 3D cường độ cao cho giới sáng tạo chuyên nghiệp.\nThông số: Pin: 4 cell / 91.8 Whr; Loại CPU: Intel Core Ultra 9 290HX Plus (1.8Ghz - 5.5Hz, 24 lõi - 24 luồng, Bộ nhớ đệm: 36MB); Loại RAM: DDR5 6400Mhz; Ổ cứng: 2TB NVMe PCIe Gen5x4 SSD, 2 khe đã sử dụng 1 khe; Số khe ram: 2 khe (2 x 32GB, tối đa 128GB DDR5); Dung lượng RAM: 64GB; Cổng giao tiếp: 2 x Thunderbolt 4 (DisplayPort / Power Delivery 3.1) 3 x USB 3.2 Gen 2 Type-A 1 x khe thẻ SD (XC/HC) 1 x HDMI 2.1 (8K/60Hz, 4K/120Hz) 1 x RJ45 LAN 1x Mic-in/Headphone-out Combo; Công nghệ màn hình: Độ phủ màu 100% DCI-P3 (Typ.) VESA DisplayHDR 1000 SGS Eye Care Hệ điều hành khi ra mắt Windows 11 Home SEA; Loại card đồ họa: NVIDIA GeForce RTX 5080 Laptop 16GB GDDR7, 1334 AI TOPS Intel Graphics; Kích thước màn hình: 16 inches; Độ phân giải màn hình: 2560 x 1600 pixels (QHD+); ",
+  "embedding_dim": 384,
+  "embedding_l2_norm": 1.0,
+  "embedding_first_10": [
+    -0.001212,
+    0.031713,
+    -0.076664,
+    -0.134677,
+    0.025481,
+    -0.029496,
+    -0.012674,
+    0.047038,
+    0.009869,
+    0.030604
+  ],
+  "interaction_sample": {
+    "request": {
+      "productId": "6ecacfa9-455e-4aed-a57a-c98241722a02",
+      "eventType": "ADD_TO_CART",
+      "sessionId": "s_adec6926387d4d98b1ea476f94d1a03f.5a55beb4ac940f48",
+      "durationSeconds": 0
+    },
+    "status": 200,
+    "response": {
+      "success": true,
+      "status": 200,
+      "code": "SUCCESS",
+      "message": "Ghi nhận hành vi tương tác thành công",
+      "data": {
+        "id": "c08b76f8-c794-4252-8241-2ee4d1553a50",
+        "eventType": "ADD_TO_CART",
+        "productId": "6ecacfa9-455e-4aed-a57a-c98241722a02",
+        "status": "RECORDED"
+      },
+      "errors": {},
+      "timestamp": "2026-12-01T04:16:53.085430889Z",
+      "path": "/api/v1/interactions"
+    }
+  },
+  "pg_interaction_rows": [
+    {
+      "id": "5b712b19-b816-472a-ba49-91845a4ff624",
+      "session_id": "s_adec6926387d4d98b1ea476f94d1a03f",
+      "product_id": "46245abd-f92b-4607-966e-90003dbcfe92",
+      "event_type": "VIEW",
+      "duration_seconds": 25,
+      "created_at": "2026-12-01 04:16:53.113724+00:00"
+    },
+    {
+      "id": "3fc80c8e-4966-4fb8-b923-52e3148b3b66",
+      "session_id": "s_adec6926387d4d98b1ea476f94d1a03f",
+      "product_id": "8386e4ac-b9aa-40c0-9acd-d4424ad32583",
+      "event_type": "VIEW",
+      "duration_seconds": 25,
+      "created_at": "2026-12-01 04:16:53.107443+00:00"
+    },
+    {
+      "id": "b04a1e14-c8b0-4f73-b5a1-94d4b250d05c",
+      "session_id": "s_adec6926387d4d98b1ea476f94d1a03f",
+      "product_id": "9bfb6794-ef14-49ca-9b5a-c3bd928231c3",
+      "event_type": "VIEW",
+      "duration_seconds": 25,
+      "created_at": "2026-12-01 04:16:53.101307+00:00"
+    }
+  ],
+  "pg_profile_row": {
+    "id": "f666830c-9200-4815-a213-0ae20395c747",
+    "interaction_count": 6,
+    "favorite_categories": [
+      "Laptop"
+    ],
+    "preferred_price_min": 74278388.55,
+    "preferred_price_max": 165697943.69,
+    "profile_vector_prefix": "[-0.022064095,0.04519004,-0.053568605,-0.097319394,0.020821208,-0.03514055,0.021391036,0.060708176,0.02713528,0.01269177"
+  },
+  "pg_vector_candidates": [
+    {
+      "id": "46245abd-f92b-4607-966e-90003dbcfe92",
+      "name": "Laptop ASUS ROG Strix G16 G614PW-TS051W",
+      "price": 92990000.0,
+      "cosine_sim": 0.9494
+    },
+    {
+      "id": "150c3b48-3d24-427e-a7d3-66adbd79d0a5",
+      "name": "Laptop HP 250R G10 CC9C0PT",
+      "price": 25490000.0,
+      "cosine_sim": 0.9431
+    },
+    {
+      "id": "570f130f-243a-4015-b7c0-c94142639fed",
+      "name": "Laptop ASUS ROG Strix G16 G614PH-TS118W",
+      "price": 50990000.0,
+      "cosine_sim": 0.9407
+    },
+    {
+      "id": "446cf792-8a26-4903-99db-bee6c4b58367",
+      "name": "Laptop MSI Prestige 14 AI+ D3MG-022VN",
+      "price": 44590000.0,
+      "cosine_sim": 0.9407
+    },
+    {
+      "id": "39d681bf-5a5e-48dd-83a3-c07bbe8e43f9",
+      "name": "Laptop MSI Stealth 16 AI+ B3WF-007VN",
+      "price": 78490000.0,
+      "cosine_sim": 0.9394
+    }
+  ],
+  "for_you_cold_start_sample": {
+    "mode": "COLD_START",
+    "interactionCount": 0,
+    "top_item": "Cáp Mophie USB-C to USB-C 100W 3m"
+  },
+  "for_you_personalized_response": {
+    "success": true,
+    "status": 200,
+    "code": "SUCCESS",
+    "message": "Lấy danh sách gợi ý dành riêng cho bạn thành công",
+    "data": {
+      "mode": "PERSONALIZED",
+      "title": "Dành riêng cho bạn",
+      "subtitle": "Cá nhân hóa theo phân khúc và cấu hình bạn đang quan tâm",
+      "interactionCount": 6,
+      "preferredCategory": "Laptop",
+      "items": [
+        {
+          "product": {
+            "id": "46245abd-f92b-4607-966e-90003dbcfe92",
+            "name": "Laptop ASUS ROG Strix G16 G614PW-TS051W",
+            "slug": "laptop-asus-rog-strix-g16-g614pw-ts051w",
+            "sku": "LAP-0021",
+            "brand": "ASUS",
+            "shortDescription": "Dòng này đại diện cho dòng laptop gaming cao cấp với sự kết hợp linh kiện phần cứng mạnh mẽ. Mọi chi tiết từ khả năng hiển thị đến tốc độ xử lý đều được tinh chỉnh nhằm mang lại lợi thế cạnh tranh cho game thủ.",
+            "description": "• Dòng này đại diện cho dòng laptop gaming cao cấp với sự kết hợp linh kiện phần cứng mạnh mẽ. Mọi chi tiết từ khả năng hiển thị đến tốc độ xử lý đều được tinh chỉnh nhằm mang lại lợi thế cạnh tranh cho game thủ.\n• Công nghệ AI và tính năng âm thanh thông minh\n• Sản phẩm ứng dụng công nghệ khử nhiễu AI (AI noise-canceling technology) cho hệ thống microphone mảng tích hợp. Tính năng này giúp Asus Rog giảm thiểu hiệu quả các tạp âm từ môi trường, giữ cho giọng nói rõ ràng hơn.\n• Laptop ứng dụng công nghệ khử nhiễu AI",
+            "thumbnailUrl": "https://cdn2.cellphones.com.vn/insecure/rs:fill:0:0/q:100/plain/https://cellphones.com.vn/media/wysiwyg/laptop/Asus/Rog/Rog-Strix/laptop-asus-rog-strix-g16-g614pw-ts051w-1.jpg",
+            "category": {
+              "id": "345c21f9-8d0f-4290-b713-2a7959be5ee5",
+              "name": "Laptop",
+              "slug": "laptop",
+              "description": "Laptop văn phòng, đồ họa và gaming",
+              "imageUrl": "https://placehold.co/600x400?text=Laptop",
+              "displayOrder": 1
+            },
+            "price": 92990000.0,
+            "originalPrice": 94990000.0,
+            "discountPercent": 2,
+            "stockQuantity": 10,
+            "ratingAverage": 0.0,
+            "reviewCount": 0,
+            "featured": false,
+            "hot": false,
+            "onSale": true,
+            "inStock": true,
+            "active": true,
+            "specifications": {
+              "Pin": "90WHrs, 4S1P, 4-cell Li-ion Sạc từ 0-50% trong 30 phút",
+              "Loại CPU": "AMD Ryzen 9 8940HX 2.4GHz (80MB Cache, up to 5.3GHz, 16 lõi, 32 luồng)",
+              "Loại RAM": "DDR5-5200 SO-DIMM",
+              "Ổ cứng": "1TB PCIe 4.0 NVMe M.2 SSD (2 Khe cắm M.2 hỗ trợ cả SATA hoặc NVMe, tối đa 2TB)",
+              "Số khe ram": "2 khe (Nâng cấp tối đa 64GB)",
+              "Dung lượng RAM": "16GB",
+              "Cổng giao tiếp": "1x RJ45 (LAN) 2x USB-C USB4 (40Gbps, hỗ trợ DisplayPort, G-SYNC; 1 cổng có sạc) 2x USB-A 3.2 Gen 2 (10Gbps) 1x HDMI 2.1 FRL 1x jack tai nghe/micro 3.5mm Micro tích hợp (array)",
+              "Công nghệ màn hình": "Thời gian phản hồi 3ms (G2G) Góc nhìn 170° Độ sáng 500 nits Tỷ lệ tương phản 1700:1 Độ phủ màu 100% DCI-P3 Màn hình chống chói G-SYNC ROG Nebula Display Dolby Vision HDR",
+              "Loại card đồ họa": "NVIDIA GeForce RTX 5080 16GB GDDR7 AMD Radeon Graphics",
+              "Kích thước màn hình": "16 inches",
+              "Độ phân giải màn hình": "2560 x 1600 (WQXGA)"
+            }
+          },
+          "badge": "FOR_YOU",
+          "reason": "Phù hợp 96% theo gu công nghệ và tầm giá bạn tìm kiếm",
+          "keySpecs": {
+            "Loại CPU": "AMD Ryzen 9 8940HX 2.4GHz (80MB Cache, up to 5.3GHz, 16 lõi, 32 luồng)",
+            "Dung lượng RAM": "16GB",
+            "Loại card đồ họa": "NVIDIA GeForce RTX 5080 16GB GDDR7 AMD Radeon Graphics",
+            "Kích thước màn hình": "16 inches",
+            "Ổ cứng": "1TB PCIe 4.0 NVMe M.2 SSD (2 Khe cắm M.2 hỗ trợ cả SATA hoặc NVMe, tối đa 2TB)"
+          },
+          "score": 0.96
+        },
+        {
+          "product": {
+            "id": "39d681bf-5a5e-48dd-83a3-c07bbe8e43f9",
+            "name": "Laptop MSI Stealth 16 AI+ B3WF-007VN",
+            "slug": "laptop-msi-stealth-16-ai-b3wf-007vn",
+            "sku": "LAP-0393",
+            "brand": "MSI",
+            "shortDescription": "Dòng laptop AI này tích hợp nền tảng Copilot+ PC kết hợp cùng MSI AI Engine. Qua đó, sự kết hợp này mang đến khả năng tối ưu hiệu suất theo thời gian thực và nâng cao trải nghiệm đa nhiệm. Hệ thống AI có thể nhận diện ngữ cảnh sử dụng, tự động điều chỉnh tài nguyên phần cứng nhằm đảm bảo sự cân bằng.",
+            "description": "• Dòng laptop AI này tích hợp nền tảng Copilot+ PC kết hợp cùng MSI AI Engine. Qua đó, sự kết hợp này mang đến khả năng tối ưu hiệu suất theo thời gian thực và nâng cao trải nghiệm đa nhiệm. Hệ thống AI có thể nhận diện ngữ cảnh sử dụng, tự động điều chỉnh tài nguyên phần cứng nhằm đảm bảo sự cân bằng.\n• Tích hợp công nghệ AI thông minh\n• Laptop MSI Stealth 16 AI+ B3WF-007VN còn có các tính năng AI trên nền tảng Windows Copilot+ PC hỗ trợ tìm kiếm thông minh với Recall. Công cụ Cocreator hỗ trợ sáng tạo hình ảnh, trong khi Live Captions cung cấp phụ đề thời gian thực. Tính năng Click to Do giúp thao tác nhanh trên văn bản, rút ngắn quy trình công việc.",
+            "thumbnailUrl": "https://cdn2.cellphones.com.vn/insecure/rs:fill:0:0/q:100/plain/https://cellphones.com.vn/media/wysiwyg/laptop/MSI/laptop-msi-stealth-16-ai-b3wf-007vn-7.jpg",
+            "category": {
+              "id": "345c21f9-8d0f-4290-b713-2a7959be5ee5",
+              "name": "Laptop",
+              "slug": "laptop",
+              "description": "Laptop văn phòng, đồ họa và gaming",
+              "imageUrl": "https://placehold.co/600x400?text=Laptop",
+              "displayOrder": 1
+            },
+            "price": 78490000.0,
+            "originalPrice": 79990000.0,
+            "discountPercent": 2,
+            "stockQuantity": 10,
+            "ratingAverage": 0.0,
+            "reviewCount": 0,
+            "featured": false,
+            "hot": false,
+            "onSale": true,
+            "inStock": true,
+            "active": true,
+            "specifications": {
+              "Pin": "4 Cells 90 Whrs",
+              "Loại CPU": "Intel Core Ultra 9 386H, 16 lõi (4 P-cores + 8 E-cores + 4 Low Power E-cores), 16 luồng, 18MB Intel Smart Cache, Max Turbo Frequency 4.9 GHz",
+              "Loại RAM": "DDR5-7200",
+              "Ổ cứng": "1TB*1, 2x M.2 SSD slot (NVMe PCIe Gen4) Max 4TB",
+              "Số khe ram": "2 khe (2 x 16GB, nâng cấp tối đa 128GB)",
+              "Dung lượng RAM": "32GB",
+              "Cổng giao tiếp": "2 x Thunderbolt 4 (DisplayPort, Power Delivery 3.0) 2 x USB 3.2 Gen 2 Type-A 1 x HDMI 2.1 (8K@60Hz / 4K@120Hz) 1 x RJ45",
+              "Hệ điều hành": "Windows 11 Home",
+              "Công nghệ màn hình": "Độ phủ màu 100% DCI-P3 typ",
+              "Loại card đồ họa": "NVIDIA GeForce RTX 5060 GDDR7 8GB Intel Graphics",
+              "Kích thước màn hình": "16 inches",
+              "Độ phân giải màn hình": "2560 x 1600 pixels (QHD+)"
+            }
+          },
+          "badge": "CHOICE",
+          "reason": "Phù hợp 95% theo gu công nghệ và tầm giá bạn tìm kiếm",
+          "keySpecs": {
+            "Loại CPU": "Intel Core Ultra 9 386H, 16 lõi (4 P-cores + 8 E-cores + 4 Low Power E-cores), 16 luồng, 18MB Intel Smart Cache, Max Turbo Frequency 4.9 GHz",
+            "Dung lượng RAM": "32GB",
+            "Loại card đồ họa": "NVIDIA GeForce RTX 5060 GDDR7 8GB Intel Graphics",
+            "Kích thước màn hình": "16 inches",
+            "Ổ cứng": "1TB*1, 2x M.2 SSD slot (NVMe PCIe Gen4) Max 4TB"
+          },
+          "score": 0.95
+        },
+        {
+          "product": {
+            "id": "c7720a39-5f71-4273-9cf3-fb27402f48e6",
+            "name": "Laptop MSI Stealth 16 AI+ B3WG-008VN",
+            "slug": "laptop-msi-stealth-16-ai-b3wg-008vn",
+            "sku": "LAP-0394",
+            "brand": "MSI",
+            "shortDescription": "MSI Stealth đại diện cho thế hệ laptop AI mới, có hiệu năng phần cứng cao cấp kết hợp với khả năng xử lý AI tích hợp ngay trong thiết bị. Mẫu này là lựa chọn hướng đến người dùng cần sức mạnh đa năng với một thiết kế mỏng nhẹ, tinh gọn.",
+            "description": "• MSI Stealth đại diện cho thế hệ laptop AI mới, có hiệu năng phần cứng cao cấp kết hợp với khả năng xử lý AI tích hợp ngay trong thiết bị. Mẫu này là lựa chọn hướng đến người dùng cần sức mạnh đa năng với một thiết kế mỏng nhẹ, tinh gọn.\n• NPU tích hợp và phím Copilot+ hỗ trợ AI\n• Laptop MSI Stealth 16 AI+ B3WG-008VN tích hợp NPU cho phép xử lý trực tiếp các tác vụ AI nhanh chóng và ổn định mà không cần kết nối đám mây. Đồng thời, nút Copilot và webcam IR FHD 1080p hỗ trợ HDR/3DNR+ mang lại trải nghiệm làm việc thông minh và chất lượng hình ảnh rõ nét trong các cuộc gọi video.\n• MSI Stealth 16 AI B3WG-008VN hỗ trợ AI hiện đại",
+            "thumbnailUrl": "https://cdn2.cellphones.com.vn/insecure/rs:fill:0:0/q:100/plain/https://cellphones.com.vn/media/wysiwyg/laptop/MSI/laptop-msi-stealth-16-ai-b3wg-008vn-1.jpg",
+            "category": {
+              "id": "345c21f9-8d0f-4290-b713-2a7959be5ee5",
+              "name": "Laptop",
+              "slug": "laptop",
+              "description": "Laptop văn phòng, đồ họa và gaming",
+              "imageUrl": "https://placehold.co/600x400?text=Laptop",
+              "displayOrder": 1
+            },
+            "price": 84590000.0,
+            "originalPrice": 85990000.0,
+            "discountPercent": 2,
+            "stockQuantity": 10,
+            "ratingAverage": 0.0,
+            "reviewCount": 0,
+            "featured": false,
+            "hot": false,
+            "onSale": true,
+            "inStock": true,
+            "active": true,
+            "specifications": {
+              "Pin": "4 Cells 90 Whrs",
+              "Loại CPU": "Intel Core Ultra 9 386H, 16 lõi (4 P-cores + 8 E-cores + 4 Low Power E-cores), 16 luồng, 18MB Intel Smart Cache, Max Turbo Frequency 4.9 GHz",
+              "Loại RAM": "DDR5-7200",
+              "Ổ cứng": "1TB*1, 2x M.2 SSD slot (NVMe PCIe Gen4) Max 4TB",
+              "Số khe ram": "2 khe (2 x 16GB, nâng cấp tối đa 128GB)",
+              "Dung lượng RAM": "32GB",
+              "Cổng giao tiếp": "2 x Thunderbolt 4 (DisplayPort, Power Delivery 3.0) 2 x USB 3.2 Gen 2 Type-A 1 x HDMI 2.1 (8K@60Hz / 4K@120Hz) 1 x RJ45",
+              "Hệ điều hành": "Windows 11 Home",
+              "Công nghệ màn hình": "Độ phủ màu 100% DCI-P3 typ",
+              "Loại card đồ họa": "NVIDIA GeForce RTX 5070 GDDR7 8GB Intel Graphics",
+              "Kích thước màn hình": "16 inches",
+              "Độ phân giải màn hình": "2560 x 1600 pixels (QHD+)"
+            }
+          },
+          "badge": "CHOICE",
+          "reason": "Phù hợp 94% theo gu công nghệ và tầm giá bạn tìm kiếm",
+          "keySpecs": {
+            "Loại CPU": "Intel Core Ultra 9 386H, 16 lõi (4 P-cores + 8 E-cores + 4 Low Power E-cores), 16 luồng, 18MB Intel Smart Cache, Max Turbo Frequency 4.9 GHz",
+            "Dung lượng RAM": "32GB",
+            "Loại card đồ họa": "NVIDIA GeForce RTX 5070 GDDR7 8GB Intel Graphics",
+            "Kích thước màn hình": "16 inches",
+            "Ổ cứng": "1TB*1, 2x M.2 SSD slot (NVMe PCIe Gen4) Max 4TB"
+          },
+          "score": 0.94
+        },
+        {
+          "product": {
+            "id": "9bfb6794-ef14-49ca-9b5a-c3bd928231c3",
+            "name": "Laptop ASUS ROG Zephyrus G14 GU405AW-SY029W",
+            "slug": "laptop-asus-rog-zephyrus-g14-gu405aw-sy029w",
+            "sku": "LAP-0022",
+            "brand": "ASUS",
+            "shortDescription": "Mẫu laptop này được trang bị cấu hình hiện đại cùng nền tảng công nghệ thông minh. Sản phẩm hướng tới game thủ và nhà sáng tạo chuyên nghiệp cần hiệu năng xử lý mạnh mẽ trong một thiết kế tinh gọn.",
+            "description": "• Mẫu laptop này được trang bị cấu hình hiện đại cùng nền tảng công nghệ thông minh. Sản phẩm hướng tới game thủ và nhà sáng tạo chuyên nghiệp cần hiệu năng xử lý mạnh mẽ trong một thiết kế tinh gọn.\n• Hiệu năng AI thế hệ mới mang lại trải nghiệm thông minh\n• Nhờ được trang bị Intel NPU 50 TOPS, laptop ASUS ROG Zephyrus G14 GU405AW-SY029W xử lý tác vụ AI phức tạp ngay trên hệ thống. Card đồ họa RTX 5080 16GB sở hữu lõi Tensor giúp bứt phá sức mạnh tính toán AI. Thiết bị vận hành ổn định các tác vụ đòi hỏi độ trễ thấp như video thời gian thực hay render đồ họa.\n• Máy được trang bị phần cứng AI mạnh mẽ",
+            "thumbnailUrl": "https://cdn2.cellphones.com.vn/insecure/rs:fill:0:0/q:100/plain/https://cellphones.com.vn/media/wysiwyg/laptop/Asus/Rog/Rog-Zephyrus/laptop-asus-rog-zephyrus-g14-gu405aw-sy029w-1.jpg",
+            "category": {
+              "id": "345c21f9-8d0f-4290-b713-2a7959be5ee5",
+              "name": "Laptop",
+              "slug": "laptop",
+              "description": "Laptop văn phòng, đồ họa và gaming",
+              "imageUrl": "https://placehold.co/600x400?text=Laptop",
+              "displayOrder": 1
+            },
+            "price": 115990000.0,
+            "originalPrice": 119990000.0,
+            "discountPercent": 3,
+            "stockQuantity": 10,
+            "ratingAverage": 0.0,
+            "reviewCount": 0,
+            "featured": false,
+            "hot": false,
+            "onSale": true,
+            "inStock": true,
+            "active": true,
+            "specifications": {
+              "Pin": "73WHrs, 4S1P, 4-cell Li-ion Sạc từ 0-50% trong 30 phút",
+              "Loại CPU": "Intel Core Ultra 9 386H 2.1 GHz (18MB Cache, up to 4.9 GHz, 16 lõi, 16 luồng)",
+              "Loại RAM": "LPDDR5X 8533 On board",
+              "Ổ cứng": "1TB PCIe 4.0 NVMe M.2 SSD (1 Khe cắm M.2 hỗ trợ cả SATA hoặc NVMe, tối đa 2TB)",
+              "Số khe ram": "Không nâng cấp",
+              "Dung lượng RAM": "32GB",
+              "Cổng giao tiếp": "1x Thunderbolt 4 hỗ trợ DisplayPort / Sạc (40Gbps) 1x USB 3.2 Gen 2 Type-C hỗ trợ DisplayPort / Sạc / G-SYNC (10Gbps) 2x USB 3.2 Gen 2 Type-A (10Gbps) 1x Khe đọc thẻ nhớ (SD) (UHS-II, 312MB/s) 1x HDMI 2.1 FRL 1x Jack âm thanh 3.5mm",
+              "Công nghệ màn hình": "Độ sáng 1100 nits (tối đa) Tỷ lệ tương phản: 1,000,000:1 Màn hình chống chói G-Sync Pantone Validated (Đã chứng nhận bởi Pantone) Màn hình ROG Nebula HDR Hỗ trợ Dolby Vision HDR Hệ điều hành khi ra mắt Windows 11 Home",
+              "Loại card đồ họa": "NVIDIA GeForce RTX 5080 16GB GDDR7 Intel Graphics",
+              "Kích thước màn hình": "14 inches",
+              "Độ phân giải màn hình": "2880 x 1800 pixels"
+            }
+          },
+          "badge": null,
+          "reason": "Phù hợp 94% theo gu công nghệ và tầm giá bạn tìm kiếm",
+          "keySpecs": {
+            "Loại CPU": "Intel Core Ultra 9 386H 2.1 GHz (18MB Cache, up to 4.9 GHz, 16 lõi, 16 luồng)",
+            "Dung lượng RAM": "32GB",
+            "Loại card đồ họa": "NVIDIA GeForce RTX 5080 16GB GDDR7 Intel Graphics",
+            "Kích thước màn hình": "14 inches",
+            "Ổ cứng": "1TB PCIe 4.0 NVMe M.2 SSD (1 Khe cắm M.2 hỗ trợ cả SATA hoặc NVMe, tối đa 2TB)"
+          },
+          "score": 0.94
+        },
+        {
+          "product": {
+            "id": "d9e1276c-23c5-4021-92c7-933ce4b6bd04",
+            "name": "Laptop Lenovo Legion 7 16IAX10 83KY001VVN",
+            "slug": "laptop-lenovo-legion-7-16iax10-83ky001vvn",
+            "sku": "LAP-0331",
+            "brand": "Lenovo",
+            "shortDescription": "Lenovo Legion 7 16IAX10 83KY001VVN mang đến trải nghiệm hiệu năng mạnh mẽ kết hợp cùng thiết kế hiện đại. Mẫu laptop Lenovo Legion còn sở hữu thiết kế để phục vụ hiệu quả cả việc giải trí với game lẫn công việc chuyên môn trong thời gian dài của người sử dụng.",
+            "description": "• Lenovo Legion 7 16IAX10 83KY001VVN mang đến trải nghiệm hiệu năng mạnh mẽ kết hợp cùng thiết kế hiện đại. Mẫu laptop Lenovo Legion còn sở hữu thiết kế để phục vụ hiệu quả cả việc giải trí với game lẫn công việc chuyên môn trong thời gian dài của người sử dụng.\n• Công nghệ AI tiên tiến\n• NPU của laptop tích hợp Intel® AI Boost mang đến khả năng xử lý AI mạnh mẽ với hiệu suất lên đến 13 TOPS. Công nghệ này giúp máy tối ưu hóa hiệu năng khi chạy các ứng dụng thông minh và tăng tốc độ xử lý tác vụ phức tạp.",
+            "thumbnailUrl": "https://cdn2.cellphones.com.vn/insecure/rs:fill:0:0/q:100/plain/https://cellphones.com.vn/media/wysiwyg/laptop/Lenovo/legion/laptop-lenovo-legion-7-16iax10-83ky001vvn-5.jpg",
+            "category": {
+              "id": "345c21f9-8d0f-4290-b713-2a7959be5ee5",
+              "name": "Laptop",
+              "slug": "laptop",
+              "description": "Laptop văn phòng, đồ họa và gaming",
+              "imageUrl": "https://placehold.co/600x400?text=Laptop",
+              "displayOrder": 1
+            },
+            "price": 84990000.0,
+            "originalPrice": 85990000.0,
+            "discountPercent": 1,
+            "stockQuantity": 10,
+            "ratingAverage": 0.0,
+            "reviewCount": 0,
+            "featured": false,
+            "hot": false,
+            "onSale": true,
+            "inStock": true,
+            "active": true,
+            "specifications": {
+              "Pin": "84Wh, 245W Slim Tip (3-pin)",
+              "Loại CPU": "Intel Core Ultra 9 275HX, 24 lõi (8P + 16E) / 24 luồng, Max Turbo up to 5.4GHz, 36MB",
+              "Loại RAM": "DDR5-5600",
+              "Ổ cứng": "1TB SSD M.2 2242 PCIe 4.0x4 NVMe (Tối đa hai ổ đĩa, 2x SSD M.2, mỗi ổ có dung lượng tối đa 1TB)",
+              "Số khe ram": "2 khe (2 x 16GB, tối đa 32GB)",
+              "Dung lượng RAM": "32GB",
+              "Cổng giao tiếp": "2x USB-A (5Gbps) 1x USB-C (10Gbps), USB PD 65-100W và DP 2.1 1x USB-C (Thunderbolt 4 / 40Gbps), USB PD 65-100W và DP 2.1 1x HDMI 2.1, lên đến 8K/60Hz 1x Giắc cắm kết hợp tai nghe/micrô (3.5mm) 1x Đầu đọc thẻ 1x Đầu nối nguồn",
+              "Hệ điều hành": "Windows 11 Home Single Language, English + Office Home 2024 + Lenovo AI Now",
+              "Công nghệ màn hình": "Độ sáng 500nits (Điển hình) / 1100nits (Cao) Độ phủ màu 100% DCI-P3 DisplayHDR True Black 1000 Dolby Vision G-SYNC Ánh sáng xanh thấp Hiệu suất chơi game cao Không nhấp nháy",
+              "Loại card đồ họa": "NVIDIA GeForce RTX 5070 8GB GDDR7, Boost Clock 2347MHz, TGP 115W, 798 AI TOPS",
+              "Kích thước màn hình": "16 inches",
+              "Độ phân giải màn hình": "2560 x 1600 (WQXGA)"
+            }
+          },
+          "badge": null,
+          "reason": "Phù hợp 94% theo gu công nghệ và tầm giá bạn tìm kiếm",
+          "keySpecs": {
+            "Loại CPU": "Intel Core Ultra 9 275HX, 24 lõi (8P + 16E) / 24 luồng, Max Turbo up to 5.4GHz, 36MB",
+            "Dung lượng RAM": "32GB",
+            "Loại card đồ họa": "NVIDIA GeForce RTX 5070 8GB GDDR7, Boost Clock 2347MHz, TGP 115W, 798 AI TOPS",
+            "Kích thước màn hình": "16 inches",
+            "Ổ cứng": "1TB SSD M.2 2242 PCIe 4.0x4 NVMe (Tối đa hai ổ đĩa, 2x SSD M.2, mỗi ổ có dung lượng tối đa 1TB)"
+          },
+          "score": 0.94
+        },
+        {
+          "product": {
+            "id": "6ecacfa9-455e-4aed-a57a-c98241722a02",
+            "name": "Laptop MSI Raider 16 Max HX B2WI-095VN",
+            "slug": "laptop-msi-raider-16-max-hx-b2wi-095vn",
+            "sku": "LAP-0390",
+            "brand": "MSI",
+            "shortDescription": "Mẫu vừa được thương hiệu MSI trình làng này được trang bị cấu hình tiên tiến. Cỗ máy này giúp game thủ chinh phục các tựa game AAA đồng thời đáp ứng nhu cầu render đồ họa 3D cường độ cao cho giới sáng tạo chuyên nghiệp.",
+            "description": "• Mẫu vừa được thương hiệu MSI trình làng này được trang bị cấu hình tiên tiến. Cỗ máy này giúp game thủ chinh phục các tựa game AAA đồng thời đáp ứng nhu cầu render đồ họa 3D cường độ cao cho giới sáng tạo chuyên nghiệp.\n• Cỗ máy tối ưu cho AI với kiến trúc lai mạnh mẽ\n• Laptop MSI Raider 16 Max HX B2WI-095VN tích hợp card đồ họa RTX 5080 kiến trúc Blackwell mang đến khả năng tính toán AI mạnh mẽ đạt 1334 AI TOPS. Hệ thống nhân Tensor thế hệ mới là nền tảng phần cứng tin cậy để xử lý các tác vụ nặng như huấn luyện mô hình AI, dựng hình 3D hay chiến game AAA.\n• Công nghệ AI giúp chiến game AAA mượt",
+            "thumbnailUrl": "https://cdn2.cellphones.com.vn/insecure/rs:fill:0:0/q:100/plain/https://cellphones.com.vn/media/wysiwyg/laptop/MSI/Raider/laptop-msi-raider-16-max-hx-b2wi-095vn-1.jpg",
+            "category": {
+              "id": "345c21f9-8d0f-4290-b713-2a7959be5ee5",
+              "name": "Laptop",
+              "slug": "laptop",
+              "description": "Laptop văn phòng, đồ họa và gaming",
+              "imageUrl": "https://placehold.co/600x400?text=Laptop",
+              "displayOrder": 1
+            },
+            "price": 127990000.0,
+            "originalPrice": 130990000.0,
+            "discountPercent": 2,
+            "stockQuantity": 10,
+            "ratingAverage": 0.0,
+            "reviewCount": 0,
+            "featured": false,
+            "hot": false,
+            "onSale": true,
+            "inStock": true,
+            "active": true,
+            "specifications": {
+              "Pin": "4 cell / 91.8 Whr",
+              "Loại CPU": "Intel Core Ultra 9 290HX Plus (1.8Ghz - 5.5Hz, 24 lõi - 24 luồng, Bộ nhớ đệm: 36MB)",
+              "Loại RAM": "DDR5 6400Mhz",
+              "Ổ cứng": "2TB NVMe PCIe Gen5x4 SSD, 2 khe đã sử dụng 1 khe",
+              "Số khe ram": "2 khe (2 x 32GB, tối đa 128GB DDR5)",
+              "Dung lượng RAM": "64GB",
+              "Cổng giao tiếp": "2 x Thunderbolt 4 (DisplayPort / Power Delivery 3.1) 3 x USB 3.2 Gen 2 Type-A 1 x khe thẻ SD (XC/HC) 1 x HDMI 2.1 (8K/60Hz, 4K/120Hz) 1 x RJ45 LAN 1x Mic-in/Headphone-out Combo",
+              "Công nghệ màn hình": "Độ phủ màu 100% DCI-P3 (Typ.) VESA DisplayHDR 1000 SGS Eye Care Hệ điều hành khi ra mắt Windows 11 Home SEA",
+              "Loại card đồ họa": "NVIDIA GeForce RTX 5080 Laptop 16GB GDDR7, 1334 AI TOPS Intel Graphics",
+              "Kích thước màn hình": "16 inches",
+              "Độ phân giải màn hình": "2560 x 1600 pixels (QHD+)"
+            }
+          },
+          "badge": null,
+          "reason": "Phù hợp 93% theo gu công nghệ và tầm giá bạn tìm kiếm",
+          "keySpecs": {
+            "Loại CPU": "Intel Core Ultra 9 290HX Plus (1.8Ghz - 5.5Hz, 24 lõi - 24 luồng, Bộ nhớ đệm: 36MB)",
+            "Dung lượng RAM": "64GB",
+            "Loại card đồ họa": "NVIDIA GeForce RTX 5080 Laptop 16GB GDDR7, 1334 AI TOPS Intel Graphics",
+            "Kích thước màn hình": "16 inches",
+            "Ổ cứng": "2TB NVMe PCIe Gen5x4 SSD, 2 khe đã sử dụng 1 khe"
+          },
+          "score": 0.93
+        },
+        {
+          "product": {
+            "id": "8cb2b9f7-a6b8-4389-97cf-1aa32f6b0bae",
+            "name": "Laptop MSI Stealth 14 Studio A13VF-051VN",
+            "slug": "laptop-msi-stealth-14-studio-a13vf-051vn",
+            "sku": "LAP-0392",
+            "brand": "MSI",
+            "shortDescription": "Laptop MSI Stealth 14 Studio A13VF-051VN sở hữu vẻ ngoài gọn gàng và mỏng nhẹ. Cùng với đó là thiết kế Core Black của máy, thể hiện phong cách đặc trưng của nhà MSI khiến nó trở nên chuyên nghiệp hơn dành cho những người đam mê chơi game.",
+            "description": "• Laptop MSI Stealth 14 Studio A13VF-051VN sở hữu vẻ ngoài gọn gàng và mỏng nhẹ. Cùng với đó là thiết kế Core Black của máy, thể hiện phong cách đặc trưng của nhà MSI khiến nó trở nên chuyên nghiệp hơn dành cho những người đam mê chơi game.\n• Ngoài ra, MSI Stealth 14 Studio A13VF-051VN được trang bị màn hình phản hồi nhanh với tần số quét lên đến 240Hz. Đồng thời, việc kết hợp với card đồ họa RTX 4060 đã tạo nên những khung hình mượt mà và những pha giao tranh trong game cực mướt, cho phép bạn trải nghiệm chơi game chân thật.",
+            "thumbnailUrl": "https://cdn2.cellphones.com.vn/insecure/rs:fill:0:0/q:100/plain/https://cellphones.com.vn/media/wysiwyg/laptop/MSI/gaming/laptop-msi-stealth-14-studio-a13vf-051vn-1.jpg",
+            "category": {
+              "id": "345c21f9-8d0f-4290-b713-2a7959be5ee5",
+              "name": "Laptop",
+              "slug": "laptop",
+              "description": "Laptop văn phòng, đồ họa và gaming",
+              "imageUrl": "https://placehold.co/600x400?text=Laptop",
+              "displayOrder": 1
+            },
+            "price": 83990000.0,
+            "originalPrice": 86990000.0,
+            "discountPercent": 3,
+            "stockQuantity": 10,
+            "ratingAverage": 0.0,
+            "reviewCount": 0,
+            "featured": false,
+            "hot": false,
+            "onSale": true,
+            "inStock": true,
+            "active": true,
+            "specifications": {
+              "Pin": "4 Cell 72WHrs",
+              "Loại CPU": "Intel Core i7-13700H 2.4GHz up to 5.0GHz 24MB",
+              "Loại RAM": "DDR5 5200MHz",
+              "Ổ cứng": "1TB NVMe PCIe Gen4x4 SSD (1 khe M.2 NVMe PCIe Gen4)",
+              "Số khe ram": "2x SO-DIMM socket (Nâng cấp tối đa 64GB SDRAM)",
+              "Dung lượng RAM": "16GB",
+              "Cổng giao tiếp": "1x Type-C (USB / DP / Thunderbolt 4) 1x Type-C (USB 3.2 Gen 2 / DP) 1x Type-A USB 3.2 Gen 2 1x HDMI 2.1 (8K @ 60Hz / 4K @ 120Hz) 1x Mic-in/Headphone-out Combo",
+              "Công nghệ màn hình": "Tần số quét 240 Hz Độ phủ màu 100% DCI-P3 Hệ điều hành khi ra mắt Windows 11 Home",
+              "Loại card đồ họa": "NVIDIA GeForce RTX 4060 8GB GDDR6",
+              "Kích thước màn hình": "14 inches",
+              "Độ phân giải màn hình": "2560x1440 (Quad HD)"
+            }
+          },
+          "badge": null,
+          "reason": "Phù hợp 92% theo gu công nghệ và tầm giá bạn tìm kiếm",
+          "keySpecs": {
+            "Loại CPU": "Intel Core i7-13700H 2.4GHz up to 5.0GHz 24MB",
+            "Dung lượng RAM": "16GB",
+            "Loại card đồ họa": "NVIDIA GeForce RTX 4060 8GB GDDR6",
+            "Kích thước màn hình": "14 inches",
+            "Ổ cứng": "1TB NVMe PCIe Gen4x4 SSD (1 khe M.2 NVMe PCIe Gen4)"
+          },
+          "score": 0.92
+        },
+        {
+          "product": {
+            "id": "8386e4ac-b9aa-40c0-9acd-d4424ad32583",
+            "name": "Laptop ASUS ROG Flow Z13 GZ302EA-RU145WS",
+            "slug": "laptop-asus-rog-flow-z13-gz302ea-ru145ws",
+            "sku": "LAP-0015",
+            "brand": "ASUS",
+            "shortDescription": "Asus ROG Flow Z13 GZ302EA-RU145WS là mẫu laptop cao cấp với hiệu năng đầy ấn tượng. Đây là sản phẩm lý tưởng cho game thủ, nhà sáng tạo nội dung và dân công nghệ yêu cầu thiết bị tối ưu cả về hiệu suất lẫn tính linh hoạt.",
+            "description": "• Asus ROG Flow Z13 GZ302EA-RU145WS là mẫu laptop cao cấp với hiệu năng đầy ấn tượng. Đây là sản phẩm lý tưởng cho game thủ, nhà sáng tạo nội dung và dân công nghệ yêu cầu thiết bị tối ưu cả về hiệu suất lẫn tính linh hoạt.\n• Hiệu suất xử lý AI vượt trội nhờ AMD XDNA NPU\n• Laptop Asus ROG Flow Z13 GZ302EA-RU145WS không chỉ mạnh mẽ ở CPU mà còn đặc biệt ấn tượng với khả năng xử lý AI nhờ tích hợp nhân xử lý thần kinh AMD XDNA NPU. Với hiệu năng lên tới 50 TOPS, máy có thể đảm nhiệm các tác vụ AI phức tạp như nhận diện hình ảnh, xử lý ngôn ngữ tự nhiên và học máy ngay trên thiết bị.\n• Video đánh giá",
+            "thumbnailUrl": "https://cdn2.cellphones.com.vn/insecure/rs:fill:0:0/q:100/plain/https://cellphones.com.vn/media/wysiwyg/laptop/Asus/Rog/laptop-asus-rog-flow-z13-gz302ea-ru145ws-7.jpg",
+            "category": {
+              "id": "345c21f9-8d0f-4290-b713-2a7959be5ee5",
+              "name": "Laptop",
+              "slug": "laptop",
+              "description": "Laptop văn phòng, đồ họa và gaming",
+              "imageUrl": "https://placehold.co/600x400?text=Laptop",
+              "displayOrder": 1
+            },
+            "price": 92990000.0,
+            "originalPrice": 94990000.0,
+            "discountPercent": 2,
+            "stockQuantity": 10,
+            "ratingAverage": 0.0,
+            "reviewCount": 0,
+            "featured": false,
+            "hot": false,
+            "onSale": true,
+            "inStock": true,
+            "active": true,
+            "specifications": {
+              "Pin": "70WHrs, 4S1P, 4-cell Li-ion Sạc lại từ 0-50% trong 30 phút",
+              "Loại CPU": "AMD Ryzen AI MAX+ 395 3.0GHz (80MB Cache, up to 5.1GHz, 16 lõi, 32 luồng)",
+              "Loại RAM": "LPDDR5X 8000 On board",
+              "Ổ cứng": "1TB PCIe 4.0 NVMe M.2 SSD (2230)",
+              "Dung lượng RAM": "128GB",
+              "Cổng giao tiếp": "1x USB 3.2 Gen 2 Type-A (10Gbps) 2x Type-C USB 4 hỗ trợ DisplayPort / cung cấp điện (40Gbps) 1x đầu đọc thẻ (microSD) (UHS-II) 1x HDMI 2.1 FRL 1x 3.5mm Combo Audio Jack Built-in 3-microphone array",
+              "Hệ điều hành": "Windows 11 Home + Microsoft Office Home 2024 + Microsoft 365 Basic",
+              "Công nghệ màn hình": "Độ sáng 500nits Độ phủ màu DCI-P3 100% ROG Nebula Display Support Dolby Vision HDR",
+              "Loại card đồ họa": "AMD Radeon Graphics",
+              "Kích thước màn hình": "13.4 inches",
+              "Độ phân giải màn hình": "2560 x 1600 (WQXGA)"
+            }
+          },
+          "badge": null,
+          "reason": "Phù hợp 92% theo gu công nghệ và tầm giá bạn tìm kiếm",
+          "keySpecs": {
+            "Loại CPU": "AMD Ryzen AI MAX+ 395 3.0GHz (80MB Cache, up to 5.1GHz, 16 lõi, 32 luồng)",
+            "Dung lượng RAM": "128GB",
+            "Loại card đồ họa": "AMD Radeon Graphics",
+            "Kích thước màn hình": "13.4 inches",
+            "Ổ cứng": "1TB PCIe 4.0 NVMe M.2 SSD (2230)"
+          },
+          "score": 0.92
+        }
+      ]
+    },
+    "errors": {},
+    "timestamp": "2026-12-01T04:16:53.383623421Z",
+    "path": "/api/v1/recommendations/for-you"
+  },
+  "for_you_latency_ms": 11.02
+}

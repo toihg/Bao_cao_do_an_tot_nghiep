@@ -1,32 +1,32 @@
 \babel@toc {vietnamese}{}\relax 
 \addvspace {10\p@ }
 \addvspace {10\p@ }
-\contentsline {figure}{\numberline {2.1}{\ignorespaces Biểu diễn các đối tượng trong không gian vector}}{7}{figure.2.1}%
-\contentsline {figure}{\numberline {2.2}{\ignorespaces Cấu trúc đồ thị nhiều tầng và quá trình tìm kiếm HNSW}}{10}{figure.2.2}%
+\contentsline {figure}{\numberline {2.1}{\ignorespaces Quy trình biểu diễn dữ liệu sản phẩm thành vector ngữ nghĩa 384 chiều}}{8}{figure.2.1}%
+\contentsline {figure}{\numberline {2.2}{\ignorespaces Minh họa ý nghĩa góc giữa hai vector trong độ đo Cosine Similarity}}{9}{figure.2.2}%
+\contentsline {figure}{\numberline {2.3}{\ignorespaces Cấu trúc đồ thị nhiều tầng và quá trình tìm kiếm HNSW}}{10}{figure.2.3}%
+\contentsline {figure}{\numberline {2.4}{\ignorespaces Đường cong suy giảm trọng số theo chu kỳ bán rã 7 ngày (chưa kết hợp trọng số hành vi và độ mới phiên)}}{14}{figure.2.4}%
+\contentsline {figure}{\numberline {2.5}{\ignorespaces Quy trình tổng hợp hồ sơ sở thích người dùng từ lịch sử tương tác}}{15}{figure.2.5}%
 \addvspace {10\p@ }
-\contentsline {figure}{\numberline {3.1}{\ignorespaces Sơ đồ phân rã chức năng hệ thống TechWiseAI}}{20}{figure.3.1}%
-\contentsline {figure}{\numberline {3.2}{\ignorespaces Sơ đồ Use Case tổng quát hệ thống TechWiseAI}}{21}{figure.3.2}%
-\contentsline {figure}{\numberline {3.3}{\ignorespaces Sơ đồ Use Case xác thực và quản lý tài khoản}}{22}{figure.3.3}%
-\contentsline {figure}{\numberline {3.4}{\ignorespaces Sơ đồ Use Case duyệt và khám phá sản phẩm}}{23}{figure.3.4}%
-\contentsline {figure}{\numberline {3.5}{\ignorespaces Sơ đồ Use Case dịch vụ trí tuệ nhân tạo}}{25}{figure.3.5}%
-\contentsline {figure}{\numberline {3.6}{\ignorespaces Sơ đồ Use Case tương tác và so sánh sản phẩm}}{26}{figure.3.6}%
-\contentsline {figure}{\numberline {3.7}{\ignorespaces Sơ đồ Use Case giỏ hàng và thanh toán}}{27}{figure.3.7}%
-\contentsline {figure}{\numberline {3.8}{\ignorespaces Sơ đồ Use Case tin tức và bài viết}}{28}{figure.3.8}%
-\contentsline {figure}{\numberline {3.9}{\ignorespaces Sơ đồ Use Case quản trị hệ thống}}{30}{figure.3.9}%
-\contentsline {figure}{\numberline {3.10}{\ignorespaces Kiến trúc tổng thể hệ thống TechWiseAI}}{32}{figure.3.10}%
-\contentsline {figure}{\numberline {3.11}{\ignorespaces Sơ đồ thực thể -- liên kết của hệ thống TechWiseAI}}{40}{figure.3.11}%
-\contentsline {figure}{\numberline {3.12}{\ignorespaces Sơ đồ Use Case module gợi ý sản phẩm cá nhân hóa}}{46}{figure.3.12}%
-\contentsline {figure}{\numberline {3.13}{\ignorespaces Sơ đồ hoạt động module gợi ý sản phẩm từ hành vi người dùng}}{47}{figure.3.13}%
-\contentsline {figure}{\numberline {3.14}{\ignorespaces Sơ đồ kiến trúc tổng thể module đề xuất sản phẩm từ hành vi người dùng}}{48}{figure.3.14}%
-\contentsline {figure}{\numberline {3.15}{\ignorespaces Sơ đồ tuần tự module gợi ý sản phẩm dựa trên hành vi người dùng}}{49}{figure.3.15}%
+\contentsline {figure}{\numberline {3.1}{\ignorespaces Kiến trúc tổng thể hệ thống TechWiseAI}}{23}{figure.3.1}%
+\contentsline {figure}{\numberline {3.2}{\ignorespaces Sơ đồ phân rã chức năng tổng quan hệ thống TechWiseAI}}{23}{figure.3.2}%
+\contentsline {figure}{\numberline {3.3}{\ignorespaces Sơ đồ Use Case tổng quát hệ thống TechWiseAI}}{24}{figure.3.3}%
+\contentsline {figure}{\numberline {3.4}{\ignorespaces Sơ đồ thực thể -- liên kết tổng thể của hệ thống TechWiseAI}}{25}{figure.3.4}%
+\contentsline {figure}{\numberline {3.5}{\ignorespaces Kiến trúc tổng thể tầng Frontend hệ thống TechWiseAI}}{26}{figure.3.5}%
+\contentsline {figure}{\numberline {3.6}{\ignorespaces Sơ đồ phân rã chức năng (FDD) module Recommendation System}}{29}{figure.3.6}%
+\contentsline {figure}{\numberline {3.7}{\ignorespaces Sơ đồ Use Case chi tiết module Recommendation System}}{30}{figure.3.7}%
+\contentsline {figure}{\numberline {3.8}{\ignorespaces Sơ đồ kiến trúc chi tiết module Recommendation System}}{31}{figure.3.8}%
+\contentsline {figure}{\numberline {3.9}{\ignorespaces Sơ đồ hoạt động hai luồng xử lý của module Recommendation System}}{32}{figure.3.9}%
+\contentsline {figure}{\numberline {3.10}{\ignorespaces Sơ đồ tuần tự module Recommendation System}}{33}{figure.3.10}%
+\contentsline {figure}{\numberline {3.11}{\ignorespaces Sơ đồ luồng dữ liệu (DFD) module Recommendation System}}{34}{figure.3.11}%
+\contentsline {figure}{\numberline {3.12}{\ignorespaces Sơ đồ thực thể -- liên kết (ERD) riêng của Recommendation System}}{35}{figure.3.12}%
 \addvspace {10\p@ }
-\contentsline {figure}{\numberline {4.1}{\ignorespaces Giao diện đăng ký tài khoản}}{51}{figure.4.1}%
-\contentsline {figure}{\numberline {4.2}{\ignorespaces Giao diện đăng nhập tài khoản}}{52}{figure.4.2}%
-\contentsline {figure}{\numberline {4.3}{\ignorespaces Giao diện danh sách sản phẩm}}{52}{figure.4.3}%
-\contentsline {figure}{\numberline {4.4}{\ignorespaces Giao diện thông tin sản phẩm chi tiết}}{53}{figure.4.4}%
-\contentsline {figure}{\numberline {4.5}{\ignorespaces Giao diện quản lý sản phẩm}}{53}{figure.4.5}%
-\contentsline {figure}{\numberline {4.6}{\ignorespaces Giao diện giỏ hàng}}{54}{figure.4.6}%
-\contentsline {figure}{\numberline {4.7}{\ignorespaces Giao diện đặt hàng}}{54}{figure.4.7}%
-\contentsline {figure}{\numberline {4.8}{\ignorespaces Giao diện đánh giá sản phẩm}}{55}{figure.4.8}%
-\contentsline {figure}{\numberline {4.9}{\ignorespaces Giao diện khu vực gợi ý sản phẩm ``Dành riêng cho bạn'' trên trang chủ}}{56}{figure.4.9}%
+\contentsline {figure}{\numberline {4.1}{\ignorespaces Giao diện đăng nhập tài khoản}}{39}{figure.4.1}%
+\contentsline {figure}{\numberline {4.2}{\ignorespaces Giao diện danh sách và bộ lọc sản phẩm}}{40}{figure.4.2}%
+\contentsline {figure}{\numberline {4.3}{\ignorespaces Giao diện chi tiết sản phẩm (tích hợp cơ chế theo dõi hành vi người dùng)}}{40}{figure.4.3}%
+\contentsline {figure}{\numberline {4.4}{\ignorespaces Giao diện giỏ hàng và đặt hàng}}{41}{figure.4.4}%
+\contentsline {figure}{\numberline {4.5}{\ignorespaces Giao diện đánh giá sản phẩm}}{41}{figure.4.5}%
+\contentsline {figure}{\numberline {4.6}{\ignorespaces Giao diện trang tin tức / blog công nghệ}}{42}{figure.4.6}%
+\contentsline {figure}{\numberline {4.7}{\ignorespaces Giao diện quản trị sản phẩm (hỗ trợ ẩn và xóa mềm)}}{42}{figure.4.7}%
+\contentsline {figure}{\numberline {4.8}{\ignorespaces Ảnh minh họa khu vực ``Dành riêng cho bạn'' trên trang chủ ở trạng thái Cold-Start / phổ biến (chụp từ phiên giao diện khác, không phải kết quả của kịch bản 6 tương tác Laptop trên)}}{45}{figure.4.8}%
+\contentsline {figure}{\numberline {4.9}{\ignorespaces Biểu đồ so sánh Baseline SQL và TechWiseAI Hybrid trên 20 kịch bản mô phỏng}}{50}{figure.4.9}%
 \addvspace {10\p@ }

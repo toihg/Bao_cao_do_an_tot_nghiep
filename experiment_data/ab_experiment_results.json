@@ -1,0 +1,362 @@
+{
+  "num_scenarios": 20,
+  "catalog_size": 582,
+  "Method_A_Baseline": {
+    "Precision@8": 0.8562,
+    "NDCG@8": 0.5518,
+    "Category_Match_Rate": 1.0,
+    "Price_Match_Rate": 0.575,
+    "Response_Time_ms": 0.96,
+    "Duplicate_Rate": 0.0
+  },
+  "Method_B_TechWiseAI": {
+    "Precision@8": 0.9563,
+    "NDCG@8": 0.8673,
+    "Category_Match_Rate": 0.975,
+    "Price_Match_Rate": 0.9,
+    "Response_Time_ms": 19.67,
+    "Duplicate_Rate": 0.0
+  },
+  "per_scenario": [
+    {
+      "scenario": "S01_Laptop_Gaming_RTX",
+      "A": {
+        "p8": 1.0,
+        "ndcg8": 0.333,
+        "cat": 1.0,
+        "price": 0.5,
+        "ms": 1.73
+      },
+      "B": {
+        "p8": 1.0,
+        "ndcg8": 1.0,
+        "cat": 1.0,
+        "price": 1.0,
+        "ms": 32.8
+      }
+    },
+    {
+      "scenario": "S02_Laptop_MacBook",
+      "A": {
+        "p8": 0.5,
+        "ndcg8": 0.212,
+        "cat": 1.0,
+        "price": 0.5,
+        "ms": 1.43
+      },
+      "B": {
+        "p8": 1.0,
+        "ndcg8": 1.0,
+        "cat": 1.0,
+        "price": 1.0,
+        "ms": 35.85
+      }
+    },
+    {
+      "scenario": "S03_Laptop_VanPhong_GiaRe",
+      "A": {
+        "p8": 0.125,
+        "ndcg8": 0.084,
+        "cat": 1.0,
+        "price": 0.0,
+        "ms": 1.52
+      },
+      "B": {
+        "p8": 1.0,
+        "ndcg8": 1.0,
+        "cat": 1.0,
+        "price": 1.0,
+        "ms": 13.83
+      }
+    },
+    {
+      "scenario": "S04_Laptop_DoanhNhan_MongNhe",
+      "A": {
+        "p8": 0.875,
+        "ndcg8": 0.391,
+        "cat": 1.0,
+        "price": 0.5,
+        "ms": 1.44
+      },
+      "B": {
+        "p8": 1.0,
+        "ndcg8": 0.725,
+        "cat": 1.0,
+        "price": 1.0,
+        "ms": 36.21
+      }
+    },
+    {
+      "scenario": "S05_Laptop_RAM_16_32GB",
+      "A": {
+        "p8": 1.0,
+        "ndcg8": 0.524,
+        "cat": 1.0,
+        "price": 0.375,
+        "ms": 1.51
+      },
+      "B": {
+        "p8": 1.0,
+        "ndcg8": 1.0,
+        "cat": 1.0,
+        "price": 1.0,
+        "ms": 30.91
+      }
+    },
+    {
+      "scenario": "S06_Laptop_ManHinh_Lon",
+      "A": {
+        "p8": 0.875,
+        "ndcg8": 0.307,
+        "cat": 1.0,
+        "price": 0.5,
+        "ms": 1.48
+      },
+      "B": {
+        "p8": 1.0,
+        "ndcg8": 1.0,
+        "cat": 1.0,
+        "price": 1.0,
+        "ms": 32.5
+      }
+    },
+    {
+      "scenario": "S07_Laptop_SinhVien_Duoi15Tr",
+      "A": {
+        "p8": 0.875,
+        "ndcg8": 0.318,
+        "cat": 1.0,
+        "price": 0.0,
+        "ms": 1.32
+      },
+      "B": {
+        "p8": 1.0,
+        "ndcg8": 0.352,
+        "cat": 1.0,
+        "price": 0.0,
+        "ms": 31.6
+      }
+    },
+    {
+      "scenario": "S08_Laptop_Workstation_CaoCap",
+      "A": {
+        "p8": 0.875,
+        "ndcg8": 0.808,
+        "cat": 1.0,
+        "price": 0.875,
+        "ms": 1.35
+      },
+      "B": {
+        "p8": 1.0,
+        "ndcg8": 1.0,
+        "cat": 1.0,
+        "price": 1.0,
+        "ms": 21.72
+      }
+    },
+    {
+      "scenario": "S09_DienThoai_iPhone",
+      "A": {
+        "p8": 1.0,
+        "ndcg8": 0.39,
+        "cat": 1.0,
+        "price": 0.625,
+        "ms": 0.79
+      },
+      "B": {
+        "p8": 1.0,
+        "ndcg8": 1.0,
+        "cat": 1.0,
+        "price": 1.0,
+        "ms": 13.16
+      }
+    },
+    {
+      "scenario": "S10_DienThoai_Samsung",
+      "A": {
+        "p8": 0.875,
+        "ndcg8": 0.322,
+        "cat": 1.0,
+        "price": 0.25,
+        "ms": 0.89
+      },
+      "B": {
+        "p8": 1.0,
+        "ndcg8": 0.818,
+        "cat": 1.0,
+        "price": 1.0,
+        "ms": 12.32
+      }
+    },
+    {
+      "scenario": "S11_DienThoai_TamTrung",
+      "A": {
+        "p8": 0.875,
+        "ndcg8": 0.249,
+        "cat": 1.0,
+        "price": 0.0,
+        "ms": 0.77
+      },
+      "B": {
+        "p8": 1.0,
+        "ndcg8": 0.935,
+        "cat": 1.0,
+        "price": 0.875,
+        "ms": 14.16
+      }
+    },
+    {
+      "scenario": "S12_TaiNghe_ChongOn_ANC",
+      "A": {
+        "p8": 1.0,
+        "ndcg8": 0.614,
+        "cat": 1.0,
+        "price": 0.625,
+        "ms": 0.74
+      },
+      "B": {
+        "p8": 0.5,
+        "ndcg8": 0.575,
+        "cat": 0.5,
+        "price": 0.5,
+        "ms": 17.68
+      }
+    },
+    {
+      "scenario": "S13_TaiNghe_TrueWireless",
+      "A": {
+        "p8": 1.0,
+        "ndcg8": 0.821,
+        "cat": 1.0,
+        "price": 0.875,
+        "ms": 0.56
+      },
+      "B": {
+        "p8": 1.0,
+        "ndcg8": 0.916,
+        "cat": 1.0,
+        "price": 1.0,
+        "ms": 13.73
+      }
+    },
+    {
+      "scenario": "S14_TaiNghe_Gaming_ChupTai",
+      "A": {
+        "p8": 1.0,
+        "ndcg8": 0.927,
+        "cat": 1.0,
+        "price": 0.875,
+        "ms": 0.72
+      },
+      "B": {
+        "p8": 1.0,
+        "ndcg8": 0.916,
+        "cat": 1.0,
+        "price": 1.0,
+        "ms": 12.16
+      }
+    },
+    {
+      "scenario": "S15_PhuKien_SacNhanh_PD",
+      "A": {
+        "p8": 1.0,
+        "ndcg8": 1.0,
+        "cat": 1.0,
+        "price": 1.0,
+        "ms": 0.5
+      },
+      "B": {
+        "p8": 1.0,
+        "ndcg8": 1.0,
+        "cat": 1.0,
+        "price": 1.0,
+        "ms": 11.07
+      }
+    },
+    {
+      "scenario": "S16_PhuKien_CapSac_Hub",
+      "A": {
+        "p8": 1.0,
+        "ndcg8": 1.0,
+        "cat": 1.0,
+        "price": 1.0,
+        "ms": 0.37
+      },
+      "B": {
+        "p8": 1.0,
+        "ndcg8": 1.0,
+        "cat": 1.0,
+        "price": 1.0,
+        "ms": 10.98
+      }
+    },
+    {
+      "scenario": "S17_MayAnh_Mirrorless",
+      "A": {
+        "p8": 1.0,
+        "ndcg8": 0.927,
+        "cat": 1.0,
+        "price": 0.875,
+        "ms": 0.45
+      },
+      "B": {
+        "p8": 1.0,
+        "ndcg8": 1.0,
+        "cat": 1.0,
+        "price": 1.0,
+        "ms": 12.55
+      }
+    },
+    {
+      "scenario": "S18_MayAnh_ActionCam_Vlog",
+      "A": {
+        "p8": 0.625,
+        "ndcg8": 0.605,
+        "cat": 1.0,
+        "price": 0.625,
+        "ms": 0.6
+      },
+      "B": {
+        "p8": 0.75,
+        "ndcg8": 0.649,
+        "cat": 1.0,
+        "price": 0.75,
+        "ms": 11.83
+      }
+    },
+    {
+      "scenario": "S19_LinhKien_SSD_RAM",
+      "A": {
+        "p8": 0.875,
+        "ndcg8": 0.749,
+        "cat": 1.0,
+        "price": 0.75,
+        "ms": 0.56
+      },
+      "B": {
+        "p8": 1.0,
+        "ndcg8": 1.0,
+        "cat": 1.0,
+        "price": 1.0,
+        "ms": 10.59
+      }
+    },
+    {
+      "scenario": "S20_LinhKien_Card_CPU",
+      "A": {
+        "p8": 0.75,
+        "ndcg8": 0.455,
+        "cat": 1.0,
+        "price": 0.75,
+        "ms": 0.51
+      },
+      "B": {
+        "p8": 0.875,
+        "ndcg8": 0.46,
+        "cat": 1.0,
+        "price": 0.875,
+        "ms": 17.8
+      }
+    }
+  ]
+}

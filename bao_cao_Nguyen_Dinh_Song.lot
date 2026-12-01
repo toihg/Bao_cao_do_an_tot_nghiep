@@ -2,9 +2,23 @@
 \contentsline {table}{\numberline {1}{\ignorespaces Phân chia công việc trong nhóm đồ án TechWiseAI}}{IV}{table.0.1}%
 \addvspace {10\p@ }
 \addvspace {10\p@ }
-\contentsline {table}{\numberline {2.1}{\ignorespaces Bảng trọng số các loại hành vi tương tác của người dùng}}{13}{table.2.1}%
+\contentsline {table}{\numberline {2.1}{\ignorespaces So sánh các phương pháp hệ thống gợi ý trong bối cảnh TechWiseAI}}{6}{table.2.1}%
+\contentsline {table}{\numberline {2.2}{\ignorespaces Bảng trọng số hành vi và cơ chế lọc nhiễu thực tế}}{12}{table.2.2}%
+\contentsline {table}{\numberline {2.3}{\ignorespaces Quy tắc xác định hệ số mật độ ý định $\alpha _c$ theo nhóm danh mục}}{14}{table.2.3}%
+\contentsline {table}{\numberline {2.4}{\ignorespaces Thông tin sản phẩm trong ví dụ minh họa}}{19}{table.2.4}%
+\contentsline {table}{\numberline {2.5}{\ignorespaces Các vector embedding 4 chiều giả định (đã chuẩn hóa $L_2$)}}{19}{table.2.5}%
+\contentsline {table}{\numberline {2.6}{\ignorespaces Lịch sử tương tác của người dùng $U$ trong ví dụ minh họa}}{19}{table.2.6}%
+\contentsline {table}{\numberline {2.7}{\ignorespaces Trọng số từng tương tác sau suy giảm thời gian và độ mới phiên}}{20}{table.2.7}%
+\contentsline {table}{\numberline {2.8}{\ignorespaces Kết quả xếp hạng Hybrid Ranking cho hai ứng viên minh họa}}{21}{table.2.8}%
 \addvspace {10\p@ }
+\contentsline {table}{\numberline {3.1}{\ignorespaces Đặc tả thiết kế nghiệp vụ các chức năng Backend cá nhân}}{28}{table.3.1}%
+\contentsline {table}{\numberline {3.2}{Đặc tả dữ liệu các bảng phục vụ Recommendation System}}{36}{table.3.2}%
 \addvspace {10\p@ }
-\contentsline {table}{\numberline {4.1}{\ignorespaces Kiểm thử các chức năng nghiệp vụ}}{57}{table.4.1}%
-\contentsline {table}{\numberline {4.2}{\ignorespaces Kiểm thử module gợi ý sản phẩm cá nhân hóa}}{57}{table.4.2}%
+\contentsline {table}{\numberline {4.1}{\ignorespaces Môi trường và phiên bản công nghệ xác minh từ mã nguồn}}{38}{table.4.1}%
+\contentsline {table}{\numberline {4.2}{\ignorespaces Kết quả truy xuất ứng viên (Retrieval) theo độ tương đồng Cosine}}{44}{table.4.2}%
+\contentsline {table}{\numberline {4.3}{\ignorespaces Kết quả xếp hạng đa tiêu chí (Hybrid Ranking) cho 5 ứng viên trên}}{45}{table.4.3}%
+\contentsline {table}{\numberline {4.4}{Bảng kiểm thử chức năng module Recommendation System (15 kịch bản)}}{46}{table.4.4}%
+\contentsline {table}{\numberline {4.5}{\ignorespaces Kiểm thử các chức năng Frontend và Backend cá nhân}}{48}{table.4.5}%
+\contentsline {table}{\numberline {4.6}{\ignorespaces Kết quả thực nghiệm trên 582 sản phẩm và 20 kịch bản mô phỏng}}{50}{table.4.6}%
 \addvspace {10\p@ }
+\contentsline {table}{\numberline {A.1}{Bảng đối chiếu chức năng với thành phần mã nguồn thực tế}}{55}{table.Alph0.1}%

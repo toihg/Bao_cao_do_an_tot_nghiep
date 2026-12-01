@@ -1,0 +1,1527 @@
+\documentclass[a4paper,12pt]{report}
+\usepackage[utf8]{inputenc}
+\usepackage[T5]{fontenc}
+\usepackage[fontsize=12pt]{scrextend}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage[vietnamese]{babel}
+\addto\captionsvietnamese{%
+    \renewcommand{\contentsname}{MỤC LỤC}%
+    \renewcommand{\listfigurename}{DANH SÁCH HÌNH VẼ}%
+    \renewcommand{\listtablename}{DANH SÁCH BẢNG}%
+    \renewcommand{\bibname}{TÀI LIỆU THAM KHẢO}%
+}
+\usepackage[paperheight=29.7cm, paperwidth=21cm, top=2.5cm, bottom=2.5cm, left=3cm, right=2cm]{geometry}
+\usepackage{times}
+\usepackage{setspace}
+\onehalfspacing
+\setlength{\parindent}{1cm}
+\setlength{\parskip}{0.25em}
+
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage{tikz}
+\usetikzlibrary{calc}
+\usepackage{listings}
+\usepackage{pdflscape}
+\usepackage[most]{tcolorbox}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{tabularx}
+\usepackage{longtable}
+\usepackage{colortbl}
+\usepackage{xcolor}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\usepackage[nottoc]{tocbibind}
+
+\setcounter{secnumdepth}{3}
+\setcounter{tocdepth}{3}
+
+% Định dạng tiêu đề Chương căn giữa theo mẫu ĐHXD
+\titleformat{\chapter}[display]
+  {\normalfont\fontsize{16pt}{20pt}\selectfont\bfseries\centering}
+  {\MakeUppercase{\chaptertitlename}\ \thechapter}
+  {8pt}
+  {\MakeUppercase}
+\titlespacing*{\chapter}{0pt}{-10pt}{20pt}
+
+% Định dạng tiêu đề Mục (1.1, 1.1.1) theo mẫu ĐHXD
+\titleformat{\section}
+  {\normalfont\fontsize{13pt}{17pt}\selectfont\bfseries}
+  {\thesection}
+  {1em}
+  {}
+\titleformat{\subsection}
+  {\normalfont\fontsize{12pt}{16pt}\selectfont\bfseries}
+  {\thesubsection}
+  {1em}
+  {}
+\titleformat{\subsubsection}
+  {\normalfont\fontsize{12pt}{16pt}\selectfont\bfseries\itshape}
+  {\thesubsubsection}
+  {1em}
+  {}
+
+% Header / Footer theo mẫu ĐHXD
+\setlength{\headheight}{15pt}
+\fancypagestyle{fancy}{
+  \fancyhf{}
+  \fancyhead[L]{\fontsize{10pt}{12pt}\selectfont \leftmark}
+  \fancyfoot[R]{\fontsize{11pt}{13pt}\selectfont \thepage}
+  \renewcommand{\headrulewidth}{0.4pt}
+  \renewcommand{\footrulewidth}{0pt}
+}
+\pagestyle{fancy}
+\renewcommand{\chaptermark}[1]{\markboth{\MakeUppercase{\chaptername\ \thechapter.\ #1}}{}}
+\renewcommand{\sectionmark}[1]{}
+
+\fancypagestyle{plain}{
+  \fancyhf{}
+  \fancyfoot[R]{\fontsize{11pt}{13pt}\selectfont \thepage}
+  \renewcommand{\headrulewidth}{0pt}
+  \renewcommand{\footrulewidth}{0pt}
+}
+
+\definecolor{dkgreen}{rgb}{0,0.6,0}
+\definecolor{gray}{rgb}{0.5,0.5,0.5}
+\definecolor{mauve}{rgb}{0.58,0,0.82}
+\definecolor{lightgray}{RGB}{230, 230, 230}
+
+\newtcolorbox{mycodebox}{
+  colback=gray!10,
+  colframe=gray!10,
+  arc=4pt,
+  boxrule=0pt,
+  left=12pt, right=12pt, top=10pt, bottom=10pt
+}
+
+\lstset{frame=tb,
+  language=Python,
+  aboveskip=3mm,
+  belowskip=3mm,
+  showstringspaces=false,
+  columns=flexible,
+  basicstyle={\small\ttfamily},
+  numbers=none,
+  numberstyle=\tiny\color{gray},
+  keywordstyle=\color{blue},
+  commentstyle=\color{dkgreen},
+  stringstyle=\color{mauve},
+  breaklines=true,
+  breakatwhitespace=true,
+  tabsize=3
+}
+
+\usepackage[hidelinks,plainpages=false,pdfpagelabels]{hyperref}
+\usepackage[figure,table]{hypcap}
+
+\newcommand{\draworigcoverframe}{
+\begin{tikzpicture}[overlay,remember picture]
+% Khung ngoài
+\draw[line width=3pt]
+    ($ (current page.north west) + (2.5cm,-2.5cm) $)
+    rectangle
+    ($ (current page.south east) + (-2.5cm,2.5cm) $);
+% Khung trong
+\draw[line width=0.5pt]
+    ($ (current page.north west) + (2.6cm,-2.6cm) $)
+    rectangle
+    ($ (current page.south east) + (-2.6cm,2.6cm) $);
+\end{tikzpicture}
+}
+
+\begin{document}
+\sloppy
+
+% ==================== TRANG BÌA CHÍNH (ĐỊNH DẠNG GỐC) ====================
+\begin{titlepage}
+\thispagestyle{empty}
+\draworigcoverframe
+
+\begin{center}
+\textbf{\vspace{0.1cm}\fontsize{16pt}{0pt}\selectfont TRƯỜNG ĐẠI HỌC XÂY DỰNG HÀ NỘI}\\
+\textbf{\fontsize{16pt}{0pt}\selectfont KHOA CÔNG NGHỆ THÔNG TIN}
+
+\vspace{1cm}
+\includegraphics[width=2.5cm, height=2.5cm]{Image/911px-LOGO_DHXD.png}
+
+\vspace{1.2cm}
+\textbf{\fontsize{16pt}{20pt}\selectfont NGUYỄN ĐÌNH SÔNG}
+
+\vspace{1.5cm}
+\textbf{\fontsize{30pt}{0pt}\selectfont ĐỒ ÁN TỐT NGHIỆP}\\
+
+\vspace{16pt}
+\parbox{0.9\textwidth}{
+    \centering
+    \fontsize{18pt}{22pt}\selectfont
+    \textbf{XÂY DỰNG WEBSITE THƯƠNG MẠI ĐIỆN TỬ SẢN PHẨM CÔNG NGHỆ TÍCH HỢP\\TRÍ TUỆ NHÂN TẠO HỖ TRỢ TÌM KIẾM, \\TƯ VẤN VÀ GỢI Ý SẢN PHẨM}
+}
+
+\vspace{1.5cm}
+\fontsize{14pt}{20pt}\selectfont
+Ngành: Công nghệ thông tin\\
+Chuyên ngành: Khoa học máy tính
+\end{center}
+
+\vfill
+\begin{center}
+\fontsize{14pt}{0pt}\selectfont Hà Nội, 08 - 2026
+\end{center}
+\vspace{0.8cm}
+\end{titlepage}
+
+% ==================== TRANG BÌA PHỤ (ĐỊNH DẠNG GỐC) ====================
+\begin{titlepage}
+\thispagestyle{empty}
+\draworigcoverframe
+
+\begin{center}
+\textbf{\vspace{0.1cm}\fontsize{16pt}{0pt}\selectfont TRƯỜNG ĐẠI HỌC XÂY DỰNG HÀ NỘI}\\
+\textbf{\fontsize{16pt}{0pt}\selectfont KHOA CÔNG NGHỆ THÔNG TIN}
+
+\vspace{0.8cm}
+\includegraphics[width=2.5cm, height=2.5cm]{Image/911px-LOGO_DHXD.png}
+
+\vspace{2cm}
+\textbf{\fontsize{30pt}{0pt}\selectfont ĐỒ ÁN TỐT NGHIỆP}\\
+
+\vspace{12pt}
+\parbox{0.9\textwidth}{
+    \centering
+    \fontsize{18pt}{22pt}\selectfont
+    \textbf{XÂY DỰNG WEBSITE THƯƠNG MẠI ĐIỆN TỬ SẢN PHẨM CÔNG NGHỆ TÍCH HỢP\\TRÍ TUỆ NHÂN TẠO HỖ TRỢ TÌM KIẾM, \\TƯ VẤN VÀ GỢI Ý SẢN PHẨM}
+}
+\end{center}
+
+\vspace{1.5cm}
+\begin{center}
+\fontsize{14pt}{20pt}\selectfont
+\renewcommand{\arraystretch}{1.4}
+\begin{tabular}{@{}l @{\hspace{0.5cm}} l@{}}
+Giảng viên hướng dẫn: & Ths. Lê Văn Minh \\
+Chuyên ngành:         & Khoa học máy tính \\
+Sinh viên thực hiện:  & Nguyễn Đình Sông \hspace{1cm} 0271067 \\
+\end{tabular}\\[0.6cm]
+\fontsize{12pt}{16pt}\selectfont
+\textit{(Báo cáo cá nhân -- Đồ án nhóm cùng Phạm Hồng Quân, Hoàng Văn Tới)}
+\end{center}
+\begin{center}
+\vspace{1.2cm}
+\fontsize{14pt}{0pt}\selectfont Hà Nội, 08 - 2026
+\end{center}
+\end{titlepage}
+
+% ==================== NHẬN XÉT CỦA NGƯỜI HƯỚNG DẪN ====================
+\newpage
+\thispagestyle{empty}
+\noindent
+\begin{minipage}[t]{0.49\textwidth}
+\centering
+\fontsize{10.5pt}{13pt}\selectfont
+\textbf{TRƯỜNG ĐẠI HỌC XÂY DỰNG HÀ NỘI}\\
+\textbf{KHOA CÔNG NGHỆ THÔNG TIN}\\
+\rule{4.5cm}{0.4pt}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.49\textwidth}
+\centering
+\fontsize{10.5pt}{13pt}\selectfont
+\textbf{CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM}\\
+\textbf{Độc lập -- Tự do -- Hạnh phúc}\\
+\rule{4.5cm}{0.4pt}
+\end{minipage}
+
+\vspace{1.2cm}
+\begin{center}
+\fontsize{16pt}{20pt}\selectfont \textbf{NHẬN XÉT CỦA NGƯỜI HƯỚNG DẪN}
+\end{center}
+\vspace{0.5cm}
+
+\noindent
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{4.0cm}>{\raggedright\arraybackslash}p{4.6cm}>{\raggedright\arraybackslash}p{3.2cm}>{\raggedright\arraybackslash}p{3.8cm}@{}}
+Họ và tên sinh viên: & Nguyễn Đình Sông & Mã SV: & 0271067 \\
+Lớp: & 67CNCS & Khóa: & 67 \\
+Ngành: & Công nghệ thông tin & Chuyên ngành: & Khoa học máy tính \\
+\end{tabular}
+
+\noindent\textbf{Tên đề tài ĐATN:} Xây dựng website thương mại điện tử sản phẩm công nghệ tích hợp trí tuệ nhân tạo hỗ trợ tìm kiếm, tư vấn và gợi ý sản phẩm \textit{(Phần thực hiện cá nhân: Giao diện người dùng và Hệ thống gợi ý sản phẩm cá nhân hóa)}.
+
+% ==================== NHIỆM VỤ ĐỒ ÁN TỐT NGHIỆP ====================
+\newpage
+\pagestyle{empty}
+\noindent
+\begin{minipage}[t]{0.49\textwidth}
+\centering
+\fontsize{10.5pt}{13pt}\selectfont
+\textbf{TRƯỜNG ĐẠI HỌC XÂY DỰNG HÀ NỘI}\\
+\textbf{KHOA CÔNG NGHỆ THÔNG TIN}\\
+\rule{4.5cm}{0.4pt}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.49\textwidth}
+\centering
+\fontsize{10.5pt}{13pt}\selectfont
+\textbf{CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM}\\
+\textbf{Độc lập -- Tự do -- Hạnh phúc}\\
+\rule{4.5cm}{0.4pt}
+\end{minipage}
+
+\vspace{0.5cm}
+\begin{center}
+\fontsize{14pt}{18pt}\selectfont \textbf{NHIỆM VỤ ĐỒ ÁN TỐT NGHIỆP}\\
+\fontsize{11pt}{14pt}\selectfont \textit{(Ban hành kèm theo Quyết định số 483/QĐ-ĐHXDHN ngày 20 tháng 03 năm 2026\\
+của Hiệu trưởng Trường Đại học Xây dựng Hà Nội)}
+\end{center}
+\vspace{0.2cm}
+
+{\fontsize{10.5pt}{13pt}\selectfont
+\noindent
+\begin{tabular}{|p{3.5cm}|p{4.5cm}|p{3.0cm}|p{3.8cm}|}
+\hline
+Họ và tên sinh viên: & Nguyễn Đình Sông & Mã SV: & 0271067 \\ \hline
+Lớp: & 67CNCS & Khóa: & 67 \\ \hline
+Ngành/Chuyên ngành: & Khoa học máy tính & Hệ đào tạo: & Cử nhân \\ \hline
+Tên đề tài ĐATN: & \multicolumn{3}{p{11.7cm}|}{Xây dựng website thương mại điện tử sản phẩm công nghệ tích hợp trí tuệ nhân tạo hỗ trợ tìm kiếm, tư vấn và gợi ý sản phẩm} \\ \hline
+Khoa: & Công nghệ thông tin & Nhóm chuyên môn: & \\ \hline
+GV hướng dẫn: & ThS. Lê Văn Minh & Email/ĐT: & \\ \hline
+Thời gian thực hiện: & 15 tuần & Đợt ĐATN: & Đợt 1 năm học 2026 - 2027 \\ \hline
+\end{tabular}
+}
+
+\vspace{0.3cm}
+{\fontsize{11pt}{14.5pt}\selectfont
+\noindent\textbf{1. Mục tiêu và yêu cầu của ĐATN:}\\
+\textbf{-- Mục tiêu:} Xây dựng website thương mại điện tử bán các sản phẩm công nghệ, tích hợp trí tuệ nhân tạo hỗ trợ tìm kiếm thông minh, tư vấn và cá nhân hóa sản phẩm.\\
+\textbf{-- Yêu cầu:} Hoàn thiện đầy đủ các chức năng của trang thương mại điện tử (danh mục, giỏ hàng, thanh toán, quản lý đơn hàng); tích hợp các mô hình AI chạy ổn định; nộp báo cáo thuyết minh, mã nguồn và slide bảo vệ đúng hạn.
+
+\vspace{0.2cm}
+\noindent\textbf{2. Phạm vi, nội dung công việc và sản phẩm cần nộp:}\\
+\textbf{-- Phạm vi và nội dung công việc:}
+\begin{itemize}\setlength\itemsep{2pt}
+    \item \textbf{Khảo sát \& Phân tích:} Phân tích quy trình kinh doanh thiết bị công nghệ; phân tích yêu cầu chức năng, phi chức năng và kiến trúc tích hợp dịch vụ AI.
+    \item \textbf{Thiết kế hệ thống:} Thiết kế sơ đồ Use Case, Sequence Diagram, kiến trúc Web API, cơ sở dữ liệu quan hệ và lưu trữ dữ liệu hành vi người dùng.
+    \item \textbf{Lập trình \& Triển khai:} Xây dựng Backend RESTful API (nghiệp vụ bán hàng, giao dịch, phân quyền JWT), Frontend Next.js (giao diện người dùng và quản trị) và AI Module (tìm kiếm thông minh, tư vấn RAG và gợi ý sản phẩm cá nhân hóa).
+    \item \textbf{Kiểm thử \& Tối ưu:} Kiểm thử chức năng, đánh giá độ chính xác của mô hình gợi ý/tư vấn và tối ưu tốc độ phản hồi của hệ thống.
+\end{itemize}
+\noindent\textbf{-- Sản phẩm cần nộp:} Báo cáo đồ án, toàn bộ mã nguồn hệ thống web và các module AI, file script cơ sở dữ liệu.
+
+\vspace{0.2cm}
+\noindent\textbf{3. Dữ liệu đầu vào, giả thiết, tiêu chuẩn/quy chuẩn, phần mềm/công cụ sử dụng:}\\
+\textbf{-- Dữ liệu đầu vào và giả thiết:} Danh mục dữ liệu sản phẩm công nghệ (thông số kỹ thuật, hình ảnh, giá cả), dữ liệu mẫu về đơn hàng và lịch sử tương tác/đánh giá của người dùng.\\
+\textbf{-- Quy chuẩn:} Quy chuẩn trình bày báo cáo ĐATN của Trường Đại học Xây dựng Hà Nội; chuẩn thiết kế RESTful API.\\
+\textbf{-- Công nghệ/ Phần mềm sử dụng:} Java Spring Boot, PostgreSQL/pgvector, Next.js, Tailwind CSS, Python FastAPI, Git, Postman, VS Code.
+
+\vspace{0.2cm}
+\noindent\textbf{4. Kế hoạch/mốc tiến độ dự kiến:}
+\begin{center}
+\fontsize{10pt}{12.5pt}\selectfont
+\renewcommand{\arraystretch}{1.25}
+\begin{tabular}{|>{\centering\arraybackslash}p{0.8cm}|>{\raggedright\arraybackslash}p{7.6cm}|>{\centering\arraybackslash}p{2.4cm}|>{\raggedright\arraybackslash}p{3.8cm}|}
+\hline
+\textbf{STT} & \textbf{Kế hoạch\textsuperscript{*}} & \textbf{Thời gian (Mốc)} & \textbf{Ghi chú} \\ \hline
+1 & Khảo sát đề tài, xác định mục tiêu, phạm vi và yêu cầu nghiệp vụ; tìm hiểu công nghệ & Tuần 1 -- Tuần 2 & Làm việc nhóm, phân chia công việc \\ \hline
+2 & Phân tích chức năng, thiết kế kiến trúc hệ thống, Use Case, Sequence Diagram và CSDL & Tuần 3 & Thiết kế chung \\ \hline
+3 & Xây dựng giao diện Frontend cơ bản (trang chủ, danh mục, sản phẩm) và API nền tảng & Tuần 4 -- Tuần 6 & Thực hiện theo phân chia công việc \\ \hline
+4 & Hoàn thiện luồng nghiệp vụ thương mại điện tử (giỏ hàng, đặt hàng, thanh toán VNPay, quản trị) & Tuần 7 -- Tuần 8 & Thực hiện theo phân chia công việc \\ \hline
+5 & Xây dựng và tích hợp các chức năng bổ trợ (quên mật khẩu, đánh giá, blog) và module AI gợi ý cá nhân hóa & Tuần 9 -- Tuần 12 & Phối hợp Backend, Frontend và AI Service \\ \hline
+6 & Tích hợp toàn hệ thống, kiểm thử chức năng, đánh giá hiệu năng và sửa lỗi & Tuần 13 -- Tuần 14 & Kiểm thử tích hợp toàn luồng \\ \hline
+7 & Hoàn thiện báo cáo đồ án, slide thuyết trình và bảo vệ đồ án & Tuần 15 & Bảo vệ đồ án \\ \hline
+\end{tabular}
+\end{center}
+
+\noindent\textbf{5. \textsuperscript{*}Khối lượng/sản phẩm dự kiến đạt được tại các mốc.}
+\vspace{0.4cm}
+
+\noindent
+\begin{minipage}[t]{0.32\textwidth}
+\centering
+\textbf{Sinh viên}\\
+\textit{(Ký, ghi rõ họ tên)}\\[1.6cm]
+Nguyễn Đình Sông
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.32\textwidth}
+\centering
+\textbf{GV hướng dẫn}\\
+\textit{(Ký, ghi rõ họ tên)}\\[1.6cm]
+ThS. Lê Văn Minh
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.32\textwidth}
+\centering
+\textbf{Chủ tịch Hội đồng}\\
+\textit{(Ký, ghi rõ họ tên)}
+\end{minipage}
+}
+
+% ==================== PHẦN ĐẦU ĐÁNH SỐ LA MÃ ====================
+\newpage
+\pagenumbering{Roman}
+\pagestyle{plain}
+
+% --- LỜI CẢM ƠN ---
+\begin{center}
+    \fontsize{16pt}{20pt}\selectfont \textbf{LỜI CẢM ƠN}
+\end{center}
+\addcontentsline{toc}{chapter}{LỜI CẢM ƠN}
+\vspace{0.4cm}
+
+Trong suốt quá trình học tập và thực hiện đồ án tốt nghiệp, em đã nhận được sự quan tâm, hướng dẫn và hỗ trợ quý báu từ quý thầy cô, gia đình và bạn bè. Đây là nguồn động viên to lớn giúp em vượt qua những khó khăn và hoàn thành đồ án.
+
+Trước hết, em xin gửi lời cảm ơn chân thành đến quý thầy cô Khoa Công nghệ Thông tin -- Trường Đại học Xây dựng Hà Nội đã tận tình giảng dạy, truyền đạt những kiến thức nền tảng và kinh nghiệm quý báu trong suốt quá trình học tập.
+
+Đặc biệt, em xin bày tỏ lòng biết ơn sâu sắc đến ThS. Lê Văn Minh, người đã tận tình hướng dẫn, định hướng và đưa ra những ý kiến đóng góp quý báu, giúp em và các thành viên trong nhóm từng bước giải quyết khó khăn và hoàn thiện đồ án. Em cũng cảm ơn các bạn trong nhóm đồ án (Phạm Hồng Quân và Hoàng Văn Tới) đã cùng phối hợp thiết kế hệ thống và tích hợp các chức năng.
+
+Bên cạnh đó, em xin cảm ơn gia đình và bạn bè đã luôn động viên, hỗ trợ và tạo điều kiện thuận lợi trong suốt quá trình thực hiện đồ án.
+
+Mặc dù đã nỗ lực nghiên cứu và hoàn thiện, nhưng do kiến thức, kinh nghiệm thực tế và thời gian thực hiện còn hạn chế, đồ án khó tránh khỏi những thiếu sót. Em rất mong nhận được những ý kiến đóng góp từ quý thầy cô để tiếp tục hoàn thiện hơn trong tương lai.
+
+Em xin chân thành cảm ơn!
+
+\vspace{0.8cm}
+\noindent\hfill
+\begin{minipage}{7.8cm}
+\centering
+\textit{Hà Nội, ngày \dots\ tháng \dots\ năm 2026}\\
+Sinh viên thực hiện\\[1.5cm]
+Nguyễn Đình Sông
+\end{minipage}
+
+% --- TÓM TẮT NỘI DUNG ĐỒ ÁN ---
+\newpage
+\begin{center}
+    \fontsize{16pt}{20pt}\selectfont \textbf{TÓM TẮT NỘI DUNG ĐỒ ÁN}
+\end{center}
+\addcontentsline{toc}{chapter}{TÓM TẮT NỘI DUNG ĐỒ ÁN}
+\vspace{0.3cm}
+
+\noindent\textbf{Tên đề tài:} Xây dựng website thương mại điện tử sản phẩm công nghệ tích hợp trí tuệ nhân tạo hỗ trợ tìm kiếm, tư vấn và gợi ý sản phẩm.\\
+\noindent\textbf{Sinh viên thực hiện:} Nguyễn Đình Sông \hfill \textbf{Mã số sinh viên:} 0271067\\
+\noindent\textbf{Giảng viên hướng dẫn:} ThS. Lê Văn Minh\\[0.4cm]
+
+Thương mại điện tử cho các sản phẩm công nghệ đòi hỏi trải nghiệm tìm kiếm, so sánh và cá nhân hóa cao do sự đa dạng về mẫu mã, cấu hình và mức giá. Trong khuôn khổ đồ án nhóm TechWiseAI, báo cáo cá nhân này trình bày phần thiết kế và triển khai tầng giao diện người dùng cùng hệ thống gợi ý sản phẩm cá nhân hóa dựa trên hành vi người dùng.
+
+Về giao diện người dùng (Frontend), hệ thống được xây dựng bằng Next.js, React và TypeScript cho cả hai phân hệ khách hàng (trang chủ, cửa hàng, lọc/tìm kiếm, so sánh, yêu thích, chi tiết sản phẩm, giỏ hàng, thanh toán VNPay, đánh giá, tin tức/blog, đăng nhập/đăng ký/quên mật khẩu) và quản trị viên (quản lý sản phẩm, danh mục, đơn hàng, đánh giá, bài viết, người dùng). Về hệ thống gợi ý cá nhân hóa, module kết hợp Spring Boot, dịch vụ Python FastAPI và PostgreSQL/pgvector với mô hình nhúng \texttt{all-MiniLM-L6-v2} (384 chiều), thực hiện thu thập sự kiện hành vi, khử trùng lặp 15 giây, gộp lượt xem trong 30 phút, giảm trọng số lượt xem lướt nhanh dưới 3 giây, áp dụng hàm suy giảm bán rã 7 ngày và cơ chế thích ứng động 3 chế độ (\texttt{COLD\_START}, \texttt{EXPLORING}, \texttt{PERSONALIZED}).
+
+Kết quả triển khai, kiểm thử chức năng và thực nghiệm so sánh trên danh mục 582 sản phẩm cho thấy giao diện hoạt động ổn định, đáp ứng đầy đủ các luồng nghiệp vụ mua sắm và quản trị; module gợi ý sản phẩm xử lý hiệu quả cả khách vãng lai lẫn khách hàng đăng nhập, loại trừ sản phẩm đã mua trong 30 ngày và đạt Precision@8 là $95{,}63\%$, NDCG@8 là $0{,}8673$ trên 20 kịch bản hành vi mô phỏng.
+
+\vspace{0.3cm}
+\noindent\textbf{Từ khóa:} Thương mại điện tử, Next.js, hệ thống gợi ý cá nhân hóa, hành vi người dùng, pgvector, HNSW, all-MiniLM-L6-v2.
+
+% --- LỜI CAM ĐOAN ---
+\newpage
+\begin{center}
+    \fontsize{16pt}{20pt}\selectfont \textbf{LỜI CAM ĐOAN}
+\end{center}
+\addcontentsline{toc}{chapter}{LỜI CAM ĐOAN}
+\vspace{0.4cm}
+
+Em xin cam đoan báo cáo đồ án tốt nghiệp này là kết quả học tập, nghiên cứu và triển khai thực tế của bản thân dưới sự hướng dẫn của ThS. Lê Văn Minh, trong khuôn khổ đồ án nhóm TechWiseAI. Các nội dung công việc cá nhân (tầng giao diện người dùng Next.js, module gợi ý sản phẩm cá nhân hóa và các chức năng backend hỗ trợ liên quan) đều do em trực tiếp thiết kế, lập trình và kiểm thử. Các phần kiến trúc tổng thể và bảng phân công chung của nhóm được trình bày trung thực nhằm làm rõ bối cảnh hệ thống.
+
+Em xin chịu trách nhiệm về tính trung thực và nguyên bản của toàn bộ nội dung báo cáo theo quy định của Nhà trường.
+
+\vspace{0.8cm}
+\noindent\hfill
+\begin{minipage}{7.8cm}
+\centering
+\textit{Hà Nội, ngày \dots\ tháng \dots\ năm 2026}\\
+Sinh viên thực hiện\\
+\textit{(Ký và ghi rõ họ tên)}\\[1.5cm]
+Nguyễn Đình Sông
+\end{minipage}
+
+% --- BẢNG PHÂN CHIA CÔNG VIỆC ---
+\newpage
+\begin{center}
+    \fontsize{16pt}{20pt}\selectfont \textbf{BẢNG PHÂN CHIA CÔNG VIỆC NHÓM}
+\end{center}
+\addcontentsline{toc}{chapter}{BẢNG PHÂN CHIA CÔNG VIỆC NHÓM}
+\vspace{0.3cm}
+
+\begin{table}[htbp]
+    \centering
+    \caption{Phân chia công việc trong nhóm đồ án TechWiseAI}
+    \label{tab:phan-chia-cong-viec}
+    \renewcommand{\arraystretch}{1.4}
+    \begin{tabular}{|c|>{\raggedright\arraybackslash}p{3.5cm}|>{\raggedright\arraybackslash}p{9.2cm}|}
+        \hline
+        \textbf{STT} &
+        \textbf{Thành viên} &
+        \textbf{Công việc phụ trách} \\
+        \hline
+        1 & Nguyễn Đình Sông &
+        \textbf{Frontend:} Xây dựng toàn bộ giao diện hệ thống (trang chủ, cửa hàng, chi tiết sản phẩm, thanh toán, đăng nhập/đăng ký, quản trị admin, blog, đánh giá sản phẩm).\newline
+        \textbf{Backend:} Xây dựng chức năng đề xuất sản phẩm theo hành vi, quên mật khẩu, blog, đánh giá sản phẩm và ẩn/xóa mềm sản phẩm.\newline
+        \textbf{AI:} Xây dựng module gợi ý sản phẩm cá nhân hóa dựa trên hành vi người dùng. \\
+        \hline
+        2 & Phạm Hồng Quân &
+        \textbf{Backend:} Xây dựng backend nghiệp vụ chính (xác thực người dùng, sản phẩm, danh mục, yêu thích, giỏ hàng, đơn hàng, thanh toán).\newline
+        \textbf{Frontend \& AI:} Xây dựng giao diện và module tìm kiếm sản phẩm bằng hình ảnh. \\
+        \hline
+        3 & Hoàng Văn Tới &
+        \textbf{Backend \& Frontend:} API tích hợp và giao diện chatbot.\newline
+        \textbf{AI \& Dữ liệu:} Xây dựng chatbot tư vấn RAG; thu thập, làm sạch dữ liệu và quy trình embedding sản phẩm. \\
+        \hline
+        4 & Công việc chung &
+        Thiết kế kiến trúc tổng thể hệ thống và thiết kế cơ sở dữ liệu. \\
+        \hline
+    \end{tabular}
+\end{table}
+
+% --- MỤC LỤC, DANH SÁCH HÌNH VẼ, DANH SÁCH BẢNG ---
+\newpage
+\tableofcontents
+\newpage
+\listoffigures
+\newpage
+\listoftables
+
+% --- DANH SÁCH CHỮ VIẾT TẮT ---
+\newpage
+\begin{center}
+    \fontsize{16pt}{20pt}\selectfont \textbf{DANH SÁCH CHỮ VIẾT TẮT}
+\end{center}
+\addcontentsline{toc}{chapter}{DANH SÁCH CHỮ VIẾT TẮT}
+\vspace{0.3cm}
+
+\noindent
+\begin{tabularx}{\textwidth}{@{}lX@{}}
+\toprule
+\textbf{Viết tắt} & \textbf{Ý nghĩa} \\
+\midrule
+AI & Artificial Intelligence -- Trí tuệ nhân tạo \\
+ANN & Approximate Nearest Neighbor -- Tìm kiếm láng giềng gần nhất gần đúng \\
+API & Application Programming Interface -- Giao diện lập trình ứng dụng \\
+B2C & Business-to-Consumer -- Mô hình thương mại điện tử doanh nghiệp tới người tiêu dùng \\
+BFF & Backend for Frontend -- Lớp trung gian xử lý API phục vụ giao diện người dùng \\
+CBIR & Content-Based Image Retrieval -- Tìm kiếm hình ảnh dựa trên nội dung \\
+CRUD & Create, Read, Update, Delete -- Bốn thao tác cơ bản trên dữ liệu \\
+CSDL & Cơ sở dữ liệu \\
+DCG & Discounted Cumulative Gain -- Độ lợi tích lũy chiết khấu \\
+DFD & Data Flow Diagram -- Sơ đồ luồng dữ liệu \\
+DTO & Data Transfer Object -- Đối tượng truyền dữ liệu \\
+E2E & End-to-End -- Kiểm thử toàn trình từ giao diện tới máy chủ \\
+ERD & Entity Relationship Diagram -- Sơ đồ thực thể liên kết \\
+FDD & Functional Decomposition Diagram -- Sơ đồ phân rã chức năng \\
+HMAC & Hash-based Message Authentication Code -- Mã xác thực thông điệp dựa trên hàm băm \\
+HNSW & Hierarchical Navigable Small World -- Cấu trúc đồ thị phân tầng tìm kiếm láng giềng gần nhất \\
+HTTP & Hypertext Transfer Protocol -- Giao thức truyền tải siêu văn bản \\
+JSON & JavaScript Object Notation -- Định dạng trao đổi dữ liệu \\
+JWT & JSON Web Token -- Chuẩn mã thông báo xác thực \\
+LLM & Large Language Model -- Mô hình ngôn ngữ lớn \\
+MMR & Maximal Marginal Relevance -- Kỹ thuật tái xếp hạng cân bằng độ liên quan và độ đa dạng \\
+NDCG & Normalized Discounted Cumulative Gain -- Độ lợi tích lũy chiết khấu chuẩn hóa \\
+OTP & One-Time Password -- Mật khẩu dùng một lần \\
+RAG & Retrieval-Augmented Generation -- Kỹ thuật sinh văn bản tăng cường truy xuất \\
+REST & Representational State Transfer -- Kiến trúc giao tiếp API \\
+SQL & Structured Query Language -- Ngôn ngữ truy vấn có cấu trúc \\
+UI/UX & User Interface / User Experience -- Giao diện và trải nghiệm người dùng \\
+UUID & Universally Unique Identifier -- Mã định danh duy nhất toàn cầu \\
+XAI & Explainable Artificial Intelligence -- Trí tuệ nhân tạo có khả năng giải thích \\
+\bottomrule
+\end{tabularx}
+
+% ==================== PHẦN NỘI DUNG CHÍNH (ĐÁNH SỐ Ả RẬP) ====================
+\newpage
+\pagenumbering{arabic}
+\pagestyle{fancy}
+\renewcommand{\chaptermark}[1]{\markboth{\MakeUppercase{\chaptername\ \thechapter.\ #1}}{}}
+\renewcommand{\sectionmark}[1]{}
+
+\chapter{MỞ ĐẦU}
+
+\section{Lý do chọn đề tài}
+Sự phát triển của Internet và công nghệ thông tin đã thúc đẩy thương mại điện tử trở thành phương thức mua sắm phổ biến. Đối với các sản phẩm công nghệ như máy tính xách tay, điện thoại, tai nghe, máy ảnh và linh kiện điện tử, sự đa dạng về mẫu mã, thông số kỹ thuật (CPU, RAM, GPU, dung lượng lưu trữ, chuẩn kết nối) và mức giá mang đến nhiều lựa chọn nhưng cũng khiến người dùng gặp khó khăn trong việc tìm kiếm, so sánh và lựa chọn sản phẩm phù hợp với nhu cầu thực tế.
+
+Hiện nay, phần lớn các website thương mại điện tử sử dụng phương pháp tìm kiếm theo từ khóa và bộ lọc tĩnh có sẵn. Tuy nhiên, các phương pháp gợi ý truyền thống chỉ dựa trên danh mục, mức giá hoặc thương hiệu tồn tại nhiều hạn chế: (1) không nắm bắt được ngữ nghĩa chi tiết trong cấu hình phần cứng (ví dụ: người dùng xem laptop gaming card rời RTX có nhu cầu khác hoàn toàn với laptop văn phòng mỏng nhẹ dù cùng danh mục \textit{Laptop}); (2) thiếu khả năng thích ứng theo thời gian khi sở thích người dùng thay đổi; và (3) dễ bị nhiễu bởi các thao tác nhấp nhầm hoặc lướt xem nhanh.
+
+Sự phát triển của trí tuệ nhân tạo (AI) mở ra khả năng giải quyết bài toán trên thông qua việc kết hợp biểu diễn ngữ nghĩa văn bản bằng vector embedding với dữ liệu hành vi tương tác của người dùng. Xuất phát từ thực tế đó, nhóm đồ án lựa chọn đề tài \textbf{``Xây dựng website thương mại điện tử sản phẩm công nghệ tích hợp trí tuệ nhân tạo hỗ trợ tìm kiếm, tư vấn và gợi ý sản phẩm''} (TechWiseAI), trong đó báo cáo cá nhân này đi sâu vào phần giao diện người dùng (Frontend), các chức năng Backend được phân công và trọng tâm chuyên môn là hệ thống gợi ý sản phẩm cá nhân hóa dựa trên hành vi người dùng.
+
+\section{Mục tiêu đề tài}
+\subsection{Mục tiêu tổng quát của đề tài nhóm}
+Nghiên cứu, thiết kế và xây dựng website thương mại điện tử kinh doanh sản phẩm công nghệ (TechWiseAI), đáp ứng đầy đủ nhu cầu tìm kiếm, quản lý và mua sắm trực tuyến; đồng thời tích hợp ba module trí tuệ nhân tạo gồm chatbot tư vấn ứng dụng Retrieval-Augmented Generation (RAG), tìm kiếm sản phẩm bằng hình ảnh và hệ thống gợi ý sản phẩm cá nhân hóa.
+
+\subsection{Bài toán và mục tiêu thực hiện cá nhân}
+Trong khuôn khổ phân công của đồ án nhóm, sinh viên trực tiếp giải quyết bài toán xây dựng tầng tương tác người dùng hoàn chỉnh, các nghiệp vụ Backend phụ trợ và module AI gợi ý sản phẩm cá nhân hóa với các mục tiêu cụ thể sau:
+\begin{itemize}
+    \item \textbf{Mục tiêu về Frontend:} Xây dựng toàn bộ giao diện người dùng (khách hàng và quản trị viên) bằng Next.js, React và TypeScript. Giao diện khách hàng hỗ trợ đầy đủ luồng duyệt trang chủ, danh mục, tìm kiếm, lọc đa tiêu chí, xem chi tiết, so sánh cấu hình, danh sách yêu thích, giỏ hàng, đặt hàng, thanh toán VNPay/COD, blog, đánh giá sản phẩm, xác thực (đăng nhập, đăng ký, quên mật khẩu), tích hợp API, quản lý trạng thái và theo dõi hành vi người dùng theo thời gian thực. Giao diện quản trị hỗ trợ quản lý sản phẩm, danh mục, đơn hàng, đánh giá, bài viết và người dùng.
+    \item \textbf{Mục tiêu về các chức năng Backend cá nhân:} Thiết kế và cài đặt các API cùng logic nghiệp vụ cho chức năng quên/đặt lại mật khẩu bằng OTP, quản lý bài viết/blog, đánh giá sản phẩm (kèm kiểm tra điều kiện đã mua hàng và tính lại điểm trung bình), ẩn/xóa mềm sản phẩm, thu thập/lọc nhiễu/lưu trữ sự kiện hành vi và cung cấp API gợi ý sản phẩm.
+    \item \textbf{Mục tiêu về hệ thống gợi ý sản phẩm (AI -- Recommendation System):} Giải quyết bài toán đề xuất sản phẩm phù hợp với ý định mua sắm thực tế của từng khách hàng (cả khách vãng lai chưa đăng nhập lẫn khách hàng đã đăng nhập) bằng cách kết hợp vector embedding ngữ nghĩa (\texttt{all-MiniLM-L6-v2}, 384 chiều) với dữ liệu hành vi tương tác có suy giảm theo thời gian, cơ chế thích ứng động 3 chế độ (\texttt{COLD\_START}, \texttt{EXPLORING}, \texttt{PERSONALIZED}) và công thức xếp hạng đa tiêu chí (\textit{Hybrid Ranking}).
+\end{itemize}
+\textit{Lưu ý phạm vi:} Hai module AI còn lại trong đồ án nhóm là Chatbot tư vấn RAG và Tìm kiếm sản phẩm bằng hình ảnh do các thành viên khác phát triển và chỉ được trình bày ở mức kiến trúc tổng thể nhằm làm rõ bối cảnh tích hợp hệ thống.
+
+\section{Đối tượng, phạm vi và đóng góp cá nhân}
+\subsection{Đối tượng và phạm vi nghiên cứu}
+\begin{itemize}
+    \item \textbf{Đối tượng nghiên cứu:} Kiến trúc ứng dụng web hiện đại (Next.js App Router, Spring Boot Modular Monolith), cơ sở dữ liệu quan hệ mở rộng vector (PostgreSQL + pgvector, chỉ mục HNSW), mô hình biểu diễn văn bản \texttt{all-MiniLM-L6-v2}, phân tích phản hồi ngầm (\textit{Implicit Feedback}), hàm suy giảm thời gian (\textit{Temporal Decay}) và thuật toán truy xuất -- xếp hạng kết hợp.
+    \item \textbf{Phạm vi thực hiện:} Hệ thống được xây dựng và kiểm thử trên danh mục 582 sản phẩm công nghệ thuộc 6 nhóm (Laptop, Điện thoại, Phụ kiện, Tai nghe, Máy ảnh, Linh kiện) trong môi trường triển khai thử nghiệm cục bộ. Hệ thống chưa triển khai thuật toán lọc cộng tác đa người dùng quy mô lớn và chưa tối ưu hóa cho tải thương mại đồng thời cao.
+\end{itemize}
+
+\subsection{Đóng góp cá nhân}
+Các đóng góp kỹ thuật chính do sinh viên trực tiếp thiết kế, lập trình và kiểm chứng bao gồm:
+\begin{enumerate}
+    \item Hoàn thiện tầng giao diện người dùng cho cả khách hàng và quản trị viên, cùng cơ chế theo dõi hành vi người dùng đo thời gian dừng xem thực tế (\textit{Dwell Time}) và gửi tín hiệu cập nhật định kỳ bất đồng bộ.
+    \item Xây dựng các nghiệp vụ phía máy chủ cho quên mật khẩu, blog, đánh giá sản phẩm, ẩn/xóa mềm sản phẩm và toàn bộ hệ thống thu thập hành vi, quản lý định danh phiên khách vãng lai ký HMAC-SHA256 và cơ chế hợp nhất lịch sử tương tác khi đăng nhập.
+    \item Thiết kế và cài đặt hoàn chỉnh quy trình gợi ý cá nhân hóa: chuẩn hóa văn bản mô tả sản phẩm, tích hợp mô hình \texttt{all-MiniLM-L6-v2} sinh vector 384 chiều, cập nhật hồ sơ sở thích bất đồng bộ sau khi giao dịch lưu dữ liệu hoàn tất, truy xuất ứng viên 3 tầng trên \texttt{pgvector} và bộ xếp hạng đa tiêu chí, kèm thực nghiệm so sánh định lượng với phương pháp đối chiếu Baseline SQL.
+\end{enumerate}
+
+\section{Phương pháp nghiên cứu}
+Để thực hiện đề tài, báo cáo áp dụng quy trình nghiên cứu gồm 4 bước:
+\begin{itemize}
+    \item \textbf{Nghiên cứu lý thuyết:} Tìm hiểu cơ sở khoa học về hệ thống gợi ý, biểu diễn ngữ nghĩa bằng vector, tìm kiếm láng giềng gần đúng HNSW và phân tích hành vi phản hồi ngầm.
+    \item \textbf{Phân tích và thiết kế hệ thống:} Xây dựng kiến trúc phân tầng, sơ đồ phân rã chức năng, Use Case, Activity, Sequence, Data Flow và ERD cho hệ thống và module Recommendation.
+    \item \textbf{Triển khai và tích hợp:} Cài đặt mã nguồn Frontend, Backend, AI Service và các migration PostgreSQL/pgvector.
+    \item \textbf{Kiểm thử và thực nghiệm đánh giá:} Chạy kiểm thử chức năng trên 15 kịch bản hành vi và thực nghiệm so sánh định lượng giữa Baseline SQL và phương pháp Hybrid của TechWiseAI qua 6 chỉ số đánh giá (\textit{Precision@8}, \textit{NDCG@8}, \textit{Category Match Rate}, \textit{Price Match Rate}, \textit{Response Time}, \textit{Duplicate Rate}).
+\end{itemize}
+
+\section{Bố cục báo cáo}
+Ngoài phần mở đầu và tài liệu tham khảo, nội dung báo cáo gồm năm chương:
+\begin{itemize}
+    \item \textbf{Chương 1 -- Mở đầu:} Trình bày lý do chọn đề tài, phân biệt mục tiêu nhóm và bài toán cá nhân, đối tượng, phạm vi, đóng góp cá nhân và phương pháp nghiên cứu.
+    \item \textbf{Chương 2 -- Cơ sở lý thuyết:} Trình bày chuyên sâu lý thuyết hệ thống gợi ý, biểu diễn dữ liệu bằng vector (\texttt{all-MiniLM-L6-v2}), truy xuất vector (HNSW, \texttt{pgvector}), phân tích hành vi người dùng, xây dựng hồ sơ sở thích, thuật toán truy xuất -- xếp hạng và ví dụ tính toán minh họa 15 bước.
+    \item \textbf{Chương 3 -- Phân tích và thiết kế hệ thống:} Trình bày kiến trúc tổng thể ở mức bối cảnh, thiết kế chi tiết Frontend, thiết kế nghiệp vụ các chức năng Backend cá nhân, thiết kế chuyên sâu module Recommendation System (kèm 7 sơ đồ kỹ thuật) và đặc tả cơ sở dữ liệu Recommendation.
+    \item \textbf{Chương 4 -- Triển khai và kiểm thử hệ thống:} Trình bày môi trường triển khai thực tế, chi tiết triển khai Frontend/Backend/Recommendation kèm minh chứng chạy thật, kết quả 15 ca kiểm thử chức năng và thực nghiệm so sánh chất lượng gợi ý.
+    \item \textbf{Chương 5 -- Kết luận và hướng phát triển:} Tổng kết kết quả cá nhân đã xác minh, phân tích các hạn chế thực tế và đề xuất hướng phát triển phù hợp.
+\end{itemize}
+
+\chapter{CƠ SỞ LÝ THUYẾT}
+
+\section{Cơ sở lý thuyết hệ thống gợi ý}
+Hệ thống gợi ý (\textit{Recommender System}) \cite{ricci2015} là lớp bài toán học máy và khai phá dữ liệu nhằm dự đoán mức độ quan tâm của người dùng đối với các mục dữ liệu và đề xuất danh sách Top-$K$ phù hợp nhất theo ngữ cảnh. Trong thương mại điện tử thiết bị công nghệ, hệ thống gợi ý giúp thu hẹp không gian tìm kiếm từ hàng trăm mẫu mã cấu hình phức tạp xuống nhóm sản phẩm sát với nhu cầu thực tế.
+
+\subsection{Phân loại và so sánh các phương pháp gợi ý}
+\begin{itemize}
+    \item \textbf{Gợi ý theo độ phổ biến (\textit{Popularity-Based Recommendation}):} Đề xuất các sản phẩm nổi bật, bán chạy hoặc có điểm đánh giá cao nhất trên toàn hệ thống. Ưu điểm là đơn giản, không phụ thuộc lịch sử cá nhân và giải quyết tốt trạng thái chưa có dữ liệu; nhược điểm là không cá nhân hóa theo từng người dùng.
+    \item \textbf{Lọc dựa trên nội dung (\textit{Content-Based Filtering}) \cite{pazzani2007}:} Biểu diễn đặc trưng sản phẩm (tên, danh mục, mô tả, thông số kỹ thuật) và đối sánh với hồ sơ sở thích của chính người dùng đó. Phương pháp này hoạt động ngay cả khi số lượng người dùng ít và xử lý tốt sản phẩm mới bổ sung embedding, nhưng dễ bị bó hẹp trong các nhóm sản phẩm đã xem.
+    \item \textbf{Lọc cộng tác (\textit{Collaborative Filtering}):} Khai thác ma trận tương tác người dùng -- sản phẩm để tìm mẫu hành vi tương đồng giữa nhiều người dùng hoặc nhiều sản phẩm. Phương pháp này tạo ra tính khám phá cao khi dữ liệu dồi dào, nhưng suy giảm mạnh khi ma trận thưa (ít người dùng/ít đơn hàng) hoặc gặp bài toán khởi đầu lạnh (\textit{Cold Start}).
+    \item \textbf{Hệ thống gợi ý lai (\textit{Hybrid Recommendation}) \cite{burke2002}:} Kết hợp nhiều kỹ thuật (như Content-Based Vector Embedding, quy tắc phổ biến và xếp hạng đa tiêu chí theo giá/danh mục/cấu hình) nhằm bù trừ nhược điểm của từng phương pháp đơn lẻ.
+\end{itemize}
+
+\begin{table}[H]
+    \centering
+    \caption{So sánh các phương pháp hệ thống gợi ý trong bối cảnh TechWiseAI}
+    \label{tab:rec-methods-compare}
+    \renewcommand{\arraystretch}{1.3}
+    \begin{tabularx}{\textwidth}{|>{\raggedright\arraybackslash}p{3.4cm}|>{\raggedright\arraybackslash}X|>{\raggedright\arraybackslash}X|>{\raggedright\arraybackslash}p{3.4cm}|}
+        \hline
+        \textbf{Phương pháp} & \textbf{Ưu điểm chính} & \textbf{Hạn chế} & \textbf{Mức độ phù hợp} \\
+        \hline
+        Popularity-Based & Không cần lịch sử cá nhân, phản hồi nhanh & Không cá nhân hóa & Dùng cho \texttt{COLD\_START} và bù lấp \\
+        \hline
+        Content-Based (Vector) & Xử lý tốt ngữ nghĩa cấu hình, hoạt động tức thì với 1 người dùng & Phụ thuộc chất lượng mô tả sản phẩm & Phù hợp cao làm lõi cá nhân hóa \\
+        \hline
+        Collaborative Filtering & Khám phá chéo giữa nhiều người dùng & Đòi hỏi ma trận tương tác lớn, yếu ở Cold Start & Chưa phù hợp ở quy mô hiện tại \\
+        \hline
+        Hybrid (Đang triển khai) & Cân bằng ngữ nghĩa, ý định hành vi và ràng buộc ngân sách & Cần hiệu chỉnh các trọng số heuristic & \textbf{Lựa chọn chính} của TechWiseAI \\
+        \hline
+    \end{tabularx}
+\end{table}
+
+\subsection{Phản hồi ngầm, phản hồi tường minh và bài toán Cold Start}
+\begin{itemize}
+    \item \textbf{Phản hồi tường minh (\textit{Explicit Feedback}):} Người dùng chủ động đánh giá sao (1--5 sao) hoặc viết nhận xét. Dữ liệu rõ ràng nhưng rất thưa vì đa số khách hàng chỉ xem mà không đánh giá.
+    \item \textbf{Phản hồi ngầm (\textit{Implicit Feedback}) \cite{hu2008}:} Suy diễn từ hành vi tự nhiên như xem trang chi tiết (\texttt{VIEW}), nhấp chuột (\texttt{CLICK}), thêm yêu thích (\texttt{FAVORITE}), thêm giỏ hàng (\texttt{ADD\_TO\_CART}) và đặt mua (\texttt{PURCHASE}). Phản hồi ngầm thu thập được trên hầu hết phiên truy cập nhưng chứa nhiễu (nhấp nhầm, lướt nhanh), đòi hỏi cơ chế lọc nhiễu và phân bậc trọng số.
+    \item \textbf{Bài toán Cold Start:} Xảy ra khi người dùng mới truy cập ($N=0$ tương tác) hoặc sản phẩm mới chưa có tương tác. TechWiseAI xử lý tình huống này bằng cơ chế thích ứng động 3 chế độ (\texttt{COLD\_START}, \texttt{EXPLORING}, \texttt{PERSONALIZED}) kết hợp dữ liệu nội dung vector và danh sách nổi bật.
+\end{itemize}
+
+\textbf{Lý do lựa chọn phương pháp cho TechWiseAI:} Với quy mô hiện tại gồm 582 sản phẩm công nghệ và dữ liệu tương tác người dùng đang trong giai đoạn tích lũy thử nghiệm, mô hình Hybrid kết hợp \textit{Content-Based Vector Embedding} với \textit{Implicit Feedback} thời gian thực là hướng tiếp cận phù hợp: hệ thống không cần chờ hàng nghìn người dùng giao dịch chéo như Collaborative Filtering, đồng thời vẫn nắm bắt được cấu hình chi tiết của từng thiết bị công nghệ và ngân sách của người mua ngay trong phiên truy cập đầu tiên.
+
+\section{Biểu diễn dữ liệu bằng vector}
+\subsection{Khái niệm Embedding và Text Embedding}
+\textbf{Embedding} là kỹ thuật ánh xạ dữ liệu rời rạc (văn bản, hình ảnh) sang không gian vector thực liên tục có số chiều cố định $d$: $\mathbf{v} = (v_1, v_2, \ldots, v_d) \in \mathbb{R}^d$. Các đối tượng có ngữ nghĩa gần nhau sẽ được ánh xạ tới những điểm có hướng gần nhau trong không gian $\mathbb{R}^d$. Trong \textbf{Text Embedding}, mô hình ngôn ngữ tiền huấn luyện (Transformer) tiếp nhận chuỗi ký tự, phân tách thành các đơn vị con (\textit{Tokenization}), tính biểu diễn ngữ cảnh cho từng token và tổng hợp thành một vector duy nhất đại diện cho toàn bộ văn bản.
+
+\subsection{Chuẩn hóa dữ liệu sản phẩm và quy trình xử lý của all-MiniLM-L6-v2}
+Trước khi đưa vào mô hình, hệ thống không dùng chuỗi JSON thô mà chuẩn hóa thông tin sản phẩm thành văn bản có cấu trúc từ 5 trường đầu vào:
+\begin{enumerate}
+    \item \textbf{Tên sản phẩm:} Tiền tố \texttt{"Tên: <name>"}.
+    \item \textbf{Thương hiệu:} Tiền tố \texttt{"Thương hiệu: <brand>"} (nếu khác rỗng).
+    \item \textbf{Danh mục:} Tiền tố \texttt{"Danh mục: <category>"} (nếu có).
+    \item \textbf{Mô tả ngắn:} Tiền tố \texttt{"Mô tả: <shortDescription>"}, cắt tỉa khoảng trắng và giới hạn tối đa $500$ ký tự.
+    \item \textbf{Thông số kỹ thuật:} Tiền tố \texttt{"Thông số: "}, làm phẳng toàn bộ cặp khóa--giá trị thuộc tính cấu hình thành chuỗi văn bản ngăn cách bởi dấu chấm phẩy.
+\end{enumerate}
+
+Dịch vụ sinh vector AI tiếp nhận văn bản chuẩn hóa và xử lý theo 4 bước:
+\begin{enumerate}
+    \item \textbf{Tokenization:} Sử dụng bộ tách từ của \texttt{sentence-transformers/all-MiniLM-L6-v2} \cite{minilm_hf}. Theo tài liệu mô hình (\textit{model card}), độ dài ngữ cảnh tối đa được khuyến nghị là $256$ đơn vị từ (\textit{word pieces}); trong cấu hình triển khai thực tế, độ dài tối đa được đặt là $512$ kèm đệm (\textit{padding}) và cắt ngưỡng (\textit{truncation}). Văn bản chuyển thành chuỗi ID token và mặt nạ chú ý $\mathbf{m} \in \{0,1\}^L$ ($L \le 512$).
+    \item \textbf{Mã hóa qua Transformer 6 tầng:} Mô hình MiniLM \cite{minilm,minilm_hf} (6 lớp Transformer encoder, kích thước ẩn $d=384$, $\approx 22{,}7$ triệu tham số) tính ma trận trạng thái ẩn cuối $\mathbf{H} \in \mathbb{R}^{L \times 384}$.
+    \item \textbf{Mean Pooling có mặt nạ:} Tổng hợp các vector token hợp lệ (bỏ qua token padding):
+    \[
+    \mathbf{u} = \frac{\sum_{j=1}^{L} m_j \mathbf{h}_j}{\max\left(\sum_{j=1}^{L} m_j,\, 10^{-9}\right)} \in \mathbb{R}^{384}
+    \]
+    \item \textbf{Chuẩn hóa L2 (\textit{L2 Normalization}):} Đưa vector về độ dài đơn vị:
+    \[
+    \hat{\mathbf{v}} = \frac{\mathbf{u}}{\|\mathbf{u}\|_2}, \qquad \|\mathbf{u}\|_2 = \sqrt{\sum_{i=1}^{384} u_i^2}
+    \]
+\end{enumerate}
+
+\textbf{Ý nghĩa các giá trị trong vector 384 chiều:} Mỗi thành phần $v_i \in [-1, 1]$ của $\hat{\mathbf{v}}$ là một tọa độ phân bố (\textit{distributed representation}) phản ánh tổ hợp các đặc trưng ngữ nghĩa ẩn học được từ mạng Transformer. \textit{Không thể diễn giải trực tiếp một chiều đơn lẻ bất kỳ đại diện cho một thuộc tính rời rạc như dung lượng RAM, dòng CPU hay giá bán}; thay vào đó, toàn bộ hướng của vector trong không gian $\mathbb{R}^{384}$ mới mang thông tin ngữ nghĩa tổng thể.
+
+\subsection{Các độ đo tương đồng và khoảng cách vector}
+Cho hai vector $\mathbf{A}, \mathbf{B} \in \mathbb{R}^d$:
+\begin{itemize}
+    \item \textbf{Cosine Similarity:} Đo cosin góc giữa hai vector, nằm trong $[-1, 1]$ (càng gần $1$ càng cùng hướng ngữ nghĩa):
+    \[
+    \operatorname{sim}(\mathbf{A}, \mathbf{B}) = \frac{\mathbf{A} \cdot \mathbf{B}}{\|\mathbf{A}\|_2 \|\mathbf{B}\|_2} = \frac{\sum_{i=1}^{d} a_i b_i}{\sqrt{\sum_{i=1}^{d} a_i^2}\sqrt{\sum_{i=1}^{d} b_i^2}}
+    \]
+    \item \textbf{Cosine Distance:} Được \texttt{pgvector} cài đặt qua toán tử \texttt{<=>}: $D_{\cos}(\mathbf{A}, \mathbf{B}) = 1 - \operatorname{sim}(\mathbf{A}, \mathbf{B}) \in [0, 2]$.
+    \item \textbf{Euclidean Distance (L2):} Khoảng cách hình học trực tiếp (toán tử \texttt{<->}): $D_{L2}(\mathbf{A}, \mathbf{B}) = \sqrt{\sum_{i=1}^{d} (a_i - b_i)^2}$.
+    \item \textbf{Inner Product:} Tích vô hướng $\mathbf{A} \cdot \mathbf{B} = \sum_{i=1}^d a_i b_i$ (toán tử \texttt{<\#>} trả về giá trị âm của tích vô hướng). Khi cả hai vector đã chuẩn hóa L2 ($\|\hat{\mathbf{A}}\|_2 = \|\hat{\mathbf{B}}\|_2 = 1$), ta có đồng nhất thức $\operatorname{sim}(\hat{\mathbf{A}}, \hat{\mathbf{B}}) = \hat{\mathbf{A}} \cdot \hat{\mathbf{B}}$ và $D_{L2}^2(\hat{\mathbf{A}}, \hat{\mathbf{B}}) = 2(1 - \hat{\mathbf{A}} \cdot \hat{\mathbf{B}})$.
+\end{itemize}
+
+\subsection{Phân tích lựa chọn mô hình all-MiniLM-L6-v2}
+So với các mô hình đa ngôn ngữ kích thước lớn (như \texttt{BAAI/bge-m3} 1024 chiều dùng riêng cho Chatbot RAG) hoặc các API nhúng thương mại trả phí, TechWiseAI lựa chọn \texttt{all-MiniLM-L6-v2} \cite{reimers2019,minilm} vì:
+\begin{itemize}
+    \item \textbf{Ưu điểm và chi phí tài nguyên:} Kích thước nhẹ ($\approx 90$ MB trọng số, 384 chiều), suy luận nhanh trên CPU trong môi trường phát triển cục bộ mà không phụ thuộc API bên ngoài; dung lượng lưu trữ cột \texttt{vector(384)} và chỉ mục HNSW trong PostgreSQL nhỏ hơn đáng kể so với vector 1024 chiều.
+    \item \textbf{Hạn chế đối với tiếng Việt và thông số kỹ thuật:} \texttt{all-MiniLM-L6-v2} được huấn luyện chủ yếu trên ngữ liệu tiếng Anh; do đó, với các từ khóa tiếng Việt thuần túy (ví dụ \textit{``chống ồn''}, \textit{``mỏng nhẹ''}), khả năng nắm bắt sắc thái ngữ nghĩa kém hơn các mô hình đa ngôn ngữ chuyên sâu. Tuy nhiên, trong lĩnh vực thiết bị công nghệ, phần lớn từ khóa phân biệt cốt lõi lại là thuật ngữ chuẩn quốc tế và mã hiệu phần cứng (\textit{Intel Core Ultra, RTX 5080, DDR5, OLED, NVMe, USB-C PD, ANC}), giúp \texttt{all-MiniLM-L6-v2} vẫn phân tách tốt các phân khúc cấu hình. Để bù đắp phần thông số số học và ngân sách, hệ thống kết hợp thêm điểm cấu hình $S_{\text{spec}}$ và điểm giá $S_{\text{price}}$ ở tầng xếp hạng.
+\end{itemize}
+
+\section{Truy xuất dữ liệu vector}
+\subsection{Exact Search, Approximate Search và thuật toán HNSW}
+\begin{itemize}
+    \item \textbf{Exact Nearest Neighbor (ENN):} Quét tuần tự và tính khoảng cách tới toàn bộ vector trong bảng ($O(N \cdot d)$).
+    \item \textbf{Approximate Nearest Neighbor (ANN) và Top-$K$ Retrieval:} Sử dụng cấu trúc chỉ mục chuyên biệt để tìm $K$ vector lân cận với độ chính xác xấp xỉ cao trong thời gian dưới tuyến tính.
+    \item \textbf{Thuật toán HNSW (\textit{Hierarchical Navigable Small World}) \cite{malkov2018}:} Tổ chức các vector thành đồ thị phân tầng nhiều lớp. Các tầng trên thưa thớt chứa các liên kết bước dài giúp định vị nhanh vùng lân cận; tầng đáy (layer 0) chứa toàn bộ nút để tinh chỉnh tìm Top-$K$. Ba tham số điều khiển chính gồm: \texttt{M} (số liên kết tối đa mỗi nút tại mỗi tầng), \texttt{ef\_construction} (số ứng viên xét khi xây dựng chỉ mục) và \texttt{ef\_search} (số ứng viên xét khi truy vấn).
+\end{itemize}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.90\textwidth]{Image/hnsw.png}
+    \caption{Cấu trúc đồ thị nhiều tầng và quá trình tìm kiếm HNSW}
+    \label{fig:hnsw}
+\end{figure}
+
+\subsection{PostgreSQL và tiện ích mở rộng pgvector}
+Tiện ích mở rộng \texttt{pgvector} (phiên bản 0.8.6 trên PostgreSQL 17) \cite{pgvector} cho phép lưu kiểu dữ liệu \texttt{vector(384)} trực tiếp trong các bảng quan hệ, nhờ đó hệ thống thực hiện đồng thời điều kiện lọc nghiệp vụ (\texttt{active = true}, \texttt{stock\_quantity > 0}, \texttt{category\_id}, khoảng giá, loại trừ ID đã mua) và phép đo khoảng cách Cosine (\texttt{<=>}) trong cùng một câu truy vấn SQL. Để tăng tốc truy xuất tương đồng ngữ nghĩa trên tập dữ liệu lớn, \texttt{pgvector} hỗ trợ tạo chỉ mục HNSW với lớp toán tử \texttt{vector\_cosine\_ops}; chi tiết thiết kế bảng và các chỉ mục áp dụng cho module Recommendation được trình bày tại Mục~3.5.
+
+\section{Phân tích hành vi người dùng}
+Quy trình thu thập và tiền xử lý hành vi được thực hiện phối hợp giữa cơ chế theo dõi hành vi tại giao diện khách hàng và bộ thu thập, xử lý hành vi cùng bộ xây dựng hồ sơ sở thích tại máy chủ.
+
+\subsection{Phân loại sự kiện, trọng số và lọc nhiễu}
+Hệ thống theo dõi 5 nhóm hành vi cốt lõi với hai tầng định nghĩa trọng số: (1) Trọng số cơ sở danh nghĩa của từng loại sự kiện (\texttt{VIEW/CLICK = 1.0}, \texttt{FAVORITE = 2.0}, \texttt{ADD\_TO\_CART = 3.0}, \texttt{PURCHASE = 5.0}); và (2) Khi tổng hợp vector hồ sơ, hệ thống áp dụng bậc thang trọng số theo mức độ ý định thực tế và thời gian dừng xem (\textit{Dwell Time}) như Bảng~\ref{tab:action_weights}.
+
+\begin{table}[H]
+    \centering
+    \caption{Bảng trọng số hành vi và cơ chế lọc nhiễu thực tế}
+    \label{tab:action_weights}
+    \renewcommand{\arraystretch}{1.3}
+    \begin{tabularx}{\textwidth}{|>{\raggedright\arraybackslash}p{4.3cm}|>{\centering\arraybackslash}p{2.0cm}|>{\centering\arraybackslash}p{2.2cm}|>{\raggedright\arraybackslash}X|}
+        \hline
+        \textbf{Sự kiện / Điều kiện} & \textbf{Trọng số cơ sở} & \textbf{Trọng số tính hồ sơ} & \textbf{Cơ chế xử lý thực tế} \\
+        \hline
+        \texttt{PURCHASE} & 5.0 & 6.00 & Ghi nhận nội bộ từ luồng đặt hàng thành công; chặn gọi trực tiếp từ phía trình duyệt (HTTP 403). \\
+        \hline
+        \texttt{ADD\_TO\_CART} & 3.0 & 4.50 & Khử trùng lặp 15 giây; thể hiện ý định mua rõ rệt. \\
+        \hline
+        \texttt{FAVORITE} & 2.0 & 3.50 & Khử trùng lặp 15 giây; phản ánh mức quan tâm dài hạn. \\
+        \hline
+        \texttt{VIEW} ($\ge 15$ giây) & 1.0 & 1.80 & Đọc sâu thông số kỹ thuật; gộp thời lượng lớn nhất trong 30 phút. \\
+        \hline
+        \texttt{VIEW} ($6\text{--}14$ giây hoặc $0$s) & 1.0 & 1.00 & Xem thông thường qua trang chi tiết. \\
+        \hline
+        \texttt{VIEW} ($3\text{--}5$ giây) & 1.0 & 0.50 & Xem lướt ngắn; giảm trọng số đóng góp. \\
+        \hline
+        \texttt{VIEW} ($1\text{--}2$ giây, $<3$s) & 1.0 & 0.15 & Lọc nhiễu \textit{bounced view} (nhấp nhầm rồi thoát ngay). \\
+        \hline
+        \texttt{CLICK} / \texttt{PRODUCT\_CLICK} & 1.0 & 0.80 & Khử trùng lặp 15 giây trên cùng sản phẩm. \\
+        \hline
+    \end{tabularx}
+\end{table}
+
+\subsection{Dwell Time, Heartbeat, Deduplication và giới hạn lịch sử}
+\begin{itemize}
+    \item \textbf{Đo Dwell Time và Heartbeat (Frontend):} Cơ chế theo dõi hành vi sử dụng đồng hồ tích lũy chỉ đếm thời gian thẻ trình duyệt đang hiển thị. Tín hiệu cập nhật định kỳ (\textit{Heartbeat}) chạy mỗi $5{,}000$ ms ($5$ giây) và chỉ gửi sự kiện xem (\texttt{VIEW}) khi tổng thời gian $\ge 4$ giây và tăng ít nhất $4$ giây so với lần gửi trước. Khi người dùng chuyển tab hoặc rời trang, ngưỡng gửi lần lượt là $3$ giây và $2$ giây với cơ chế truyền nền bền vững (\textit{keepalive}).
+    \item \textbf{Gộp tương tác \texttt{VIEW} trong 30 phút:} Tại bộ xử lý hành vi phía máy chủ, nếu cùng phiên và sản phẩm đã có bản ghi xem trong $30$ phút gần nhất, hệ thống không tạo dòng mới mà cập nhật thời lượng bằng giá trị lớn hơn giữa dữ liệu cũ và mới để tránh phình nhật ký do các gói cập nhật định kỳ.
+    \item \textbf{Khử trùng lặp (Deduplication) 15 giây:} Các sự kiện ngoài \texttt{VIEW} (\texttt{CLICK}, \texttt{FAVORITE}, \texttt{ADD\_TO\_CART}) trùng loại và trùng sản phẩm trong vòng $15$ giây sẽ bị bỏ qua để chống thao tác nhấp liên tiếp.
+    \item \textbf{Kiểm tra hợp lệ và giới hạn lịch sử:} Bộ tiếp nhận sự kiện tương tác chặn các yêu cầu giả mạo sự kiện mua hàng (\texttt{PURCHASE}) từ trình duyệt, trích xuất định danh tài khoản từ token xác thực và kiểm tra chữ ký HMAC-SHA256 của mã phiên khách vãng lai. Khi tổng hợp hồ sơ, hệ thống chỉ xét tối đa $100$ tương tác gần nhất trong cửa sổ $30$ ngày.
+    \item \textbf{Lưu ý về cơ sở tham số:} Các ngưỡng như $3$ giây, $4$ giây, $5$ giây, $15$ giây, $30$ phút, chu kỳ bán rã $7$ ngày và cửa sổ $30$ ngày được thiết kế theo \textit{kinh nghiệm kỹ thuật (heuristic)} dựa trên hành vi duyệt web thương mại điện tử; chúng chưa trải qua quá trình tối ưu hóa lưới tham số trên dữ liệu người dùng thực tế quy mô lớn.
+\end{itemize}
+
+\section{Xây dựng hồ sơ sở thích người dùng}
+Bộ xây dựng hồ sơ sở thích thực hiện các bước toán học tuần tự để chuyển lịch sử tương tác thành hồ sơ lưu trữ dài hạn cho từng người dùng hoặc phiên vãng lai:
+
+\subsection{Suy giảm thời gian (Temporal Decay) và độ mới phiên (Session Recency)}
+Để phản ánh sự dịch chuyển sở thích theo thời gian \cite{ding2005}, mỗi tương tác thứ $k$ (sắp xếp mới nhất trước, $k = 0, 1, \ldots, n-1$, $n \le 100$) được tính trọng số kết hợp:
+\begin{equation}
+w_k = w_{\text{event}}(k) \times \exp\left(-\frac{\ln(2)\cdot \Delta t_k}{T_{1/2}}\right) \times \left(0{,}55 + 0{,}45 \times 0{,}95^k\right)
+\label{eq:temporal-decay}
+\end{equation}
+\begin{itemize}
+    \item \textbf{Giải thích biến:} $w_{\text{event}}(k)$ là trọng số hành vi ở Bảng~\ref{tab:action_weights}; $\Delta t_k \ge 0$ là số giây trôi qua từ lúc phát sinh tương tác đến hiện tại; $T_{1/2} = 7 \times 86{,}400 = 604{,}800$ giây là chu kỳ bán rã $7$ ngày; thừa số $(0{,}55 + 0{,}45 \times 0{,}95^k) \in (0{,}55; 1{,}0]$ là hệ số độ mới theo thứ tự phiên (\textit{Bounded Session Recency}).
+    \item \textbf{Đầu vào / Đầu ra:} Nhận chuỗi sự kiện thô trong 30 ngày $\rightarrow$ trả về trọng số thực $w_k > 0$ cho từng sự kiện.
+    \item \textbf{Ý nghĩa và lý do:} Sau $7$ ngày trọng số giảm một nửa ($50\%$), sau $14$ ngày còn $25\%$; kết hợp hệ số thứ tự phiên giúp hành vi gần nhất có ảnh hưởng rõ rệt nhưng không triệt tiêu hoàn toàn lịch sử trước đó (chặn dưới $0{,}55$).
+\end{itemize}
+
+\subsection{Phân nhóm sở thích theo danh mục, nhân hệ số ý định và lọc nhiễu}
+Các tương tác có vector sản phẩm $\mathbf{v}_k \in \mathbb{R}^{384}$ được gom nhóm theo từng danh mục $c$. Tổng trọng số thô của danh mục $c$ là $W_c^{\text{raw}} = \sum_{k \in c} w_k$, sau đó nhân với hệ số mật độ ý định $\alpha_c$:
+\begin{equation}
+W_c = W_c^{\text{raw}} \times \alpha_c
+\label{eq:category-intent}
+\end{equation}
+trong đó $\alpha_c$ được xác định từ mã nguồn như sau:
+\begin{table}[H]
+    \centering
+    \caption{Quy tắc xác định hệ số mật độ ý định $\alpha_c$ theo nhóm danh mục}
+    \label{tab:intent-multiplier}
+    \renewcommand{\arraystretch}{1.25}
+    \begin{tabularx}{\textwidth}{|>{\centering\arraybackslash}p{3.6cm}|>{\raggedright\arraybackslash}X|}
+        \hline
+        \textbf{Giá trị $\alpha_c$} & \textbf{Điều kiện áp dụng trên nhóm danh mục $c$} \\
+        \hline
+        $2{,}50$ & Có $\ge 1$ hành vi ý định cao (\texttt{FAVORITE}, \texttt{ADD\_TO\_CART}, \texttt{PURCHASE}, hoặc \texttt{VIEW} $\ge 8$ giây). \\
+        \hline
+        $1{,}60 + 0{,}10\min(\text{count}_c, 5)$ & Không có hành vi ý định cao và số tương tác $\text{count}_c \ge 3$. \\
+        \hline
+        $1{,}20$ & Không có hành vi ý định cao và $\text{count}_c = 2$. \\
+        \hline
+        $0{,}20$ & $\text{count}_c \le 1$ và tổng thời gian xem $< 3$ giây (lướt nhầm). \\
+        \hline
+        $0{,}60$ & Các trường hợp còn lại ($\text{count}_c = 1$, thời gian xem $3\text{--}7$ giây hoặc không có thời lượng). \\
+        \hline
+    \end{tabularx}
+\end{table}
+Nếu người dùng tương tác với từ $2$ danh mục trở lên, các danh mục không có hành vi ý định cao mà $\text{count}_c \le 1$ và tỷ trọng $W_c / \sum_j W_j < 0{,}12$ (hoặc tỷ trọng $< 0{,}03$) sẽ bị loại bỏ như nhiễu lướt nhầm.
+
+\subsection{Tổng hợp vector nhóm danh mục, pha trộn đa nhóm và chuẩn hóa L2}
+Với mỗi nhóm danh mục hợp lệ $c$, vector đại diện nhóm được tính bằng trung bình có trọng số và chuẩn hóa L2:
+\begin{equation}
+\bar{\mathbf{p}}_c = \frac{\sum_{k \in c} w_k \mathbf{v}_k}{\sum_{k \in c} w_k}, \qquad \hat{\mathbf{p}}_c = \frac{\bar{\mathbf{p}}_c}{\|\bar{\mathbf{p}}_c\|_2}
+\label{eq:cluster-vector}
+\end{equation}
+Tiếp theo, các nhóm danh mục được sắp xếp giảm dần theo $W_c$ ($c_1$: Primary, $c_2$: Secondary, $c_3$: Tertiary). Nếu nhóm phụ đạt ngưỡng tỷ trọng so với nhóm chính ($W_{c_2} \ge 0{,}18\,W_{c_1}$, $W_{c_3} \ge 0{,}12\,W_{c_1}$), hệ thống trộn tối đa 3 nhóm rồi chuẩn hóa L2 lần cuối để tạo vector hồ sơ $\mathbf{p}_u$:
+\begin{equation}
+\mathbf{p}'_u = \begin{cases}
+\hat{\mathbf{p}}_{c_1} & \text{nếu chỉ có 1 nhóm hợp lệ} \\
+0{,}75\,\hat{\mathbf{p}}_{c_1} + 0{,}25\,\hat{\mathbf{p}}_{c_2} & \text{nếu có 2 nhóm hợp lệ} \\
+0{,}55\,\hat{\mathbf{p}}_{c_1} + 0{,}25\,\hat{\mathbf{p}}_{c_2} + 0{,}20\,\hat{\mathbf{p}}_{c_3} & \text{nếu có 3 nhóm hợp lệ}
+\end{cases}, \qquad
+\mathbf{p}_u = \frac{\mathbf{p}'_u}{\|\mathbf{p}'_u\|_2}
+\label{eq:profile-vector}
+\end{equation}
+\begin{itemize}
+    \item \textbf{Đầu vào / Đầu ra:} Đầu vào là các vector sản phẩm $\mathbf{v}_k \in \mathbb{R}^{384}$ và trọng số $w_k$; đầu ra là vector đơn vị $\mathbf{p}_u \in \mathbb{R}^{384}$ ($\|\mathbf{p}_u\|_2 = 1$) lưu vào cột \texttt{profile\_vector}.
+    \item \textbf{Lý do áp dụng:} Tránh để một danh mục phụ có vài lượt xem lấn át hoàn toàn nhu cầu chính, đồng thời vẫn giữ được mối quan tâm song song và đảm bảo phép tính Cosine tương thích với chỉ mục HNSW.
+\end{itemize}
+
+\subsection{Danh mục quan tâm, thương hiệu và khoảng giá ưu tiên}
+\begin{itemize}
+    \item \textbf{Danh mục quan tâm:} Lưu tối đa $3$ tên danh mục đứng đầu vào cấu trúc danh mục ưu tiên của hồ sơ người dùng.
+    \item \textbf{Thương hiệu quan tâm:} Hệ thống hiện tại \textbf{chưa lưu và không tính điểm riêng cho thương hiệu quan tâm}; thông tin thương hiệu chỉ ảnh hưởng gián tiếp thông qua văn bản embedding ngữ nghĩa của sản phẩm.
+    \item \textbf{Khoảng giá ưu tiên:} Tính theo mức giá trung bình có trọng số $\bar{P}_{c_1}$ của \textbf{danh mục chủ đạo} $c_1$:
+    \begin{equation}
+    \bar{P}_{c_1} = \frac{\sum_{k \in c_1} w_k P_k}{\sum_{k \in c_1} w_k}, \qquad
+    P_{\min} = \max\left(0,\, 0{,}65\,\bar{P}_{c_1}\right), \qquad
+    P_{\max} = 1{,}45\,\bar{P}_{c_1}
+    \label{eq:price-range}
+    \end{equation}
+    Biên độ $[-35\%, +45\%]$ cho phép mở rộng lên phân khúc cấu hình nhỉnh hơn một chút nếu người dùng cân nhắc nâng cấp.
+\end{itemize}
+
+\section{Thuật toán truy xuất và xếp hạng sản phẩm}
+\subsection{Ba chế độ thích ứng động và tỷ lệ pha trộn ứng viên}
+Dựa trên tổng số tương tác $N$, bộ đánh giá trạng thái hành vi xác định chế độ vận hành và tỷ trọng pha trộn danh sách ứng viên (khác hoàn toàn với trọng số trong công thức xếp hạng điểm bên dưới):
+\begin{itemize}
+    \item \textbf{\texttt{COLD\_START} ($N \le 0$ hoặc chưa có vector hồ sơ):} Tỷ trọng vector $= 0{,}00$, tỷ trọng dự phòng $= 1{,}00$. Bộ gợi ý khởi đầu lạnh lấy các sản phẩm đang hoạt động và còn tồn kho, sắp xếp ưu tiên theo mức độ nổi bật, bán chạy, điểm đánh giá trung bình, số lượt đánh giá và thời gian tạo mới nhất.
+    \item \textbf{\texttt{EXPLORING} ($1 \le N \le 5$):} Tỷ trọng ứng viên vector là $0{,}25$ (khi $1 \le N \le 2$) hoặc $0{,}45$ (khi $3 \le N \le 5$); phần còn lại ($0{,}75$ hoặc $0{,}55$) lấy từ danh sách khởi đầu lạnh để vừa bám nhu cầu ban đầu vừa kích thích khám phá. Số lượng lấy từ vector là $\max(1, \operatorname{round}(K \times w_{\text{vec}}))$.
+    \item \textbf{\texttt{PERSONALIZED} ($N \ge 6$):} Tỷ trọng pha trộn vector mục tiêu ở tầng đánh giá trạng thái hành vi là $0{,}70$ (khi $6 \le N \le 10$) hoặc $0{,}85$ (khi $N > 10$), phản ánh mức độ ưu tiên ứng viên cá nhân hóa tăng dần theo độ dày lịch sử tương tác (phần còn lại $0{,}30$ hoặc $0{,}15$ đóng vai trò dự phòng đa dạng hóa). Khi sang bước điều phối truy xuất $K$ vị trí cá nhân hóa, hệ thống áp dụng cơ chế \textbf{hạn ngạch động theo danh mục} với tỷ lệ mục tiêu \textbf{60\% Chính (Primary) : 25\% Phụ 1 (Secondary) : 15\% Phụ 2 (Tertiary)} trên tối đa 3 nhóm danh mục quan tâm hàng đầu (tự động dồn vị trí dư nếu một danh mục thiếu ứng viên). Như vậy, tỷ trọng $70\%/85\%$ quyết định \textit{mức độ cá nhân hóa tổng thể so với gợi ý phổ biến}, còn hạn ngạch $60:25:15$ quyết định \textit{tỷ lệ phân bổ giữa các danh mục} trong phần cá nhân hóa đó; trường hợp tổng ứng viên cá nhân hóa thu được từ 3 tầng vẫn $< K$, hệ thống tự động bù phần thiếu từ cơ chế gợi ý dự phòng.
+\end{itemize}
+
+\subsection{Truy xuất kết hợp SQL -- Vector 3 tầng và quy tắc loại trừ}
+Quy trình truy xuất ứng viên theo danh mục kết hợp lọc quan hệ SQL và truy vấn tương đồng Cosine trên \texttt{pgvector} ($S_{\text{vector}} = 1 - (\mathbf{e}_p \Leftrightarrow \mathbf{p}_u)$) qua 3 tầng nới lỏng dần để tránh danh sách rỗng:
+\begin{enumerate}
+    \item \textbf{Tầng 1 (Chính xác):} Đúng danh mục mục tiêu và mức giá nằm trong $[P_{\min}, P_{\max}]$.
+    \item \textbf{Tầng 2 (Nới lỏng giá):} Nếu chưa đủ ứng viên, giữ nguyên danh mục và bỏ điều kiện khoảng giá.
+    \item \textbf{Tầng 3 (Toàn danh mục -- chỉ áp dụng cho danh mục chính):} Nếu vẫn thiếu, truy xuất tương đồng vector trên toàn bộ danh mục sản phẩm hợp lệ.
+\end{enumerate}
+Trong cả 3 tầng, hệ thống đều \textbf{loại trừ} sản phẩm bị ẩn hoặc xóa mềm, sản phẩm thuộc danh mục bị ẩn, sản phẩm hết hàng và các sản phẩm người dùng đã mua trong $30$ ngày gần nhất.
+
+\subsection{Công thức Hybrid Ranking và giải thích lý do gợi ý}
+Sau khi thu thập danh sách ứng viên, bộ xếp hạng đa tiêu chí tính điểm tổng hợp từ đúng $4$ thành phần thực tế (không có thành phần điểm thương hiệu):
+\begin{equation}
+S_{\text{total}}(p, u) = 0{,}50\,S_{\text{vector}} + 0{,}25\,S_{\text{behavior}} + 0{,}15\,S_{\text{price}} + 0{,}10\,S_{\text{spec}}
+\label{eq:hybrid-ranking}
+\end{equation}
+Trường hợp sản phẩm ứng viên chưa có vector embedding, hệ thống tự động chuẩn hóa lại trọng số theo công thức dự phòng:
+\begin{equation}
+S_{\text{fallback}}(p, u) = 0{,}85 \times \left(0{,}50\,S_{\text{behavior}} + 0{,}30\,S_{\text{price}} + 0{,}20\,S_{\text{spec}}\right)
+\label{eq:hybrid-fallback}
+\end{equation}
+Cách tính chi tiết từng thành phần điểm (đều chuẩn hóa về $[0, 1]$):
+\begin{enumerate}
+    \item \textbf{Vector Similarity Score ($S_{\text{vector}} \in [0, 1]$):} Vì Cosine Similarity về mặt toán học nằm trong $[-1, 1]$, bộ xếp hạng thực hiện giới hạn giá trị trong miền xác định (\textit{clamp}) đối với $s_{\text{raw}} = 1 - (\mathbf{e}_p \Leftrightarrow \mathbf{p}_u)$ về đoạn $[0, 1]$: $S_{\text{vector}} = \max(0{,}0;\, \min(1{,}0;\, s_{\text{raw}}))$.
+    \item \textbf{Behavior / Category Score ($S_{\text{behavior}}$):} $1{,}00$ nếu thuộc danh mục Primary; $0{,}85$ nếu thuộc Secondary; $0{,}70$ nếu thuộc Tertiary; $0{,}35$ nếu thuộc danh mục khác.
+    \item \textbf{Price Score ($S_{\text{price}}$):}
+    \[
+    S_{\text{price}}(P) = \begin{cases}
+    1{,}00 & \text{nếu } P_{\min} \le P \le P_{\max} \\
+    \max\left(0{,}20,\, \frac{P}{P_{\min}}\right) & \text{nếu } P < P_{\min} \\
+    \max\left(0{,}20,\, \frac{P_{\max}}{P}\right) & \text{nếu } P > P_{\max} \\
+    0{,}85 & \text{nếu thiếu dữ liệu giá}
+    \end{cases}
+    \]
+    \item \textbf{Specification Score ($S_{\text{spec}}$):} Hệ thống phân loại sản phẩm vào 1 trong 5 nhóm thiết bị (\texttt{LAPTOP}, \texttt{SMARTPHONE}, \texttt{AUDIO}, \texttt{ACCESSORY}, \texttt{OTHER}) và trích xuất tập từ khóa biểu diễn đặc trưng cấu hình (\textit{token cấu hình}) chuẩn hóa $T(p)$ từ tên, mô tả ngắn và thông số JSONB (ví dụ \texttt{laptop:form:gaming}, \texttt{laptop:ram:16gb}, \texttt{laptop:gpu:discrete}). Gọi $U_g$ là tập từ khóa cấu hình trích xuất từ lịch sử tương tác của người dùng trong cùng nhóm $g$:
+    \[
+    \text{overlap}(p, U_g) = \frac{|T(p) \cap U_g|}{\max(1,\, |U_g|)}
+    \]
+    \[
+    S_{\text{spec}}(p, U_g) = \begin{cases}
+    0{,}65 & \text{nếu } T(p) = \emptyset \\
+    0{,}70 & \text{nếu } U_g = \emptyset \\
+    \min\bigl(1{,}00;\, 0{,}35 + 0{,}65 \times \text{overlap}(p, U_g)\bigr) & \text{nếu } T(p) \ne \emptyset \text{ và } U_g \ne \emptyset
+    \end{cases}
+    \]
+\end{enumerate}
+
+Danh sách sau khi sắp xếp giảm dần theo $S_{\text{total}}$ được chọn Top-$K$, gắn huy hiệu (\texttt{FOR\_YOU} cho hạng 1, \texttt{CHOICE} cho hạng 2--3; hoặc \texttt{BEST}/\texttt{HOT} ở chế độ khởi đầu lạnh) và sinh nhãn giải thích theo mẫu giải thích lý do gợi ý (\textit{XAI template}, ví dụ: \textit{``Phù hợp 92\% với nhu cầu Laptop của bạn''}).
+
+\section{Ví dụ minh họa tính toán xuyên suốt (15 bước)}
+Để minh họa tường minh quy trình toán học, xét người dùng $U$ có nhu cầu tìm mua \textbf{Laptop Gaming}. \textit{Lưu ý: Các vector 4 chiều dưới đây là ví dụ toán học đơn giản hóa được chuẩn hóa $L_2$ bằng Python/NumPy để minh họa phép tính thủ công, không phải vector 384 chiều thực tế do mô hình \texttt{all-MiniLM-L6-v2} sinh ra.}
+
+\begin{enumerate}
+    \item \textbf{Thông tin sản phẩm ban đầu:}
+    \begin{itemize}
+        \item $P_1$: \textit{Laptop ASUS ROG Strix G16} ($35{,}00$ triệu VNĐ, \texttt{CPU: Core i7; RAM: 16GB; GPU: RTX 4060});
+        \item $P'_1$: \textit{Laptop Lenovo Legion 5} ($33{,}00$ triệu VNĐ);
+        \item $P_{\text{tn}}$: \textit{Tai nghe Bluetooth} ($1{,}20$ triệu VNĐ);
+        \item Ứng viên $C_1$: \textit{Acer Predator Helios} ($34{,}00$ triệu VNĐ);
+        \item Ứng viên $C_2$: \textit{Laptop HP 250 Văn phòng} ($14{,}00$ triệu VNĐ).
+    \end{itemize}
+    \item \textbf{Văn bản chuẩn hóa đầu vào cho mô hình ngôn ngữ:}
+    \texttt{"Tên: Laptop ASUS ROG Strix G16\textbackslash nThương hiệu: ASUS\textbackslash nDanh mục: Laptop\textbackslash nThông số: CPU: Core i7; RAM: 16GB; GPU: RTX 4060; "}
+    \item \textbf{Vector embedding đơn giản hóa (4 chiều, chuẩn hóa $L_2$):}
+    $\mathbf{v}(P_1) = (0.8006, 0.2002, 0.5604, 0.0701)$, $\mathbf{v}(P_{\text{tn}}) = (0.0999, 0.1498, 0.0999, 0.9786)$, $\mathbf{v}(P'_1) = (0.7795, 0.2199, 0.5796, 0.0899)$, $\mathbf{v}(C_1) = (0.8205, 0.1801, 0.5403, 0.05)$, $\mathbf{v}(C_2) = (0.1998, 0.9192, 0.3297, 0.0799)$ (mọi vector đều có $\|\mathbf{v}\|_2 = 1{,}0000$).
+    \item \textbf{Lịch sử hành vi sắp xếp mới nhất trước (đúng thứ tự thời gian):}
+    (a) $k=0$ ($\Delta t_0 = 0$ giây -- hiện tại): \texttt{ADD\_TO\_CART} trên $P_1$;
+    (b) $k=1$ ($\Delta t_1 = 300$ giây -- cách 5 phút): lướt nhầm \texttt{VIEW} $2$ giây trên $P_{\text{tn}}$;
+    (c) $k=2$ ($\Delta t_2 = 604{,}800$ giây -- cách 7 ngày): \texttt{VIEW} $20$ giây trên $P'_1$.
+    \item \textbf{Trọng số hành vi theo quy tắc chấm điểm:}
+    $w_{\text{event}}(0) = 4{,}50$; $w_{\text{event}}(1) = 0{,}15$ (\texttt{VIEW} $<3$s); $w_{\text{event}}(2) = 1{,}80$ (\texttt{VIEW} $\ge 15$s).
+    \item \textbf{Trọng số sau Temporal Decay (7 ngày) và Session Recency:}
+    \begin{itemize}
+        \item $k=0$: $w_0 = 4{,}50 \times 1{,}0000 \times (0{,}55 + 0{,}45 \times 0{,}95^0) = 4.5000$
+        \item $k=1$: $w_1 = 0{,}15 \times 0{,}9997 \times (0{,}55 + 0{,}45 \times 0{,}95^1) = 0.1466$
+        \item $k=2$: $w_2 = 1{,}80 \times 0{,}5000 \times (0{,}55 + 0{,}45 \times 0{,}95^2) = 0.8605$
+    \end{itemize}
+    \item \textbf{Trọng số nhóm danh mục và lọc nhiễu:}
+    Nhóm \textit{Laptop} có $W_{\text{Laptop}}^{\text{raw}} = 4.5000 + 0.8605 = 5.3605$, có hành vi ý định cao ($\alpha = 2{,}50$) $\Rightarrow W_{\text{Laptop}} = 13.4013$. Nhóm \textit{Tai nghe} có $\text{count}=1$, thời lượng $2$s $<3$s ($\alpha = 0{,}20$) $\Rightarrow W_{\text{Tai nghe}} = 0.0293$, chiếm tỷ trọng $0.00218 < 0{,}03$ nên bị loại bỏ khỏi hồ sơ.
+    \item \textbf{Vector hồ sơ sở thích thô:}
+    $\bar{\mathbf{p}}_u = \frac{4.5000\,\mathbf{v}(P_1) + 0.8605\,\mathbf{v}(P'_1)}{5.3605} = (0{,}7972;\, 0{,}2033;\, 0{,}5635;\, 0{,}0732)$.
+    \item \textbf{Chuẩn hóa $L_2$ vector hồ sơ:}
+    $\mathbf{p}_u = \bar{\mathbf{p}}_u / \|\bar{\mathbf{p}}_u\|_2 = (0.7973, 0.2033, 0.5636, 0.0733)$.
+    \item \textbf{Khoảng giá ưu tiên:}
+    $\bar{P} = \frac{4.5000 \times 35 + 0.8605 \times 33}{5.3605} = 34.68$ triệu VNĐ $\Rightarrow [P_{\min}, P_{\max}] = [22.54;\, 50.28]$ triệu VNĐ.
+    \item \textbf{Cosine Similarity của từng ứng viên:}
+    $S_{\text{vector}}(C_1) = \mathbf{v}(C_1) \cdot \mathbf{p}_u = 0.9989$; $S_{\text{vector}}(C_2) = \mathbf{v}(C_2) \cdot \mathbf{p}_u = 0.5379$.
+    \item \textbf{Truy xuất danh sách ứng viên:} Với $N=3$ tương tác, hệ thống ở chế độ \texttt{EXPLORING} (tỷ trọng ứng viên vector $45\%$ kết hợp $55\%$ Cold-Start). $C_1$ được truy xuất ở Tầng 1 (đúng danh mục và tầm giá), $C_2$ xuất hiện ở Tầng 2 hoặc danh sách Cold-Start.
+    \item \textbf{Tính các điểm thành phần:}
+    Từ lịch sử tương tác ($P_1, P'_1$), tập từ khóa cấu hình hồ sơ của người dùng là $U_{\text{LAPTOP}} = \{\texttt{laptop:form:gaming},\, \texttt{laptop:ram:16gb},\, \texttt{laptop:gpu:discrete}\}$ ($|U_{\text{LAPTOP}}| = 3$).
+    \begin{itemize}
+        \item Với $C_1$: $S_{\text{behavior}} = 1{,}00$, $S_{\text{price}} = 1{,}0000$. Tập từ khóa của $C_1$ là $T(C_1) = \{\texttt{laptop:form:gaming},\, \texttt{laptop:ram:16gb}\}$, phép giao $T(C_1) \cap U_{\text{LAPTOP}} = \{\texttt{laptop:form:gaming},\, \texttt{laptop:ram:16gb}\}$ cho $\text{overlap}(C_1, U_{\text{LAPTOP}}) = \frac{2}{3}$, suy ra $S_{\text{spec}}(C_1) = 0{,}35 + 0{,}65 \times (2/3) = 0.7833$.
+        \item Với $C_2$: $S_{\text{behavior}} = 1{,}00$, $S_{\text{price}} = 14{,}00 / 22.54 = 0.6211$. Tập từ khóa của $C_2$ là $T(C_2) = \{\texttt{laptop:form:office},\, \texttt{laptop:ram:8gb}\}$, phép giao $T(C_2) \cap U_{\text{LAPTOP}} = \emptyset$ cho $\text{overlap}(C_2, U_{\text{LAPTOP}}) = \frac{0}{3} = 0$, suy ra $S_{\text{spec}}(C_2) = 0{,}3500$.
+    \end{itemize}
+    \item \textbf{Tính điểm tổng hợp Hybrid Ranking:}
+    $S_{\text{total}}(C_1) = 0{,}50(0.9989) + 0{,}25(1{,}00) + 0{,}15(1{,}0000) + 0{,}10(0.7833) = \mathbf{0.9778}$;
+    $S_{\text{total}}(C_2) = 0{,}50(0.5379) + 0{,}25(1{,}00) + 0{,}15(0.6211) + 0{,}10(0{,}3500) = \mathbf{0.6471}$.
+    \item \textbf{Xếp hạng và hiển thị:} $C_1$ ($0.9778$) đứng đầu, loại bỏ các sản phẩm đã mua trong $30$ ngày và hiển thị kèm huy hiệu \texttt{FOR\_YOU}.
+\end{enumerate}
+
+\chapter{PHÂN TÍCH VÀ THIẾT KẾ HỆ THỐNG}
+
+\section{Kiến trúc tổng thể hệ thống}
+Hệ thống TechWiseAI được thiết kế theo mô hình kiến trúc phân tầng kết hợp dịch vụ AI chuyên biệt nhằm tách biệt giao diện, nghiệp vụ bán hàng, suy luận học máy và lưu trữ dữ liệu:
+\begin{itemize}
+    \item \textbf{Tầng Giao diện (Frontend -- Next.js 15 / React 19 / TypeScript):} Đảm nhiệm hiển thị cửa hàng, trang quản trị, quản lý trạng thái giỏ hàng/so sánh/yêu thích, đồng thời tích hợp cơ chế theo dõi hành vi người dùng theo thời gian thực.
+    \item \textbf{Tầng Nghiệp vụ Trung tâm (Backend -- Java 17 / Spring Boot 4.1.0):} Tổ chức theo mô hình \textit{Modular Monolith} (tầng tiếp nhận yêu cầu, tầng xử lý nghiệp vụ, tầng truy cập dữ liệu và đối tượng trao đổi), xử lý xác thực JWT, đơn hàng, thanh toán VNPay, blog, đánh giá, ẩn/xóa mềm sản phẩm và điều phối hệ thống gợi ý.
+    \item \textbf{Tầng Dịch vụ AI (Python FastAPI):} Gồm các dịch vụ tách biệt: dịch vụ sinh vector AI (biểu diễn văn bản sản phẩm bằng \texttt{all-MiniLM-L6-v2} 384 chiều phục vụ gợi ý và vector ảnh \texttt{google/siglip-base-patch16-224} 768 chiều cho tìm kiếm hình ảnh) và dịch vụ Chatbot tư vấn RAG (\texttt{BAAI/bge-m3}, bộ xếp hạng lại \texttt{BAAI/bge-reranker-base} cùng mô hình ngôn ngữ \textbf{Google Gemini} \texttt{gemini-3.1-flash-lite}).
+    \item \textbf{Tầng Lưu trữ (PostgreSQL 17 + pgvector 0.8.6):} Lưu trữ đồng thời dữ liệu quan hệ nghiệp vụ và dữ liệu vector embedding. \textit{Lưu ý: Hệ thống không triển khai bộ nhớ đệm Redis ở tầng máy chủ; việc giảm lặp yêu cầu phía giao diện sử dụng cơ chế bộ nhớ đệm cục bộ trong phiên trình duyệt.}
+\end{itemize}
+
+\begin{figure}[H]
+    \centering
+    \makebox[\textwidth][c]{\includegraphics[width=1.15\textwidth]{Image/Kien_truc_tong_the_TechWiseAI.drawio.png}}
+    \caption{Kiến trúc tổng thể hệ thống TechWiseAI}
+    \label{fig:system-architecture}
+\end{figure}
+
+Ở mức chức năng toàn hệ thống, sơ đồ phân rã chức năng tổng quan (Hình~\ref{fig:fdd_techwiseai}), sơ đồ Use Case tổng quát (Hình~\ref{fig:uc-tong-quat}) và sơ đồ thực thể -- liên kết toàn hệ thống (Hình~\ref{fig:techwiseai-erd}) mô tả bối cảnh tích hợp chung của nhóm đồ án. Các mục tiếp theo đi sâu vào phần thiết kế chi tiết do cá nhân trực tiếp đảm nhiệm.
+
+\begin{figure}[H]
+    \centering
+    \makebox[\textwidth][c]{\includegraphics[width=1.15\textwidth]{Image/FDD_Tong_quan.drawio.png}}
+    \caption{Sơ đồ phân rã chức năng tổng quan hệ thống TechWiseAI}
+    \label{fig:fdd_techwiseai}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \makebox[\textwidth][c]{\includegraphics[width=1.15\textwidth]{Image/UC-00_Use_Case_Tong_Quat_Chinh_Sua.drawio.png}}
+    \caption{Sơ đồ Use Case tổng quát hệ thống TechWiseAI}
+    \label{fig:uc-tong-quat}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \makebox[\textwidth][c]{\includegraphics[width=1.15\textwidth]{Image/ERD_TechwiseAI.drawio.png}}
+    \caption{Sơ đồ thực thể -- liên kết tổng thể của hệ thống TechWiseAI}
+    \label{fig:techwiseai-erd}
+\end{figure}
+
+\section{Thiết kế Frontend}
+\subsection{Kiến trúc, phân vùng giao diện và tổ chức thành phần}
+Giao diện người dùng được thiết kế trên nền tảng \textbf{Next.js 15.5.25} (App Router) kết hợp \textbf{React 19.1.4}, \textbf{TypeScript 5} và \textbf{Tailwind CSS 4} theo mô hình tách biệt rõ ràng giữa phân vùng trang, cổng trung gian giao diện (BFF), quản lý trạng thái dùng chung và tầng kết nối API:
+\begin{itemize}
+    \item \textbf{Phân chia ba phân vùng giao diện độc lập:}
+    \begin{itemize}
+        \item \textit{Phân vùng khách hàng:} Bao bọc bởi chuỗi bộ quản lý trạng thái (xác thực, giỏ hàng, yêu thích, so sánh, lịch sử xem gần đây, xem nhanh) cùng thanh điều hướng, chân trang, ngăn kéo so sánh, hộp thoại xem nhanh, khung trò chuyện tư vấn và cơ chế đồng bộ danh mục.
+        \item \textit{Phân vùng xác thực:} Bố cục tối giản độc lập cho các trang đăng nhập, đăng ký và quên mật khẩu.
+        \item \textit{Phân vùng quản trị:} Giao diện quản trị với thanh điều hướng bên cố định trên màn hình lớn, thanh tiêu đề ghim trên cùng hiển thị số lượng đơn hàng chờ xử lý và cơ chế kiểm tra quyền quản trị viên trước khi hiển thị nội dung.
+    \end{itemize}
+    \item \textbf{Thành phần giao diện tái sử dụng:} Tổ chức theo từng miền chức năng gồm bộ điều khiển cơ bản, thẻ sản phẩm, khối trang chủ (trong đó có khối gợi ý \textit{``Dành riêng cho bạn''}), giỏ hàng, so sánh, tìm kiếm, quản trị và thành phần dùng chung.
+    \item \textbf{Cơ chế theo dõi và cổng kết nối API:} Tầng giao diện tích hợp cơ chế theo dõi hành vi người dùng (đo thời gian dừng xem thực tế), tầng chuẩn hóa gọi HTTP xử lý lỗi dịch vụ AI (mã 503/504), bộ nhớ đệm cục bộ trong phiên (giới hạn 180 mục, khử trùng lặp yêu cầu đồng thời) và cổng trung gian giao diện chuyển tiếp thông tin xác thực, cookie cùng mã định danh phiên.
+\end{itemize}
+
+\subsection{Quản lý trạng thái, xác thực, đồng bộ dữ liệu và Responsive}
+\begin{itemize}
+    \item \textbf{Quản lý trạng thái:} Sử dụng cơ chế trạng thái ngữ cảnh tích hợp sẵn của React thay cho thư viện ngoài, giúp đồng bộ giỏ hàng, danh sách yêu thích, so sánh tối đa 4 sản phẩm (lưu bền vững trên trình duyệt) và lịch sử xem gần đây.
+    \item \textbf{Xác thực và phân quyền:} Lưu token xác thực JWT với thời hạn phiên $60$ phút, kiểm soát duy nhất một phiên hoạt động đồng thời; bảo vệ các trang yêu cầu đăng nhập của khách hàng và kiểm tra vai trò quản trị ở trang quản trị.
+    \item \textbf{Xử lý Loading, Error, Empty State và Đồng bộ đa tab:} Sử dụng giao diện chờ tải dạng khung xương chuyển động nhịp nhàng, màn hình thông báo trạng thái rỗng thân thiện và kênh truyền thông điệp nội bộ trình duyệt để đồng bộ tức thì trạng thái đăng nhập, giỏ hàng, yêu thích và cập nhật danh mục giữa các tab đang mở.
+    \item \textbf{Responsive Design:} Giao diện thiết kế theo hướng \textit{mobile-first} với hệ thống điểm ngắt màn hình chuẩn, chuyển đổi linh hoạt giữa trình đơn trượt gọn trên thiết bị di động và trình đơn mở rộng đa cột trên máy tính.
+\end{itemize}
+
+\section{Thiết kế các chức năng Backend cá nhân}
+Bảng~\ref{tab:backend-personal-design} tổng hợp đặc tả nghiệp vụ chi tiết cho bốn nhóm chức năng Backend do cá nhân trực tiếp đảm nhiệm (bên cạnh module Recommendation).
+
+\begin{table}[H]
+    \centering
+    \caption{Đặc tả thiết kế nghiệp vụ các chức năng Backend cá nhân}
+    \label{tab:backend-personal-design}
+    \renewcommand{\arraystretch}{1.3}
+    {\small\setlength{\tabcolsep}{4pt}\begin{tabularx}{\textwidth}{|>{\raggedright\arraybackslash}p{2.3cm}|>{\raggedright\arraybackslash}p{2.8cm}|>{\raggedright\arraybackslash}X|>{\raggedright\arraybackslash}p{3.4cm}|}
+        \hline
+        \textbf{Chức năng} & \textbf{Tác nhân \& Đầu vào} & \textbf{Điều kiện \& Luồng xử lý chính} & \textbf{Ngoại lệ \& Tác động CSDL} \\
+        \hline
+        Quên và đặt lại mật khẩu & Khách truy cập; \texttt{email}, \texttt{otp}, \texttt{newPassword} ($\ge 6$ ký tự) & Kiểm tra \texttt{email} tồn tại, sinh OTP 6 chữ số bằng \texttt{SecureRandom}, lưu hạn $15$ phút (\texttt{used=false}). Khi đặt lại: đối chiếu OTP hợp lệ chưa dùng, băm mật khẩu mới khác mật khẩu cũ. & 404 nếu email không tồn tại; 400 nếu OTP sai/hết hạn. Ghi bảng \texttt{password\_\allowbreak reset\_\allowbreak tokens}, cập nhật \texttt{users.password\_\allowbreak hash}. \\
+        \hline
+        Quản lý Blog & Khách (xem), Admin (CRUD); \texttt{title}, \texttt{slug}, \texttt{authorId}, \texttt{body}, \texttt{blogCategory\allowbreak Ids} & Public lọc theo từ khóa/danh mục. Admin tạo mới sinh ID \texttt{blog-xxxxxxxx}, kiểm tra trùng \texttt{slug}, gắn ánh xạ danh mục; hỗ trợ sửa và xóa bài viết. & 409 Conflict nếu trùng \texttt{slug}; 404 nếu không tìm thấy. Cập nhật bảng \texttt{blogs} và \texttt{blog\_\allowbreak category\_\allowbreak mappings}. \\
+        \hline
+        Đánh giá sản phẩm & Khách hàng (đã mua), Admin (kiểm duyệt); \texttt{rating} (1--5), \texttt{title}, \texttt{comment} & Kiểm tra đăng nhập, đã từng mua sản phẩm (\texttt{order\_items}) và chưa đánh giá sản phẩm đó. Lưu đánh giá \texttt{APPROVED}, tính lại điểm trung bình và tổng lượt đánh giá. Admin có thể phản hồi, đổi trạng thái hoặc xóa. & 401/403 nếu chưa đăng nhập hoặc chưa mua; 400 nếu đánh giá trùng. Cập nhật \texttt{reviews} và \texttt{products.\allowbreak rating\_\allowbreak average}, \texttt{review\_count}. \\
+        \hline
+        Ẩn và xóa mềm sản phẩm & Quản trị viên; \texttt{productId}, \texttt{active}, \texttt{hard} & Chuyển trạng thái \texttt{active = false} (ẩn/xóa mềm mặc định) để loại khỏi trang bán hàng và gợi ý mà vẫn giữ lịch sử đơn hàng. Nếu \texttt{hard=true}, chỉ xóa khi sản phẩm chưa có đơn hàng. & 400 nếu xóa cứng sản phẩm đã có đơn hàng. Cập nhật \texttt{products.active} hoặc xóa \texttt{cart\_items}, \texttt{product\_images}, \texttt{products}. \\
+        \hline
+    \end{tabularx}}
+\end{table}
+
+\section{Thiết kế chi tiết Recommendation System}
+Module Recommendation System được thiết kế tách biệt thành hai luồng chính: (1) \textbf{Luồng ghi nhận hành vi và cập nhật hồ sơ sở thích} (chạy bất đồng bộ sau khi giao dịch cơ sở dữ liệu hoàn tất) và (2) \textbf{Luồng truy xuất và cung cấp sản phẩm gợi ý} (phản hồi thời gian thực).
+
+\subsection{Sơ đồ phân rã chức năng và Use Case}
+Sơ đồ phân rã chức năng (Hình~\ref{fig:rec-fdd}) chia module Recommendation thành 4 nhánh: Biểu diễn vector sản phẩm, Thu thập và xử lý hành vi, Xây dựng hồ sơ sở thích và Truy xuất -- Xếp hạng gợi ý.
+
+Sơ đồ Use Case (Hình~\ref{fig:rec-usecase}) xác định các tác nhân chính gồm \textbf{Khách vãng lai}, \textbf{Khách hàng (Đã đăng nhập)} kế thừa quyền tương tác của khách vãng lai cùng chức năng hợp nhất và cách ly dữ liệu phiên, và \textbf{Quản trị viên} (cập nhật sản phẩm kích hoạt đồng bộ vector đặc trưng). Điểm quan trọng trong thiết kế thực tế là việc cập nhật hồ sơ sở thích được kích hoạt bất đồng bộ theo sự kiện ngay sau khi giao dịch lưu tương tác hoàn tất, hoàn toàn không sử dụng bộ lập lịch định kỳ.
+
+\begin{figure}[H]
+    \centering
+    \makebox[\textwidth][c]{\includegraphics[width=1.12\textwidth]{Image/rec_fdd.png}}
+    \caption{Sơ đồ phân rã chức năng (FDD) module Recommendation System}
+    \label{fig:rec-fdd}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \makebox[\textwidth][c]{\includegraphics[width=1.12\textwidth]{Image/rec_usecase_drawio.png}}
+    \caption{Sơ đồ Use Case chi tiết module Recommendation System}
+    \label{fig:rec-usecase}
+\end{figure}
+
+\subsection{Sơ đồ kiến trúc, hoạt động, tuần tự và luồng dữ liệu}
+\begin{itemize}
+    \item \textbf{Kiến trúc chi tiết (Hình~\ref{fig:rec-architecture}):} Thể hiện rõ luồng giao tiếp từ cơ chế theo dõi hành vi và khối hiển thị gợi ý tại Tầng Giao diện qua cổng trung gian giao diện đến Bộ tiếp nhận \& Quản lý định danh phiên, Bộ thu thập \& Xử lý hành vi, Bộ điều phối sự kiện bất đồng bộ, Bộ xây dựng hồ sơ sở thích, Bộ điều phối gợi ý cá nhân hóa, Bộ gợi ý khởi đầu lạnh, Bộ xếp hạng đa tiêu chí và Bộ biểu diễn vector sản phẩm, kết nối tới PostgreSQL/pgvector và dịch vụ sinh vector AI.
+    \item \textbf{Sơ đồ hoạt động (Hình~\ref{fig:rec-activity}):} Tách bạch Luồng 1 (đo Dwell Time $\rightarrow$ gộp VIEW 30 phút / khử trùng lặp 15 giây $\rightarrow$ tính suy giảm 7 ngày, lọc nhiễu và chuẩn hóa L2) và Luồng 2 (phân nhánh \texttt{COLD\_START}, \texttt{EXPLORING} $25\%/45\%$, \texttt{PERSONALIZED} hạn ngạch $60:25:15$ $\rightarrow$ truy xuất 3 tầng $\rightarrow$ chấm điểm Hybrid).
+    \item \textbf{Sơ đồ tuần tự (Hình~\ref{fig:rec-sequence}) và Luồng dữ liệu DFD (Hình~\ref{fig:rec-dfd}):} Minh họa đầy đủ trình tự tương tác giữa các thành phần chức năng, dữ liệu đầu vào, nơi chuẩn hóa, nơi sinh embedding, kho dữ liệu đọc/ghi (\texttt{D1}--\texttt{D4}) và kết quả trả về cho giao diện.
+\end{itemize}
+
+\begin{figure}[H]
+    \centering
+    \makebox[\textwidth][c]{\includegraphics[width=1.12\textwidth]{Image/rec_architecture_drawio.png}}
+    \caption{Sơ đồ kiến trúc chi tiết module Recommendation System}
+    \label{fig:rec-architecture}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \makebox[\textwidth][c]{\includegraphics[width=1.12\textwidth]{Image/rec_activity_drawio.png}}
+    \caption{Sơ đồ hoạt động hai luồng xử lý của module Recommendation System}
+    \label{fig:rec-activity}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \makebox[\textwidth][c]{\includegraphics[width=1.12\textwidth]{Image/rec_sequence_drawio.png}}
+    \caption{Sơ đồ tuần tự module Recommendation System}
+    \label{fig:rec-sequence}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \makebox[\textwidth][c]{\includegraphics[width=1.12\textwidth]{Image/rec_dfd.png}}
+    \caption{Sơ đồ luồng dữ liệu (DFD) module Recommendation System}
+    \label{fig:rec-dfd}
+\end{figure}
+
+\subsection{Luồng chuyển đổi định danh và cách ly dữ liệu}
+Hệ thống quản lý định danh xuyên suốt giữa phiên vãng lai và tài khoản người dùng thông qua Bộ quản lý định danh phiên:
+\begin{enumerate}
+    \item \textbf{Phiên khách vãng lai (Guest Session):} Khi khách chưa đăng nhập truy cập, hệ thống cấp phát mã phiên có chữ ký HMAC-SHA256 dạng \texttt{s\_<32\_hex>.<16\_hex\_hmac>} qua cookie bảo mật HttpOnly (hạn 30 ngày) và header định danh phiên. Chữ ký được kiểm tra ở mọi yêu cầu và tách bỏ phần hậu tố trước khi lưu xuống PostgreSQL (\texttt{s\_<32\_hex>}).
+    \item \textbf{Hợp nhất lịch sử khi đăng nhập:} Khi người dùng đăng nhập thành công, hệ thống đọc mã phiên khách vãng lai hiện tại và kích hoạt cơ chế hợp nhất lịch sử tương tác để cập nhật định danh tài khoản cho toàn bộ bản ghi hành vi thuộc phiên vãng lai đó, xóa hồ sơ tạm của khách vãng lai và xóa cookie phiên cũ. \textit{Lưu ý kỹ thuật:} Do tiến trình cập nhật hồ sơ bất đồng bộ được gọi khi giao dịch hợp nhất đang mở, trong một số trường hợp luồng bất đồng bộ có thể đọc trước khi giao dịch cam kết xong; dữ liệu lịch sử vẫn được bảo toàn và sẽ đồng bộ ở lần tương tác kế tiếp.
+    \item \textbf{Cấp phiên mới khi đăng xuất:} Khi người dùng đăng xuất, máy chủ xóa cookie cũ và cấp phát ngay một mã phiên khách vãng lai mới độc lập, đồng thời giao diện xóa mã phiên lưu cục bộ cũ để cách ly hoàn toàn dữ liệu sở thích của tài khoản vừa đăng xuất (người dùng quay về trạng thái \texttt{COLD\_START}).
+\end{enumerate}
+
+\section{Thiết kế cơ sở dữ liệu Recommendation}
+Sơ đồ ERD riêng của module Recommendation (Hình~\ref{fig:rec-erd}) gồm 7 thực thể cốt lõi: \texttt{users}, \texttt{categories}, \texttt{products}, \texttt{user\_interaction\_events}, \texttt{user\_recommendation\_profiles}, \texttt{orders} và \texttt{order\_items}.
+
+\begin{figure}[H]
+    \centering
+    \makebox[\textwidth][c]{\includegraphics[width=1.12\textwidth]{Image/rec_erd.png}}
+    \caption{Sơ đồ thực thể -- liên kết (ERD) riêng của Recommendation System}
+    \label{fig:rec-erd}
+\end{figure}
+
+\textbf{Lý do tách riêng lịch sử tương tác và hồ sơ sở thích:} Bảng \texttt{user\_interaction\_events} lưu chuỗi sự kiện thô theo thời gian (\textit{append-only / merge VIEW}), giúp bảo toàn dữ liệu kiểm toán, tính lại hàm suy giảm thời gian khi cần thay đổi công thức và hỗ trợ gộp phiên khi đăng nhập. Ngược lại, bảng \texttt{user\_recommendation\_profiles} lưu trạng thái tổng hợp sẵn (\texttt{profile\_vector}, \texttt{favorite\_categories}, khoảng giá) để API gợi ý \textbf{truy xuất trực tiếp hồ sơ theo định danh} (\texttt{user\_id} hoặc \texttt{session\_id} có ràng buộc \texttt{UNIQUE}) trong thời gian $O(1)$ mà không phải quét lại hàng trăm sự kiện lịch sử ở mỗi lần tải trang chủ. Sau khi lấy được \texttt{profile\_vector}, hệ thống mới sử dụng \textbf{chỉ mục vector HNSW} (\texttt{vector\_cosine\_ops}) trên bảng \texttt{products(embedding)} để truy xuất nhanh các sản phẩm có khoảng cách Cosine gần nhất.
+
+Trong thiết kế cơ sở dữ liệu của hệ thống, module Recommendation sử dụng hai chỉ mục HNSW chuyên biệt:
+\begin{itemize}
+    \item \texttt{idx\_products\_embedding\_hnsw} trên bảng \texttt{products(embedding)} (\texttt{vector(384)}, cấu hình \texttt{m = 16, ef\_construction = 64}), phục vụ truy xuất tương đồng ngữ nghĩa sản phẩm.
+    \item \texttt{idx\_user\_profile\_vector} trên bảng \texttt{user\_recommendation\_profiles\allowbreak(profile\_vector)} (\texttt{vector(384)}, dạng chỉ mục cục bộ \texttt{WHERE profile\_vector IS NOT NULL}).
+\end{itemize}
+
+{\scriptsize\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.24}
+\begin{longtable}{|>{\raggedright\arraybackslash}p{3.6cm}|>{\raggedright\arraybackslash}p{2.3cm}|>{\raggedright\arraybackslash}p{2.3cm}|>{\raggedright\arraybackslash}p{2.8cm}|>{\raggedright\arraybackslash}p{3.8cm}|}
+\caption{Đặc tả dữ liệu các bảng phục vụ Recommendation System}
+\label{tab:rec-db-spec}\\
+\hline
+\textbf{Tên trường} & \textbf{Kiểu dữ liệu} & \textbf{Ràng buộc / Chỉ mục} & \textbf{Ý nghĩa} & \textbf{Vai trò trong Recommendation} \\
+\hline
+\endfirsthead
+\hline
+\textbf{Tên trường} & \textbf{Kiểu dữ liệu} & \textbf{Ràng buộc / Chỉ mục} & \textbf{Ý nghĩa} & \textbf{Vai trò trong Recommendation} \\
+\hline
+\endhead
+\multicolumn{5}{|l|}{\textbf{Bảng \texttt{products} \& \texttt{categories}}} \\ \hline
+\texttt{id} & \texttt{UUID} & PK & Mã định danh sản phẩm & Khóa liên kết sự kiện và trả kết quả \\ \hline
+\texttt{category\_id} & \texttt{UUID} & FK $\rightarrow$ \texttt{categories} & Danh mục sản phẩm & Phân nhóm ý định và lọc tầng 1--2 \\ \hline
+\texttt{price} & \texttt{NUMERIC(15, 2)} & $\ge 0$ & Giá bán hiện tại & Tính $\bar{P}$, $[P_{\min}, P_{\max}]$ và $S_{\text{price}}$ \\ \hline
+\texttt{stock\_\allowbreak quantity} & \texttt{INT} & $\ge 0$ & Tồn kho & Loại trừ sản phẩm hết hàng (\texttt{<= 0}) \\ \hline
+\texttt{active} & \texttt{BOOLEAN} & NOT NULL & Trạng thái hiển thị & Loại trừ sản phẩm ẩn/xóa mềm \\ \hline
+\texttt{specifications} & \texttt{JSONB} & DEFAULT \texttt{'\{\}'} & Thông số kỹ thuật & Đầu vào chuẩn hóa văn bản và tính $S_{\text{spec}}$ \\ \hline
+\texttt{embedding} & \texttt{vector(384)} & Nullable; Chỉ mục HNSW (\texttt{m=16, ef\_c=64}) & Vector ngữ nghĩa SP & Truy xuất Cosine và tổng hợp hồ sơ \\ \hline
+\multicolumn{5}{|l|}{\textbf{Bảng \texttt{user\_interaction\_events}}} \\ \hline
+\texttt{id} & \texttt{UUID} & PK & Mã sự kiện & Định danh bản ghi tương tác \\ \hline
+\texttt{user\_id} & \texttt{UUID} & FK $\rightarrow$ \texttt{users} (Nullable) & ID tài khoản & Gắn kết sở thích người dùng đăng nhập \\ \hline
+\texttt{session\_id} & \texttt{VARCHAR(100)} & NOT NULL & Mã phiên (không HMAC) & Theo dõi khách vãng lai \& gộp phiên \\ \hline
+\texttt{product\_id} & \texttt{UUID} & FK $\rightarrow$ \texttt{products} & Sản phẩm tương tác & Tham chiếu vector và giá sản phẩm \\ \hline
+\texttt{event\_type} & \texttt{VARCHAR(30)} & NOT NULL & Loại hành vi & Phân bậc trọng số \& loại trừ \texttt{PURCHASE} \\ \hline
+\texttt{duration\_\allowbreak seconds} & \texttt{INT} & DEFAULT 0 & Thời gian dừng xem & Lọc nhiễu ($<3$s) hoặc tăng trọng số ($\ge 15$s) \\ \hline
+\texttt{created\_at} & \texttt{TIMESTAMPTZ} & NOT NULL & Thời điểm phát sinh & Tính suy giảm 7 ngày, khử trùng lặp 15s, cửa sổ 30 ngày \\ \hline
+\multicolumn{5}{|l|}{\textbf{Bảng \texttt{user\_recommendation\_profiles}}} \\ \hline
+\texttt{id} & \texttt{UUID} & PK & Mã hồ sơ & Khóa chính hồ sơ \\ \hline
+\texttt{user\_id} & \texttt{UUID} & UNIQUE, FK (Nullable) & ID người dùng & Truy xuất hồ sơ định danh theo tài khoản \\ \hline
+\texttt{session\_id} & \texttt{VARCHAR(100)} & UNIQUE (Nullable) & ID phiên khách & Truy xuất hồ sơ định danh theo phiên vãng lai \\ \hline
+\texttt{profile\_\allowbreak vector} & \texttt{vector(384)} & Nullable; Chỉ mục HNSW (partial) & Vector sở thích $L_2$ & Vector truy vấn Cosine tìm sản phẩm tương đồng \\ \hline
+\texttt{favorite\_\allowbreak categories} & \texttt{JSONB} & DEFAULT \texttt{'[]'} & Top 3 danh mục & Phân bổ hạn ngạch $60:25:15$ và $S_{\text{behavior}}$ \\ \hline
+\texttt{preferred\_\allowbreak price\_min/max} & \texttt{NUMERIC(15, 2)} & Nullable & Khoảng giá ưu tiên & Lọc tầng 1 và tính $S_{\text{price}}$ \\ \hline
+\texttt{interaction\_\allowbreak count} & \texttt{INT} & DEFAULT 0 & Số tương tác hợp lệ & Phân nhánh \texttt{COLD\_START} / \texttt{EXPLORING} / \texttt{PERSONALIZED} \\ \hline
+\end{longtable}
+}
+
+\chapter{TRIỂN KHAI VÀ KIỂM THỬ HỆ THỐNG}
+
+\section{Môi trường triển khai}
+Qua đối chiếu các tệp cấu hình thực tế (\texttt{pom.xml}, \texttt{package.json}, \texttt{compose.yaml}, \texttt{requirements.txt}), hệ thống TechWiseAI vận hành trên các phiên bản phần mềm được xác minh tại Bảng~\ref{tab:deploy-env}. Môi trường chạy thử nghiệm và thu thập minh chứng trong báo cáo này là máy cục bộ chạy hệ điều hành Linux (Docker container PostgreSQL kết hợp Backend, AI Service chạy trực tiếp).
+
+\begin{table}[H]
+    \centering
+    \caption{Môi trường và phiên bản công nghệ xác minh từ mã nguồn}
+    \label{tab:deploy-env}
+    \renewcommand{\arraystretch}{1.3}
+    \begin{tabularx}{\textwidth}{|>{\raggedright\arraybackslash}p{3.6cm}|>{\raggedright\arraybackslash}p{5.0cm}|>{\raggedright\arraybackslash}X|}
+        \hline
+        \textbf{Thành phần} & \textbf{Công nghệ / Phiên bản} & \textbf{Tệp cấu hình đối chiếu} \\
+        \hline
+        Frontend & Next.js 15.5.25, React 19.1.4, TypeScript 5, Tailwind CSS 4 & \texttt{frontend/package.json} \\
+        \hline
+        Backend & Java 17 (chạy trên JDK 21), Spring Boot 4.1.0, Flyway, Spring Security & \texttt{backend/pom.xml} \\
+        \hline
+        Cơ sở dữ liệu & PostgreSQL 17 + pgvector 0.8.6 (\texttt{pgvector:0.8.6-pg17-bookworm}) & \texttt{compose.yaml} \\
+        \hline
+        AI Service & Python 3.10/3.12, FastAPI 0.165.0, PyTorch 2.15.0, Transformers 5.24.1 & \texttt{ai-service/requirements.txt}, \texttt{.venv} \\
+        \hline
+        Mô hình Embedding & \texttt{sentence-transformers/all-MiniLM-L6-v2} (384 chiều) & Cấu hình ứng dụng và dịch vụ sinh vector AI \\
+        \hline
+        Dịch vụ tích hợp & Cloudinary (\texttt{cloudinary-\allowbreak http5:2.0.0}), VNPay Sandbox & \texttt{pom.xml}, \texttt{application.\allowbreak yaml} \\
+        \hline
+    \end{tabularx}
+\end{table}
+
+\section{Triển khai Frontend và các chức năng Backend cá nhân}
+Mỗi nhóm chức năng cá nhân được triển khai xuyên suốt từ tầng giao diện web tới các dịch vụ nghiệp vụ và cơ sở dữ liệu phía máy chủ (danh mục ánh xạ tệp mã nguồn chi tiết được tổng hợp tại Phụ lục~A):
+\begin{itemize}
+    \item \textbf{Xác thực, đăng ký, đăng nhập và quên mật khẩu:} Giải quyết bài toán quản lý tài khoản và khôi phục quyền truy cập an toàn. Giao diện xác thực gửi yêu cầu qua cổng trung gian giao diện để máy chủ cấp token JWT (hạn 60 phút), đồng thời kích hoạt hợp nhất lịch sử tương tác của phiên khách vãng lai vào tài khoản vừa đăng nhập. Chức năng quên mật khẩu sinh mã OTP 6 chữ số ngẫu nhiên (hạn 15 phút), kiểm tra hợp lệ một lần và cập nhật mật khẩu mới đã băm.
+    \item \textbf{Trang chủ, danh mục, tìm kiếm, lọc và chi tiết sản phẩm:} Giải quyết bài toán khám phá và so sánh thông số kỹ thuật sản phẩm công nghệ. Trang chủ hiển thị các khối sản phẩm nổi bật cùng khu vực gợi ý \textit{``Dành riêng cho bạn''}. Trang cửa hàng cho phép lọc kết hợp theo danh mục, thương hiệu, khoảng giá, thuộc tính phần cứng trích xuất động và phân trang 28 sản phẩm/trang; trang chi tiết tích hợp so sánh tối đa 4 sản phẩm và lưu danh sách yêu thích.
+    \item \textbf{Giỏ hàng, đặt hàng và thanh toán:} Quản lý trạng thái giỏ hàng đồng bộ giữa trình duyệt và máy chủ, hỗ trợ chọn địa giới hành chính 3 cấp và hoàn tất đơn hàng theo phương thức COD hoặc cổng thanh toán VNPay Sandbox.
+    \item \textbf{Blog, đánh giá sản phẩm và quản trị ẩn/xóa mềm:} Cung cấp trang tin tức công nghệ, hệ thống đánh giá sản phẩm (chỉ cho phép tài khoản đã mua hàng đánh giá và tự động tính lại điểm trung bình) cùng giao diện quản trị hỗ trợ ẩn/xóa mềm sản phẩm nhằm bảo toàn lịch sử đơn hàng và loại sản phẩm ngừng kinh doanh khỏi danh sách gợi ý.
+\end{itemize}
+\textit{Lưu ý phạm vi:} Các thành phần giao diện của Chatbot RAG và Tìm kiếm bằng hình ảnh được tích hợp trong cùng ứng dụng web nhưng do thành viên khác phụ trách phát triển.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.9\textwidth]{Image/danhnhap_clean.png}
+    \caption{Giao diện đăng nhập tài khoản}
+    \label{fig:login-form}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.9\textwidth]{Image/danhsach_clean.png}
+    \caption{Giao diện danh sách và bộ lọc sản phẩm}
+    \label{fig:products-list}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.9\textwidth]{Image/chitiet_clean.png}
+    \caption{Giao diện chi tiết sản phẩm (tích hợp cơ chế theo dõi hành vi người dùng)}
+    \label{fig:products-view}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.9\textwidth]{Image/giohang_clean.png}
+    \caption{Giao diện giỏ hàng và đặt hàng}
+    \label{fig:cart-ui}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.9\textwidth]{Image/danhgia_clean.png}
+    \caption{Giao diện đánh giá sản phẩm}
+    \label{fig:review-ui}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.9\textwidth]{Image/blog_clean.png}
+    \caption{Giao diện trang tin tức / blog công nghệ}
+    \label{fig:blog-ui}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.9\textwidth]{Image/quanly_clean.png}
+    \caption{Giao diện quản trị sản phẩm (hỗ trợ ẩn và xóa mềm)}
+    \label{fig:products-manage}
+\end{figure}
+
+\section{Triển khai Recommendation System}
+\subsection{Luồng xử lý và phối hợp các thành phần triển khai}
+Hệ thống gợi ý được triển khai tách biệt giữa khâu tiền xử lý vector sản phẩm (ngoại tuyến/theo sự kiện cập nhật sản phẩm) và khâu suy luận phục vụ người dùng (trực tuyến), với bảng đối chiếu chi tiết mã nguồn tại Phụ lục~A:
+\begin{itemize}
+    \item \textbf{Sinh và đồng bộ vector sản phẩm:} Khi quản trị viên thêm mới hoặc cập nhật sản phẩm, bộ biểu diễn vector chuẩn hóa thông tin sản phẩm thành văn bản có cấu trúc, gửi sang dịch vụ sinh vector AI (\texttt{POST /v1/embeddings}) để nhận vector 384 chiều và lưu vào cột \texttt{embedding} trong PostgreSQL.
+    \item \textbf{Thu thập và xử lý hành vi:} Cơ chế theo dõi hành vi phía giao diện đo thời gian dừng xem thực tế và gửi tín hiệu cập nhật mỗi 5 giây. Bộ tiếp nhận phía máy chủ xác thực định danh phiên, áp dụng chặn sự kiện mua hàng giả mạo, khử trùng lặp 15 giây và gộp sự kiện xem trong 30 phút trước khi lưu nhật ký.
+    \item \textbf{Cập nhật hồ sơ sở thích bất đồng bộ:} Sau khi giao dịch lưu tương tác hoàn tất (\textit{commit}), bộ điều phối sự kiện kích hoạt tiến trình nền thực hiện cập nhật hồ sơ bất đồng bộ để tính lại vector hồ sơ $L_2$, 3 danh mục ưu tiên và khoảng giá $[P_{\min}, P_{\max}]$.
+    \item \textbf{Truy xuất, xếp hạng và hiển thị:} Bộ điều phối gợi ý đánh giá trạng thái người dùng (\texttt{COLD\_START}, \texttt{EXPLORING}, \texttt{PERSONALIZED}), truy xuất ứng viên 3 tầng trên PostgreSQL/pgvector, chuyển qua bộ xếp hạng đa tiêu chí để tính điểm $S_{\text{total}}$ và trả kết quả kèm huy hiệu, nhãn giải thích về khối hiển thị \textit{``Dành riêng cho bạn''} trên trang chủ.
+\end{itemize}
+
+\subsection{Minh chứng dữ liệu thực tế từ hệ thống cục bộ}
+Các minh chứng dưới đây được thu thập trực tiếp từ hệ thống cục bộ (582 sản phẩm trong PostgreSQL 17, \texttt{ai-service} cổng 8000, Backend cổng 8080). Các mã phiên và chữ ký HMAC nhạy cảm đã được ẩn một phần (\texttt{****}):
+
+\begin{enumerate}
+    \item \textbf{Văn bản chuẩn hóa đầu vào và Vector 384 chiều thực tế:}
+    Với sản phẩm mẫu \textit{Laptop MSI Raider 16 Max HX B2WI-095VN} (giá $127{,}990{,}000$ VNĐ), chuỗi văn bản chuẩn hóa và 10 giá trị đầu của vector đầu ra từ \texttt{POST /v1/embeddings} (độ dài $384$, chuẩn $L_2 = 1{,}0$):
+\begin{lstlisting}[basicstyle=\footnotesize\ttfamily,frame=single,breaklines=true]
+Ten: Laptop MSI Raider 16 Max HX B2WI-095VN
+Thuong hieu: MSI
+Danh muc: Laptop
+Mo ta: Mau vua duoc thuong hieu MSI trinh lang nay duoc trang bi cau hinh tien tien...
+Thong so: Pin: 4 cell / 91.8 Whr; Loai CPU: Intel Core Ultra 9 290HX Plus...; Loai card do hoa: NVIDIA GeForce RTX 5080 Laptop 16GB GDDR7...
+
+Vector[0..9]: [-0.001212, 0.031713, -0.076664, -0.134677, 0.025481, -0.029496, -0.012674, 0.047038, 0.009869, 0.030604]
+\end{lstlisting}
+
+    \item \textbf{JSON Request ghi nhận hành vi và phản hồi API:}
+\begin{lstlisting}[basicstyle=\footnotesize\ttfamily,frame=single,breaklines=true]
+POST /api/v1/interactions
+{
+  "productId": "6ecacfa9-455e-4aed-a57a-c98241722a02",
+  "eventType": "ADD_TO_CART",
+  "sessionId": "s_adec6926****.****",
+  "durationSeconds": 0
+}
+Response 200 OK:
+{
+  "success": true,
+  "code": "SUCCESS",
+  "data": {
+    "eventType": "ADD_TO_CART",
+    "status": "RECORDED"
+  }
+}
+\end{lstlisting}
+
+    \item \textbf{Bản ghi hồ sơ và kiểm tra kế hoạch thực thi (\texttt{EXPLAIN ANALYZE}):}
+    Sau $6$ tương tác trên nhóm Laptop, bảng \texttt{user\_recommendation\_profiles} ghi nhận: \texttt{interaction\_count = 6}, \texttt{favorite\_categories = ["Laptop"]}, khoảng giá ưu tiên $[74{,}278{,}388{,}55;\, 165{,}697{,}943{,}69]$ VNĐ. Khi chạy \texttt{EXPLAIN ANALYZE} trên câu truy vấn Cosine (\texttt{ORDER BY p.embedding <=> query\_vec LIMIT 24}) với điều kiện lọc \texttt{active = true AND stock\_quantity > 0}, PostgreSQL 17 lựa chọn \textbf{Sequential Scan} kết hợp \textbf{Top-N Heapsort} (thuật toán dùng cấu trúc heap để chọn nhanh $N$ phần tử có khoảng cách nhỏ nhất mà không cần sắp xếp toàn bộ bảng; thời gian thực thi $4{,}613$ ms) thay vì chỉ mục HNSW vì tập dữ liệu hiện tại chỉ có $582$ dòng (bộ tối ưu chi phí của PostgreSQL đánh giá quét tuần tự nhanh hơn duyệt đồ thị khi bảng nhỏ).
+
+    \item \textbf{Phân tách kết quả Truy xuất ứng viên và Kết quả Hybrid Ranking:}
+    Bảng~\ref{tab:real-retrieval} trình bày kết quả truy xuất ứng viên ban đầu từ PostgreSQL, còn Bảng~\ref{tab:real-ranking} trình bày điểm xếp hạng đa tiêu chí tính theo đúng công thức Hybrid Ranking đã thiết lập và kiểm chứng độc lập bằng script tính toán.
+\end{enumerate}
+
+\begin{table}[H]
+    \centering
+    \caption{Kết quả truy xuất ứng viên (Retrieval) theo độ tương đồng Cosine}
+    \label{tab:real-retrieval}
+    \renewcommand{\arraystretch}{1.25}
+    {\small\setlength{\tabcolsep}{4pt}
+    \begin{tabularx}{\textwidth}{|c|>{\raggedright\arraybackslash}X|c|>{\raggedleft\arraybackslash}p{2.4cm}|c|>{\centering\arraybackslash}p{2.0cm}|}
+        \hline
+        \textbf{STT} & \textbf{Sản phẩm} & \textbf{Danh mục} & \textbf{Giá (VNĐ)} & \textbf{Tầng} & \textbf{Cosine Sim} \\
+        \hline
+        1 & Laptop ASUS ROG Strix G16 G614PW & Laptop & 92,990,000 & Tầng 1 & 0.9494 \\ \hline
+        2 & Laptop HP 250R G10 CC9C0PT & Laptop & 25,490,000 & Tầng 2 & 0.9431 \\ \hline
+        3 & Laptop ASUS ROG Strix G16 G614PH & Laptop & 50,990,000 & Tầng 2 & 0.9407 \\ \hline
+        4 & Laptop MSI Prestige 14 AI+ D3MG & Laptop & 44,590,000 & Tầng 2 & 0.9407 \\ \hline
+        5 & Laptop MSI Stealth 16 AI+ B3WF & Laptop & 78,490,000 & Tầng 1 & 0.9394 \\ \hline
+    \end{tabularx}
+    }
+\end{table}
+
+\begin{table}[H]
+    \centering
+    \caption{Kết quả xếp hạng đa tiêu chí (Hybrid Ranking) cho 5 ứng viên trên}
+    \label{tab:real-ranking}
+    \renewcommand{\arraystretch}{1.25}
+    {\small\setlength{\tabcolsep}{4pt}
+    \begin{tabularx}{\textwidth}{|>{\raggedright\arraybackslash}X|c|c|c|c|c|c|}
+        \hline
+        \textbf{Sản phẩm} & \textbf{$S_{\text{vec}}$} & \textbf{$S_{\text{beh}}$} & \textbf{$S_{\text{price}}$} & \textbf{$S_{\text{spec}}$} & \textbf{$S_{\text{total}}$} & \textbf{Hạng} \\
+        \hline
+        Laptop ASUS ROG Strix G16 G614PW-TS051W & 0.9494 & 1.00 & 1.0000 & 0.8050 & \textbf{0.9552} & 1 \\ \hline
+        Laptop MSI Stealth 16 AI+ B3WF-007VN & 0.9394 & 1.00 & 1.0000 & 0.8050 & \textbf{0.9502} & 2 \\ \hline
+        Laptop ASUS ROG Strix G16 G614PH-TS118W & 0.9407 & 1.00 & 0.6865 & 0.8700 & \textbf{0.9103} & 3 \\ \hline
+        Laptop MSI Prestige 14 AI+ D3MG-022VN & 0.9407 & 1.00 & 0.6003 & 0.5450 & \textbf{0.8649} & 4 \\ \hline
+        Laptop HP 250R G10 CC9C0PT & 0.9431 & 1.00 & 0.3432 & 0.5450 & \textbf{0.8275} & 5 \\ \hline
+    \end{tabularx}
+    }
+\end{table}
+
+\textbf{Nhận xét đối chiếu Retrieval vs Ranking:} Mẫu \textit{Laptop HP 250R G10} ($25{,}49$ triệu VNĐ) có độ tương đồng ngữ nghĩa cao (Cosine Sim $= 0{,}9431$, đứng thứ 2 ở khâu truy xuất), nhưng khi qua tầng Hybrid Ranking bị đẩy xuống \textbf{hạng 5} ($S_{\text{total}} = 0{,}8275$) do mức giá thấp hơn nhiều so với khoảng giá ưu tiên $[74{,}28;\, 165{,}70]$ triệu ($S_{\text{price}} = 0{,}3432$) và không khớp các từ khóa cấu hình gaming/đồ họa cao cấp ($S_{\text{spec}} = 0{,}5450$). Ngược lại, \textit{Laptop MSI Stealth 16 AI+} ($78{,}49$ triệu VNĐ) vươn lên \textbf{hạng 2} ($S_{\text{total}} = 0{,}9502$).
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth]{Image/danh_rieng_cho_ban.jpg}
+    \caption{Ảnh minh họa khu vực ``Dành riêng cho bạn'' trên trang chủ ở trạng thái Cold-Start / phổ biến (chụp từ phiên giao diện khác, không phải kết quả của kịch bản 6 tương tác Laptop trên)}
+    \label{fig:for-you-ui}
+\end{figure}
+
+\section{Kiểm thử chức năng}
+\subsection{Kiểm thử 15 kịch bản hệ thống Recommendation}
+Bảng~\ref{tab:rec-functional-tests} trình bày kết quả kiểm thử thực tế 15 kịch bản Recommendation trên API cục bộ. Các ca có điểm hạn chế thực tế được ghi nhận trung thực ở mức \textit{Đạt một phần}.
+
+{\footnotesize\setlength{\tabcolsep}{2.5pt}\renewcommand{\arraystretch}{1.24}
+\begin{longtable}{|p{0.85cm}|>{\raggedright\arraybackslash}p{1.85cm}|>{\raggedright\arraybackslash}p{1.65cm}|>{\raggedright\arraybackslash}p{1.85cm}|>{\raggedright\arraybackslash}p{1.9cm}|>{\raggedright\arraybackslash}p{2.1cm}|>{\raggedright\arraybackslash}p{2.7cm}|>{\centering\arraybackslash}p{1.25cm}|}
+\caption{Bảng kiểm thử chức năng module Recommendation System (15 kịch bản)}
+\label{tab:rec-functional-tests}\\
+\hline
+\textbf{ID} & \textbf{Chức năng} & \textbf{Tiền điều kiện} & \textbf{Dữ liệu đầu vào} & \textbf{Các bước thực hiện} & \textbf{Kết quả mong đợi} & \textbf{Kết quả thực tế} & \textbf{Trạng thái} \\
+\hline
+\endfirsthead
+\hline
+\textbf{ID} & \textbf{Chức năng} & \textbf{Tiền điều kiện} & \textbf{Dữ liệu đầu vào} & \textbf{Các bước thực hiện} & \textbf{Kết quả mong đợi} & \textbf{Kết quả thực tế} & \textbf{Trạng thái} \\
+\hline
+\endhead
+TC01 & Chưa có tương tác & Phiên mới (0 sự kiện) & \texttt{GET for-you} & Gọi API với phiên mới & Mode \texttt{COLD\_\allowbreak START}, trả về Top nổi bật & \texttt{COLD\_\allowbreak START}, \texttt{count=0}, 4 items & Đạt \\ \hline
+TC02 & Ít tương tác & Phiên mới & 1 VIEW 20s + 1 CLICK & Gửi 2 sự kiện rồi gọi \texttt{for-you} & Mode \texttt{EXPLORING}, pha trộn vector \& Cold-Start & \texttt{EXPLORING}, \texttt{count=2}, 8 items & Đạt \\ \hline
+TC03 & Nhiều tương tác & Phiên mới & 6 VIEW Laptop (20s) & Gửi 6 sự kiện rồi gọi \texttt{for-you} & Mode \texttt{PERSONA\-\allowbreak LIZED}, đúng danh mục Laptop & \texttt{PERSONA\-\allowbreak LIZED}, \texttt{count=6}, Laptop & Đạt \\ \hline
+TC04 & Đổi sở thích danh mục & Đã xem 3 Laptop & 4 \texttt{ADD\_TO\_\allowbreak CART} + 4 \texttt{FAV} Tai nghe & Gửi tương tác Tai nghe rồi gọi \texttt{for-you} & \texttt{preferred\allowbreak Category} chuyển sang Tai nghe & Chuyển sang Tai nghe & Đạt \\ \hline
+TC05 & Dwell Time dưới ngưỡng & Phiên mới & VIEW duration = 2s & Gửi VIEW 2s, kiểm tra DB & Lưu \texttt{duration=2s} và giảm trọng số (0.15) & Đã lưu \texttt{duration=2s} trong DB; trọng số 0.15 xác minh qua mã nguồn & Đạt 1 phần \\ \hline
+TC06 & Trùng lặp \& gộp VIEW & Phiên mới & 2 CLICK liên tiếp; 2 VIEW (10s, 25s) & Gửi liên tiếp trong $<15$s & Chỉ 1 CLICK và 1 VIEW (duration=25s) & 2 bản ghi (CLICK=1, VIEW=25s) & Đạt \\ \hline
+TC07 & Suy giảm 7 ngày & 1 CART Laptop cũ 14 ngày & 1 CART Tai nghe mới & Điều chỉnh thời điểm tương tác lùi 14 ngày rồi thêm Tai nghe & Danh mục mới đứng đầu \texttt{favorite\_\allowbreak categories} & \texttt{['Tai nghe', 'Laptop']} & Đạt \\ \hline
+TC08 & Gộp lịch sử đăng nhập & Guest có 2 sự kiện & Cookie \texttt{tw\_guest\_\allowbreak session} & Gọi \texttt{/auth/\allowbreak login} kèm cookie & Gộp \texttt{user\_id} và cập nhật hồ sơ & Đã gộp \texttt{user\_id}; do luồng bất đồng bộ chạy trước khi hoàn tất giao dịch nên \texttt{count=0} tạm thời & Đạt 1 phần \\ \hline
+TC09 & Cách ly khi đăng xuất & Đang đăng nhập & Token + Session cũ & Gọi \texttt{/auth/\allowbreak logout} rồi \texttt{for-you} & Cấp \texttt{X-Session-Id} mới, về \texttt{COLD\_\allowbreak START} & Cấp session mới, mode \texttt{COLD\_\allowbreak START} & Đạt \\ \hline
+TC10 & Loại trừ đã mua 30 ngày & User có sự kiện \texttt{PURCHASE} & ID sản phẩm đã mua & Ghi nhận \texttt{PURCHASE} và gọi \texttt{for-you} & Sản phẩm đã mua bị loại khỏi gợi ý & Không xuất hiện trong 8 gợi ý & Đạt \\ \hline
+TC11 & SP thiếu embedding & 1 SP \texttt{embedding\allowbreak =NULL} & Danh mục Laptop & Tạm set NULL 1 SP rồi gọi \texttt{for-you} & Cơ chế gợi ý dự phòng an toàn, không lỗi 500 & HTTP 200, trả về 8 gợi ý & Đạt \\ \hline
+TC12 & SP bị ẩn / xóa mềm & 1 SP \texttt{active=\allowbreak false} & ID SP đã ẩn & Set \texttt{active=\allowbreak false} rồi gọi \texttt{for-you} & SP ẩn không xuất hiện trong gợi ý & Bị loại khỏi danh sách & Đạt \\ \hline
+TC13 & AI Service không phản hồi & Đã có vector trong PG & \texttt{GET for-you} & Không gọi \texttt{ai-service} lúc truy vấn & API vẫn trả gợi ý từ vector có sẵn & HTTP 200 (8 items); chưa test tắt dịch vụ khi tạo SP mới & Đạt 1 phần \\ \hline
+TC14 & Thiếu dòng hồ sơ & Có 1 event, xóa profile & \texttt{GET for-you} & Xóa hàng trong \texttt{user\_\allowbreak recommend\allowbreak ation\_\allowbreak profiles} & Chuyển về cơ chế gợi ý dự phòng (\texttt{COLD\_\allowbreak START}) & HTTP 200, \texttt{COLD\_\allowbreak START} & Đạt \\ \hline
+TC15 & Làm mới gợi ý & Đã có hồ sơ & \texttt{refresh=\allowbreak true} & Gọi \texttt{for-you?\allowbreak refresh=true} & Trả về danh sách hợp lệ & HTTP 200, 8 sản phẩm & Đạt \\ \hline
+\end{longtable}
+}
+
+\subsection{Kiểm thử chức năng Frontend và Backend cá nhân}
+Bảng~\ref{tab:fb-functional-tests} tổng hợp các ca kiểm thử đối với các chức năng Frontend và Backend cá nhân (phần đã gọi API thực tế ghi nhận kết quả chạy; phần giao diện/đồng bộ đa tab ghi nhận theo trạng thái đối chiếu mã nguồn và build Next.js).
+
+\begin{table}[H]
+    \centering
+    \caption{Kiểm thử các chức năng Frontend và Backend cá nhân}
+    \label{tab:fb-functional-tests}
+    \renewcommand{\arraystretch}{1.25}
+    {\footnotesize\setlength{\tabcolsep}{4pt}
+    \begin{tabularx}{\textwidth}{|p{0.95cm}|p{2.65cm}|p{2.65cm}|>{\raggedright\arraybackslash}X|p{2.35cm}|p{1.7cm}|}
+        \hline
+        \textbf{ID} & \textbf{Chức năng} & \textbf{Đầu vào / Thao tác} & \textbf{Kết quả mong đợi} & \textbf{Thực tế} & \textbf{Trạng thái} \\
+        \hline
+        FB01 & Đăng ký \& Đăng nhập & \texttt{POST /auth/register}, \texttt{/auth/login} & Cấp JWT hợp lệ, kiểm tra trùng SĐT/email & Đã kiểm thử API thành công (HTTP 200/409) & Đạt \\ \hline
+        FB02 & Quên mật khẩu OTP & \texttt{email}, \texttt{otp}, \texttt{newPassword} & Sinh OTP 6 số hạn 15p, đổi mật khẩu thành công & Đã đối chiếu luồng xử lý Backend & Chưa chạy thực tế \\ \hline
+        FB03 & Lọc, tìm kiếm, so sánh, yêu thích & Bộ lọc danh mục/giá, chức năng so sánh & Lọc đúng danh mục/giá, so sánh tối đa 4 SP & Đã đối chiếu luồng giao diện & Chưa chạy E2E \\ \hline
+        FB04 & Giỏ hàng, đặt hàng, đồng bộ đa tab & Trạng thái giỏ hàng, kênh đồng bộ trình duyệt & Cập nhật giỏ hàng và đồng bộ giữa các tab & Đã đối chiếu luồng giao diện & Chưa chạy E2E \\ \hline
+        FB05 & Blog, đánh giá, ẩn/xóa mềm SP & API \texttt{/blogs}, \texttt{/reviews}, \texttt{/admin/products} & Ẩn SP (\texttt{active=false}) loại khỏi gợi ý & Đã kiểm thử ẩn SP loại khỏi gợi ý (TC12) & Đạt 1 phần \\ \hline
+    \end{tabularx}
+    }
+\end{table}
+
+\section{Thực nghiệm đánh giá chất lượng Recommendation}
+\subsection{Thiết lập thực nghiệm, phạm vi và tiêu chí độc lập}
+Thực nghiệm được chạy trên máy cục bộ (Linux, PostgreSQL 17 Docker, Spring Boot Backend JDK 21) trên danh mục thực tế gồm $582$ sản phẩm đang hoạt động và $20$ kịch bản hành vi mô phỏng đại diện cho 6 danh mục (mỗi kịch bản thực hiện 6 tương tác mẫu, đo trên 1 lần chạy cho mỗi kịch bản). Toàn bộ kịch bản đầu vào và kết quả đo đạc từng kịch bản đều được lưu trữ để phục vụ đối chiếu và tái lập thực nghiệm.
+\begin{itemize}
+    \item \textbf{Phương pháp A (Baseline SQL):} Truy xuất trực tiếp bằng PostgreSQL theo danh mục mục tiêu và sắp xếp theo quy tắc phổ biến (\texttt{featured DESC, hot DESC, rating\_average DESC, review\_count DESC}), không sử dụng vector embedding, khoảng giá hay điểm cấu hình.
+    \item \textbf{Phương pháp B (TechWiseAI Hybrid):} Gọi API \texttt{GET /api/v1/recommendations/for-you?limit=8} sử dụng đồng thời vector embedding, hồ sơ hành vi, khoảng giá và điểm cấu hình.
+\end{itemize}
+
+\textbf{Lưu ý về giới hạn của Baseline:} Vì Phương pháp A không sử dụng bộ lọc khoảng giá và điểm cấu hình, kết quả so sánh này đánh giá hiệu quả của \textit{toàn bộ kiến trúc Hybrid Recommendation} so với Baseline sắp xếp theo độ phổ biến theo danh mục, chưa tách riêng để cô lập mức đóng góp độc lập của vector embedding.
+
+\textbf{Tiêu chí phù hợp độc lập:} Một sản phẩm $p$ được gán nhãn $\text{rel}=2$ nếu đúng danh mục mục tiêu, giá nằm trong $[0{,}85 P_{\min}^{\text{sc}};\, 1{,}15 P_{\max}^{\text{sc}}]$ và khớp từ khóa nhu cầu; $\text{rel}=1$ nếu đúng danh mục và thỏa một trong hai điều kiện giá hoặc từ khóa; $\text{rel}=0$ trong các trường hợp còn lại. Lý tưởng $\text{IDCG@8}$ được tính trên 8 sản phẩm có nhãn cao nhất trong toàn bộ tập $582$ sản phẩm của danh mục (không tính riêng trên danh sách kết quả của từng phương pháp); khi số kết quả trả về ít hơn $8$, mẫu số vẫn giữ nguyên $8$ để phản ánh đúng độ phủ Top-8.
+
+\subsection{Các chỉ số đánh giá}
+\begin{itemize}
+    \item $\text{Precision@8} = \frac{1}{8} \sum_{i=1}^{8} \mathbb{I}(\text{rel}_i \ge 1)$: Tỷ lệ sản phẩm phù hợp trong 8 gợi ý đầu (không đồng nhất với độ chính xác phân loại tuyệt đối của mô hình AI).
+    \item $\text{NDCG@8} = \frac{\text{DCG@8}}{\text{IDCG@8}}$, với $\text{DCG@8} = \sum_{i=1}^{8} \frac{2^{\text{rel}_i} - 1}{\log_2(i + 1)}$ \cite{jarvelin2002}: Đánh giá chất lượng xếp hạng có xét đến thứ tự ưu tiên của các sản phẩm phù hợp cao.
+    \item $\text{Category Match Rate@8} = \frac{1}{8} \sum_{i=1}^{8} \mathbb{I}(c_i = c^*)$: Tỷ lệ sản phẩm gợi ý thuộc đúng danh mục mục tiêu $c^*$ của kịch bản.
+    \item $\text{Price Match Rate@8} = \frac{1}{8} \sum_{i=1}^{8} \mathbb{I}\bigl(0{,}85 P_{\min}^{\text{sc}} \le P_i \le 1{,}15 P_{\max}^{\text{sc}}\bigr)$: Tỷ lệ sản phẩm gợi ý có giá $P_i$ nằm trong khoảng giá kỳ vọng của kịch bản (biên dung sai $\pm 15\%$).
+    \item \textbf{Response Time (ms)}: Thời gian phản hồi trung bình (tính bằng mili-giây) để trả về danh sách Top-8 gợi ý trên mỗi kịch bản (lưu ý phạm vi đo khác nhau giữa truy vấn SQL trực tiếp và gọi qua HTTP API).
+    \item $\text{Duplicate Rate@8} = 1 - \frac{|\text{Unique}(R_8)|}{|R_8|}$: Tỷ lệ sản phẩm bị trùng lặp trong danh sách Top-8 trả về $R_8$ ($0\%$ nghĩa là toàn bộ 8 sản phẩm đều phân biệt).
+\end{itemize}
+
+\subsection{Kết quả thực nghiệm và phân tích}
+\begin{table}[H]
+    \centering
+    \caption{Kết quả thực nghiệm trên 582 sản phẩm và 20 kịch bản mô phỏng}
+    \label{tab:ab-results}
+    \renewcommand{\arraystretch}{1.3}
+    \begin{tabularx}{\textwidth}{|>{\raggedright\arraybackslash}X|>{\centering\arraybackslash}p{3.5cm}|>{\centering\arraybackslash}p{3.8cm}|>{\centering\arraybackslash}p{2.8cm}|}
+        \hline
+        \textbf{Chỉ số đánh giá} & \textbf{Phương pháp A (Baseline SQL)} & \textbf{Phương pháp B (TechWiseAI Hybrid)} & \textbf{Chênh lệch} \\
+        \hline
+        Precision@8 & $85{,}62\%$ & $\mathbf{95{,}63\%}$ & $+10{,}01$ điểm \% \\
+        \hline
+        NDCG@8 & $0{,}5518$ & $\mathbf{0{,}8673}$ & $+0{,}3155$ \\
+        \hline
+        Category Match Rate & $\mathbf{100{,}00\%}$ & $97{,}50\%$ & $-2{,}50$ điểm \% \\
+        \hline
+        Price Match Rate & $57{,}50\%$ & $\mathbf{90{,}00\%}$ & $+32{,}50$ điểm \% \\
+        \hline
+        Response Time (phạm vi đo khác nhau) & $0{,}96$ ms (SQL trực tiếp) & $19{,}67$ ms (qua HTTP API) & Không so sánh trực tiếp \\
+        \hline
+        Duplicate Rate & $0{,}00\%$ & $0{,}00\%$ & $0{,}00$ điểm \% \\
+        \hline
+    \end{tabularx}
+\end{table}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.9\textwidth]{Image/ab_comparison_chart.png}
+    \caption{Biểu đồ so sánh Baseline SQL và TechWiseAI Hybrid trên 20 kịch bản mô phỏng}
+    \label{fig:ab-chart}
+\end{figure}
+
+\textbf{Phân tích nguyên nhân và giới hạn kết quả:}
+\begin{itemize}
+    \item Trong phạm vi 20 kịch bản mô phỏng trên 582 sản phẩm, Phương pháp B đạt Precision@8 cao hơn $10{,}01$ điểm phần trăm, NDCG@8 cao hơn $0{,}3155$ và Price Match Rate cao hơn $32{,}50$ điểm phần trăm so với Baseline SQL nhờ kết hợp vector sở thích, bộ lọc khoảng giá và điểm thông số.
+    \item Category Match Rate của Phương pháp B đạt $97{,}50\%$ (thấp hơn $2{,}50$ điểm phần trăm so với $100\%$ của Baseline) do ở một số danh mục nhỏ (như Linh kiện hoặc Phụ kiện), tầng bù lấp Cold-Start chèn thêm sản phẩm nổi bật toàn cục để đủ $8$ vị trí.
+    \item Về thời gian phản hồi: con số $0{,}96$ ms của Phương pháp A đo thực thi truy vấn SQL trực tiếp qua \texttt{psycopg}, trong khi $19{,}67$ ms của Phương pháp B đo toàn bộ vòng đời HTTP REST API (bao gồm truyền mạng cục bộ, giải mã JSON, truy vấn hồ sơ, truy xuất 3 tầng và xếp hạng Java); do đó không kết luận thời gian chênh lệch hoàn toàn do thuật toán AI.
+\end{itemize}
+
+\chapter{KẾT LUẬN VÀ HƯỚNG PHÁT TRIỂN}
+
+\section{Kết quả đạt được}
+Trong phạm vi công việc cá nhân thuộc đồ án TechWiseAI, sinh viên đã hoàn thành các nội dung sau:
+\begin{itemize}
+    \item \textbf{Frontend:} Xây dựng hoàn chỉnh giao diện ứng dụng web thương mại điện tử cho khách hàng và quản trị viên, cùng cơ chế theo dõi hành vi đo thời gian dừng xem thực tế (Dwell Time) và gửi tín hiệu cập nhật định kỳ.
+    \item \textbf{Backend cá nhân:} Triển khai đầy đủ các dịch vụ quên/đặt lại mật khẩu bằng OTP, quản lý blog, đánh giá sản phẩm (kiểm tra điều kiện đã mua hàng), ẩn/xóa mềm sản phẩm, quản lý định danh phiên khách vãng lai ký HMAC-SHA256 và cơ chế hợp nhất lịch sử tương tác khi đăng nhập.
+    \item \textbf{AI -- Recommendation System:} Đóng góp kỹ thuật cá nhân tập trung vào thiết kế quy trình thu thập hành vi, lọc nhiễu, tính trọng số theo suy giảm thời gian, phân nhóm sở thích theo danh mục, tổng hợp hồ sơ sở thích, truy xuất ứng viên 3 tầng, thuật toán xếp hạng đa tiêu chí (\textit{Hybrid Ranking}), quản lý định danh và tích hợp mô hình embedding tiền huấn luyện \texttt{all-MiniLM-L6-v2} (không tự huấn luyện mô hình). Kết quả kiểm thử và thực nghiệm trên 582 sản phẩm, 20 kịch bản mô phỏng cho thấy Precision@8 đạt $95{,}63\%$, NDCG@8 đạt $0{,}8673$ và Price Match Rate đạt $90{,}00\%$.
+\end{itemize}
+
+\section{Hạn chế của hệ thống}
+\begin{itemize}
+    \item \textbf{Dữ liệu mô phỏng và tham số heuristic:} Thực nghiệm đánh giá dựa trên 20 kịch bản hành vi mô phỏng do chưa có nhật ký người dùng thật; các ngưỡng thời gian ($3$s, $4$s, $15$s, $30$p, $7$ ngày) và trọng số xếp hạng ($0{,}50; 0{,}25; 0{,}15; 0{,}10$) là tham số heuristic chưa qua tối ưu hóa thực nghiệm.
+    \item \textbf{Chất lượng dữ liệu và mô hình embedding:} Độ phù hợp gợi ý phụ thuộc dữ liệu thuộc tính sản phẩm đầu vào; mô hình \texttt{all-MiniLM-L6-v2} thiên về tiếng Anh nên khả năng xử lý từ khóa tiếng Việt thuần túy còn hạn chế.
+    \item \textbf{Lỗi đồng bộ khi hợp nhất phiên (\texttt{TC08}):} Trong cơ chế hợp nhất lịch sử phiên khách vãng lai sang tài khoản người dùng, việc kích hoạt tiến trình cập nhật hồ sơ bất đồng bộ trước khi giao dịch cơ sở dữ liệu hoàn tất cam kết có thể khiến bộ đếm số lượng tương tác tạm thời bằng $0$ ngay tại thời điểm vừa đăng nhập.
+    \item \textbf{Thiếu lọc cộng tác và đa dạng hóa:} Chưa khai thác tương tác chéo giữa nhiều người dùng và chưa có bước tái xếp hạng đa dạng (MMR) nên kết quả có thể chứa các biến thể gần giống nhau.
+\end{itemize}
+
+\section{Hướng phát triển}
+\begin{itemize}
+    \item Khắc phục lỗi đồng bộ trong cơ chế hợp nhất phiên bằng cách chỉ kích hoạt tiến trình cập nhật hồ sơ bất đồng bộ sau khi giao dịch cơ sở dữ liệu đã hoàn tất cam kết, tương tự luồng ghi nhận tương tác thông thường.
+    \item Thu thập dữ liệu tương tác thực tế để tối ưu hóa các tham số hành vi và trọng số xếp hạng, đồng thời thực hiện thí nghiệm tách biệt đóng góp của vector embedding so với bộ lọc giá/cấu hình.
+    \item Thử nghiệm các mô hình embedding đa ngôn ngữ gọn nhẹ hơn cho tiếng Việt và bổ sung cơ chế tăng độ đa dạng (MMR) hoặc lọc cộng tác khi quy mô người dùng tăng lên.
+\end{itemize}
+
+\newpage
+\begin{thebibliography}{99}
+\bibitem{ricci2015} F. Ricci, L. Rokach, and B. Shapira, \textit{Recommender Systems Handbook}, 2nd ed. Springer, 2015.
+\bibitem{pazzani2007} M. J. Pazzani and D. Billsus, ``Content-Based Recommendation Systems,'' in \textit{The Adaptive Web}, Springer, pp. 325--341, 2007.
+\bibitem{burke2002} R. Burke, ``Hybrid Recommender Systems: Survey and Experiments,'' \textit{User Modeling and User-Adapted Interaction}, vol. 12, no. 4, pp. 331--370, 2002.
+\bibitem{hu2008} Y. Hu, Y. Koren, and C. Volinsky, ``Collaborative Filtering for Implicit Feedback Datasets,'' in \textit{Proc. IEEE International Conference on Data Mining (ICDM)}, pp. 263--272, 2008.
+\bibitem{ding2005} Y. Ding and X. Li, ``Time weight collaborative filtering,'' in \textit{Proc. ACM International Conference on Information and Knowledge Management (CIKM)}, pp. 485--492, 2005.
+\bibitem{jarvelin2002} K. J{\"a}rvelin and J. Kek{\"a}l{\"a}inen, ``Cumulated gain-based evaluation of IR techniques,'' \textit{ACM Transactions on Information Systems}, vol. 20, no. 4, pp. 422--446, 2002.
+\bibitem{reimers2019} N. Reimers and I. Gurevych, ``Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks,'' in \textit{Proc. EMNLP-IJCNLP}, 2019.
+\bibitem{minilm} W. Wang, F. Wei, L. Dong, H. Bao, N. Yang, and M. Zhou, ``MiniLM: Deep Self-Attention Distillation for Task-Agnostic Compression of Pre-Trained Transformers,'' in \textit{Proc. NeurIPS}, 2020.
+\bibitem{minilm_hf} Hugging Face / Sentence-Transformers, ``all-MiniLM-L6-v2 Model Card,'' [Trực tuyến]. Có tại: \url{https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2}
+\bibitem{malkov2018} Y. A. Malkov and D. A. Yashunin, ``Efficient and robust approximate nearest neighbor search using Hierarchical Navigable Small World graphs,'' \textit{IEEE Transactions on Pattern Analysis and Machine Intelligence}, vol. 42, no. 4, pp. 824--836, 2020.
+\bibitem{pgvector} pgvector, ``Open-source vector similarity search for Postgres,'' GitHub repository. [Trực tuyến]. Có tại: \url{https://github.com/pgvector/pgvector}
+\bibitem{nextjs} Vercel, ``Next.js Documentation,'' [Trực tuyến]. Có tại: \url{https://nextjs.org/docs}
+\bibitem{springboot} VMware, ``Spring Boot Reference Documentation,'' [Trực tuyến]. Có tại: \url{https://docs.spring.io/spring-boot/}
+\bibitem{fastapi} S. Ramírez, ``FastAPI Framework Documentation,'' [Trực tuyến]. Có tại: \url{https://fastapi.tiangolo.com/}
+\end{thebibliography}
+
+\newpage
+\appendix
+\setcounter{table}{0}
+\renewcommand{\thetable}{A.\arabic{table}}
+\chapter*{PHỤ LỤC A: ĐỐI CHIẾU THÀNH PHẦN MÃ NGUỒN}
+\markboth{PHỤ LỤC A: ĐỐI CHIẾU THÀNH PHẦN MÃ NGUỒN}{}
+\addcontentsline{toc}{chapter}{PHỤ LỤC A: ĐỐI CHIẾU THÀNH PHẦN MÃ NGUỒN}
+
+Nhằm tách bạch phần trình bày học thuật ở các chương chính khỏi chi tiết cài đặt cụ thể, Bảng~\ref{tab:appendix-code-map} tổng hợp ánh xạ giữa các chức năng đã thiết kế với tên thành phần mã nguồn và đường dẫn tệp thực tế trong dự án TechWiseAI.
+
+{\scriptsize\setlength{\tabcolsep}{3.5pt}\renewcommand{\arraystretch}{1.22}
+\begin{longtable}{|>{\raggedright\arraybackslash}p{2.6cm}|>{\raggedright\arraybackslash}p{3.4cm}|>{\raggedright\arraybackslash}p{4.3cm}|>{\raggedright\arraybackslash}p{3.9cm}|}
+\caption{Bảng đối chiếu chức năng với thành phần mã nguồn thực tế}
+\label{tab:appendix-code-map}\\
+\hline
+\textbf{Chức năng} & \textbf{Thành phần mã nguồn} & \textbf{Đường dẫn file} & \textbf{Trách nhiệm xử lý} \\
+\hline
+\endfirsthead
+\hline
+\textbf{Chức năng} & \textbf{Thành phần mã nguồn} & \textbf{Đường dẫn file} & \textbf{Trách nhiệm xử lý} \\
+\hline
+\endhead
+Theo dõi hành vi (Frontend) & \texttt{useProduct\allowbreak Tracking} & \texttt{frontend/\allowbreak hooks/\allowbreak useProduct\allowbreak Tracking.ts} & Đo Dwell Time, gửi heartbeat 5s và sự kiện rời trang \\ \hline
+Hiển thị gợi ý (Frontend) & \texttt{ForYou\allowbreak Recommendations}, \texttt{AiRecommended\allowbreak Card} & \texttt{frontend/\allowbreak components/\allowbreak home/}, \texttt{components/\allowbreak product/} & Gọi API gợi ý, hiển thị thẻ sản phẩm, huy hiệu và lý do \\ \hline
+Đồng bộ đa tab & \texttt{tab-sync} (\texttt{Broadcast\allowbreak Channel}) & \texttt{frontend/\allowbreak lib/\allowbreak auth/\allowbreak tab-sync.ts} & Đồng bộ đăng nhập, giỏ hàng, yêu thích giữa các tab \\ \hline
+Quản trị \& Giao diện mua sắm & \texttt{Shop}, \texttt{ProductDetail\allowbreak Interactive}, \texttt{ProductReviews\allowbreak Section} & \texttt{frontend/\allowbreak components/} & Lọc động, so sánh 4 SP, đánh giá, quản trị sản phẩm \\ \hline
+Xác thực \& Quên mật khẩu & \texttt{AuthController}, \texttt{AuthService} & \texttt{backend/.../\allowbreak controller/}, \texttt{service/} & Cấp JWT, OTP 6 số (15 phút), hợp nhất/tách phiên \\ \hline
+Quản lý Blog \& Đánh giá & \texttt{BlogController}, \texttt{ReviewController}, \texttt{BlogService}, \texttt{ReviewService} & \texttt{backend/.../\allowbreak controller/}, \texttt{service/} & CRUD bài viết, kiểm tra đã mua hàng khi đánh giá \\ \hline
+Ẩn / Xóa mềm sản phẩm & \texttt{AdminProduct\allowbreak Controller}, \texttt{ProductService} & \texttt{backend/.../\allowbreak controller/}, \texttt{service/} & Cập nhật \texttt{active=false}, xóa mềm bảo toàn đơn hàng \\ \hline
+Tiếp nhận API Recommendation & \texttt{Personalized\allowbreak Recommendation\allowbreak Controller} & \texttt{backend/.../\allowbreak recommendation/} & Tiếp nhận \texttt{/interactions} và \texttt{/for-you} \\ \hline
+Quản lý định danh phiên & \texttt{SecureSession\allowbreak Service} & \texttt{backend/.../\allowbreak recommendation/} & Cấp/xác thực cookie và header ký HMAC-SHA256 \\ \hline
+Thu thập \& lọc hành vi & \texttt{UserInteraction\allowbreak Service} & \texttt{backend/.../\allowbreak recommendation/} & Chặn \texttt{PURCHASE} client, dedup 15s, gộp VIEW 30p \\ \hline
+Kích hoạt cập nhật bất đồng bộ & \texttt{UserRecommend\allowbreak ationEvent\allowbreak Listener} & \texttt{backend/.../\allowbreak recommendation/} & Lắng nghe \texttt{AFTER\_COMMIT}, chạy nền 2 luồng \\ \hline
+Xây dựng hồ sơ sở thích & \texttt{UserProfile\allowbreak Service} (\texttt{recalculate\allowbreak Profile}, \texttt{mergeGuest\allowbreak SessionToUser}) & \texttt{backend/.../\allowbreak recommendation/} & Suy giảm 7 ngày, độ mới phiên, phân nhóm, chuẩn hóa L2 \\ \hline
+Đánh giá chế độ \& Cold-Start & \texttt{BehaviorScoring\allowbreak Service}, \texttt{ColdStart\allowbreak Recommendation\allowbreak Service} & \texttt{backend/.../\allowbreak recommendation/} & Phân loại 3 chế độ, trả sản phẩm nổi bật/bán chạy \\ \hline
+Điều phối \& Truy xuất 3 tầng & \texttt{Personalized\allowbreak Recommendation\allowbreak Service}, \texttt{ProductEmbedding\allowbreak Repository} & \texttt{backend/.../\allowbreak recommendation/}, \texttt{repository/} & Hạn ngạch $60:25:15$, truy vấn SQL--pgvector 3 tầng \\ \hline
+Xếp hạng đa tiêu chí & \texttt{UnifiedRanking\allowbreak Engine} (\texttt{rank\allowbreak Personalized}) & \texttt{backend/.../\allowbreak recommendation/} & Chấm điểm $S_{\text{total}}$, $S_{\text{spec}}$, gắn huy hiệu và XAI \\ \hline
+Chuẩn hóa \& Sinh vector SP & \texttt{ProductEmbedding\allowbreak Service}, \texttt{AiClient} & \texttt{backend/.../\allowbreak recommendation/} & Chuẩn hóa văn bản 5 trường và gọi dịch vụ AI \\ \hline
+Dịch vụ sinh Embedding & \texttt{TextEmbedding\allowbreak Service} & \texttt{ai-service/\allowbreak app/\allowbreak services/\allowbreak text\_embedding\_\allowbreak service.py} & Tokenization, \texttt{all-MiniLM-L6-v2}, Mean Pooling, L2 \\ \hline
+\end{longtable}
+}
+
+\end{document}
