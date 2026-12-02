@@ -16,58 +16,52 @@
 \contentsline {subsection}{\numberline {1.3.2}Đóng góp cá nhân}{3}{subsection.1.3.2}%
 \contentsline {section}{\numberline {1.4}Phương pháp nghiên cứu}{3}{section.1.4}%
 \contentsline {section}{\numberline {1.5}Bố cục báo cáo}{3}{section.1.5}%
-\contentsline {chapter}{\numberline {2}CƠ SỞ LÝ THUYẾT}{5}{chapter.2}%
-\contentsline {section}{\numberline {2.1}Cơ sở lý thuyết hệ thống gợi ý}{5}{section.2.1}%
-\contentsline {subsection}{\numberline {2.1.1}Phân loại và so sánh các phương pháp gợi ý}{5}{subsection.2.1.1}%
-\contentsline {subsection}{\numberline {2.1.2}Phản hồi ngầm, phản hồi tường minh và bài toán Cold Start}{6}{subsection.2.1.2}%
-\contentsline {section}{\numberline {2.2}Biểu diễn dữ liệu bằng vector}{7}{section.2.2}%
-\contentsline {subsection}{\numberline {2.2.1}Khái niệm Embedding và Text Embedding}{7}{subsection.2.2.1}%
-\contentsline {subsection}{\numberline {2.2.2}Chuẩn hóa dữ liệu sản phẩm và quy trình xử lý của all-MiniLM-L6-v2}{7}{subsection.2.2.2}%
-\contentsline {subsection}{\numberline {2.2.3}Các độ đo tương đồng và khoảng cách vector}{8}{subsection.2.2.3}%
-\contentsline {subsection}{\numberline {2.2.4}Phân tích lựa chọn mô hình all-MiniLM-L6-v2}{9}{subsection.2.2.4}%
-\contentsline {section}{\numberline {2.3}Truy xuất dữ liệu vector}{9}{section.2.3}%
-\contentsline {subsection}{\numberline {2.3.1}Exact Search, Approximate Search và thuật toán HNSW}{9}{subsection.2.3.1}%
-\contentsline {subsection}{\numberline {2.3.2}PostgreSQL và tiện ích mở rộng pgvector}{11}{subsection.2.3.2}%
-\contentsline {section}{\numberline {2.4}Phân tích hành vi người dùng}{11}{section.2.4}%
-\contentsline {subsection}{\numberline {2.4.1}Phân loại sự kiện, trọng số và lọc nhiễu}{11}{subsection.2.4.1}%
-\contentsline {subsection}{\numberline {2.4.2}Dwell Time, Heartbeat, Deduplication và giới hạn lịch sử}{12}{subsection.2.4.2}%
-\contentsline {section}{\numberline {2.5}Xây dựng hồ sơ sở thích người dùng}{13}{section.2.5}%
-\contentsline {subsection}{\numberline {2.5.1}Suy giảm thời gian (Temporal Decay) và độ mới phiên (Session Recency)}{13}{subsection.2.5.1}%
-\contentsline {subsection}{\numberline {2.5.2}Phân nhóm sở thích theo danh mục, nhân hệ số ý định và lọc nhiễu}{14}{subsection.2.5.2}%
-\contentsline {subsection}{\numberline {2.5.3}Tổng hợp vector nhóm danh mục, pha trộn đa nhóm và chuẩn hóa L2}{15}{subsection.2.5.3}%
-\contentsline {subsection}{\numberline {2.5.4}Danh mục quan tâm, thương hiệu và khoảng giá ưu tiên}{15}{subsection.2.5.4}%
-\contentsline {section}{\numberline {2.6}Thuật toán truy xuất và xếp hạng sản phẩm}{16}{section.2.6}%
-\contentsline {subsection}{\numberline {2.6.1}Ba chế độ thích ứng động và tỷ lệ pha trộn ứng viên}{16}{subsection.2.6.1}%
-\contentsline {subsection}{\numberline {2.6.2}Truy xuất kết hợp SQL -- Vector 3 tầng và quy tắc loại trừ}{17}{subsection.2.6.2}%
-\contentsline {subsection}{\numberline {2.6.3}Công thức Hybrid Ranking và giải thích lý do gợi ý}{17}{subsection.2.6.3}%
-\contentsline {section}{\numberline {2.7}Ví dụ minh họa tính toán xuyên suốt (5 giai đoạn -- 15 bước)}{18}{section.2.7}%
-\contentsline {chapter}{\numberline {3}PHÂN TÍCH VÀ THIẾT KẾ HỆ THỐNG}{22}{chapter.3}%
-\contentsline {section}{\numberline {3.1}Kiến trúc tổng thể hệ thống}{22}{section.3.1}%
+\contentsline {chapter}{\numberline {2}CƠ SỞ LÝ THUYẾT}{4}{chapter.2}%
+\contentsline {section}{\numberline {2.1}Cơ sở lý thuyết hệ thống gợi ý}{4}{section.2.1}%
+\contentsline {subsection}{\numberline {2.1.1}Phân loại và so sánh các phương pháp gợi ý}{4}{subsection.2.1.1}%
+\contentsline {subsection}{\numberline {2.1.2}Phản hồi ngầm, phản hồi tường minh và bài toán Cold Start}{5}{subsection.2.1.2}%
+\contentsline {section}{\numberline {2.2}Biểu diễn dữ liệu bằng vector}{5}{section.2.2}%
+\contentsline {subsection}{\numberline {2.2.1}Khái niệm Embedding và Text Embedding}{5}{subsection.2.2.1}%
+\contentsline {subsection}{\numberline {2.2.2}Chuẩn hóa dữ liệu sản phẩm và quy trình xử lý của all-MiniLM-L6-v2}{6}{subsection.2.2.2}%
+\contentsline {subsection}{\numberline {2.2.3}Các độ đo tương đồng và khoảng cách vector}{7}{subsection.2.2.3}%
+\contentsline {subsection}{\numberline {2.2.4}Phân tích lựa chọn mô hình all-MiniLM-L6-v2}{8}{subsection.2.2.4}%
+\contentsline {section}{\numberline {2.3}Truy xuất dữ liệu vector}{8}{section.2.3}%
+\contentsline {subsection}{\numberline {2.3.1}Exact Search, Approximate Search và thuật toán HNSW}{8}{subsection.2.3.1}%
+\contentsline {subsection}{\numberline {2.3.2}PostgreSQL và tiện ích mở rộng pgvector}{9}{subsection.2.3.2}%
+\contentsline {section}{\numberline {2.4}Phân tích hành vi người dùng}{10}{section.2.4}%
+\contentsline {subsection}{\numberline {2.4.1}Phân loại sự kiện, trọng số và lọc nhiễu}{10}{subsection.2.4.1}%
+\contentsline {subsection}{\numberline {2.4.2}Dwell Time, Heartbeat, Deduplication và giới hạn lịch sử}{10}{subsection.2.4.2}%
+\contentsline {section}{\numberline {2.5}Xây dựng hồ sơ sở thích người dùng}{11}{section.2.5}%
+\contentsline {subsection}{\numberline {2.5.1}Suy giảm thời gian (Temporal Decay) và độ mới phiên (Session Recency)}{11}{subsection.2.5.1}%
+\contentsline {subsection}{\numberline {2.5.2}Phân nhóm sở thích theo danh mục, nhân hệ số ý định và lọc nhiễu}{12}{subsection.2.5.2}%
+\contentsline {subsection}{\numberline {2.5.3}Tổng hợp vector nhóm danh mục, pha trộn đa nhóm và chuẩn hóa L2}{13}{subsection.2.5.3}%
+\contentsline {subsection}{\numberline {2.5.4}Danh mục quan tâm, thương hiệu và khoảng giá ưu tiên}{13}{subsection.2.5.4}%
+\contentsline {section}{\numberline {2.6}Thuật toán truy xuất và xếp hạng sản phẩm}{14}{section.2.6}%
+\contentsline {subsection}{\numberline {2.6.1}Ba chế độ thích ứng động và tỷ lệ pha trộn ứng viên}{14}{subsection.2.6.1}%
+\contentsline {subsection}{\numberline {2.6.2}Truy xuất kết hợp SQL - Vector 3 tầng và quy tắc loại trừ}{15}{subsection.2.6.2}%
+\contentsline {subsection}{\numberline {2.6.3}Công thức Hybrid Ranking và giải thích lý do gợi ý}{15}{subsection.2.6.3}%
+\contentsline {section}{\numberline {2.7}Ví dụ minh họa tính toán xuyên suốt (5 giai đoạn - 15 bước)}{16}{section.2.7}%
+\contentsline {chapter}{\numberline {3}PHÂN TÍCH VÀ THIẾT KẾ HỆ THỐNG}{20}{chapter.3}%
+\contentsline {section}{\numberline {3.1}Kiến trúc tổng thể hệ thống}{20}{section.3.1}%
 \contentsline {section}{\numberline {3.2}Thiết kế Frontend}{25}{section.3.2}%
 \contentsline {subsection}{\numberline {3.2.1}Kiến trúc, phân vùng giao diện và tổ chức thành phần}{25}{subsection.3.2.1}%
-\contentsline {subsection}{\numberline {3.2.2}Quản lý trạng thái, xác thực, đồng bộ dữ liệu và Responsive}{27}{subsection.3.2.2}%
-\contentsline {section}{\numberline {3.3}Thiết kế các chức năng Backend cá nhân}{27}{section.3.3}%
-\contentsline {section}{\numberline {3.4}Thiết kế chi tiết Recommendation System}{28}{section.3.4}%
-\contentsline {subsection}{\numberline {3.4.1}Sơ đồ phân rã chức năng và Use Case}{29}{subsection.3.4.1}%
-\contentsline {subsection}{\numberline {3.4.2}Sơ đồ kiến trúc, hoạt động, tuần tự và luồng dữ liệu}{30}{subsection.3.4.2}%
-\contentsline {subsection}{\numberline {3.4.3}Luồng chuyển đổi định danh và cách ly dữ liệu}{34}{subsection.3.4.3}%
-\contentsline {section}{\numberline {3.5}Thiết kế cơ sở dữ liệu Recommendation}{35}{section.3.5}%
-\contentsline {chapter}{\numberline {4}TRIỂN KHAI VÀ KIỂM THỬ HỆ THỐNG}{38}{chapter.4}%
-\contentsline {section}{\numberline {4.1}Môi trường triển khai}{38}{section.4.1}%
-\contentsline {section}{\numberline {4.2}Triển khai Frontend và các chức năng Backend cá nhân}{38}{section.4.2}%
-\contentsline {section}{\numberline {4.3}Triển khai Recommendation System}{42}{section.4.3}%
-\contentsline {subsection}{\numberline {4.3.1}Luồng xử lý và phối hợp các thành phần triển khai}{42}{subsection.4.3.1}%
-\contentsline {subsection}{\numberline {4.3.2}Minh chứng dữ liệu thực tế từ hệ thống cục bộ}{43}{subsection.4.3.2}%
-\contentsline {section}{\numberline {4.4}Kiểm thử chức năng}{46}{section.4.4}%
-\contentsline {subsection}{\numberline {4.4.1}Kiểm thử 15 kịch bản hệ thống Recommendation}{46}{subsection.4.4.1}%
-\contentsline {subsection}{\numberline {4.4.2}Kiểm thử chức năng Frontend và Backend cá nhân}{47}{subsection.4.4.2}%
-\contentsline {section}{\numberline {4.5}Thực nghiệm đánh giá chất lượng Recommendation}{48}{section.4.5}%
-\contentsline {subsection}{\numberline {4.5.1}Thiết lập thực nghiệm, phạm vi và tiêu chí độc lập}{48}{subsection.4.5.1}%
-\contentsline {subsection}{\numberline {4.5.2}Các chỉ số đánh giá}{49}{subsection.4.5.2}%
-\contentsline {subsection}{\numberline {4.5.3}Kết quả thực nghiệm và phân tích}{50}{subsection.4.5.3}%
-\contentsline {chapter}{\numberline {5}KẾT LUẬN VÀ HƯỚNG PHÁT TRIỂN}{52}{chapter.5}%
-\contentsline {section}{\numberline {5.1}Kết quả đạt được}{52}{section.5.1}%
-\contentsline {section}{\numberline {5.2}Hạn chế của hệ thống}{52}{section.5.2}%
-\contentsline {section}{\numberline {5.3}Hướng phát triển}{53}{section.5.3}%
-\contentsline {chapter}{TÀI LIỆU THAM KHẢO}{54}{chapter*.4}%
-\contentsline {chapter}{PHỤ LỤC A: ĐỐI CHIẾU THÀNH PHẦN MÃ NGUỒN}{55}{appendix*.5}%
+\contentsline {subsection}{\numberline {3.2.2}Quản lý trạng thái, xác thực, đồng bộ dữ liệu và Responsive}{26}{subsection.3.2.2}%
+\contentsline {section}{\numberline {3.3}Thiết kế các chức năng Backend cá nhân}{26}{section.3.3}%
+\contentsline {section}{\numberline {3.4}Thiết kế chi tiết Recommendation System}{27}{section.3.4}%
+\contentsline {subsection}{\numberline {3.4.1}Sơ đồ phân rã chức năng và Use Case}{27}{subsection.3.4.1}%
+\contentsline {subsection}{\numberline {3.4.2}Sơ đồ kiến trúc, hoạt động, tuần tự và luồng dữ liệu}{29}{subsection.3.4.2}%
+\contentsline {subsection}{\numberline {3.4.3}Luồng chuyển đổi định danh và cách ly dữ liệu}{33}{subsection.3.4.3}%
+\contentsline {section}{\numberline {3.5}Thiết kế cơ sở dữ liệu Recommendation}{34}{section.3.5}%
+\contentsline {chapter}{\numberline {4}TRIỂN KHAI VÀ KIỂM THỬ HỆ THỐNG}{37}{chapter.4}%
+\contentsline {section}{\numberline {4.1}Môi trường triển khai}{37}{section.4.1}%
+\contentsline {section}{\numberline {4.2}Triển khai Frontend và các chức năng Backend cá nhân}{37}{section.4.2}%
+\contentsline {section}{\numberline {4.3}Triển khai Recommendation System}{40}{section.4.3}%
+\contentsline {subsection}{\numberline {4.3.1}Luồng xử lý và phối hợp các thành phần triển khai}{40}{subsection.4.3.1}%
+\contentsline {subsection}{\numberline {4.3.2}Minh chứng dữ liệu thực tế từ hệ thống cục bộ}{41}{subsection.4.3.2}%
+\contentsline {section}{\numberline {4.4}Kiểm thử chức năng}{43}{section.4.4}%
+\contentsline {subsection}{\numberline {4.4.1}Kiểm thử 15 kịch bản hệ thống Recommendation}{43}{subsection.4.4.1}%
+\contentsline {chapter}{\numberline {5}KẾT LUẬN VÀ HƯỚNG PHÁT TRIỂN}{46}{chapter.5}%
+\contentsline {section}{\numberline {5.1}Kết quả đạt được}{46}{section.5.1}%
+\contentsline {section}{\numberline {5.2}Hạn chế của hệ thống}{46}{section.5.2}%
+\contentsline {section}{\numberline {5.3}Hướng phát triển}{47}{section.5.3}%
+\contentsline {chapter}{TÀI LIỆU THAM KHẢO}{48}{chapter*.4}%
